@@ -10,12 +10,27 @@ from .fetchers import CACHE_DIR, FAILURES, LOOKUP_HOSTS, STATS, Cache
 from .io_format import parse_input, render_compact, render_md, render_table
 from .policy import PolicyError, apply_mode, load_policy, validate_policy
 from .scoring import merge_same_paper, score_many
+from .util import norm_host
 
 __all__ = ["main"]
 
 VERSION = "2.0.0"
 
 MODES = ("academic", "non-academic", "community-opinion", "news", "official-docs")
+
+
+def _domain_map(specs, flag, value):
+    """{host: value} from `DOMAIN=VALUE` arguments, or None after reporting a malformed one.
+    The host is normalised the way scored URLs are, so `www.` or a scheme still matches."""
+    out = {}
+    for spec in specs:
+        dom, sep, val = spec.partition("=")
+        host = norm_host(dom.strip())
+        if not sep or not host or not val.strip():
+            print("srcscore: %s expects DOMAIN=%s, got %r" % (flag, value, spec), file=sys.stderr)
+            return None
+        out[host] = val.strip()
+    return out
 
 
 def main(argv=None):
@@ -44,7 +59,8 @@ def main(argv=None):
     ap.add_argument("--doc-version", action="append", default=[], metavar="DOMAIN=VERSION",
                     help="the documentation version you are on, e.g. nextjs.org=14 "
                          "(repeatable). Any other version of that domain's docs is "
-                         "penalised as the wrong manual; pages with no version in the "
+                         "penalised as the wrong manual, except a release under the pinned "
+                         "one (=14 accepts /14.2/); pages with no version in the "
                          "path are left alone. Without this, only a bare major-version "
                          "path (/docs/13/) is read as superseded.")
     ap.add_argument("--doc-variant", action="append", default=[], metavar="DOMAIN=VARIANT",
@@ -69,39 +85,11 @@ def main(argv=None):
         print("srcscore: %s" % e, file=sys.stderr)
         return 3
 
-    doc_versions = {}
-    for spec in a.doc_version:
-        dom, sep, ver = spec.partition("=")
-        if not sep or not dom.strip() or not ver.strip():
-            print("srcscore: --doc-version expects DOMAIN=VERSION, got %r" % spec,
-                  file=sys.stderr)
-            return 2
-        doc_versions[dom.strip().lower()] = ver.strip()
-    if doc_versions:
-        policy = dict(policy, doc_versions=doc_versions)
-        try:
-            validate_policy(policy, "merged policy + --doc-version")
-        except PolicyError as e:
-            print("srcscore: %s" % e, file=sys.stderr)
-            return 3
-
-    doc_variant = {}
-    for spec in a.doc_variant:
-        dom, sep, var = spec.partition("=")
-        if not sep or not dom.strip() or not var.strip():
-            print("srcscore: --doc-variant expects DOMAIN=VARIANT, got %r" % spec,
-                  file=sys.stderr)
-            return 2
-        doc_variant[dom.strip().lower()] = var.strip().lower()
-    if doc_variant:
-        policy = dict(policy, doc_variant=doc_variant)
-        try:
-            validate_policy(policy, "merged policy + --doc-variant")
-        except PolicyError as e:
-            print("srcscore: %s" % e, file=sys.stderr)
-            return 3
-
-    official = [d.strip().lower() for d in a.official_domain]
+    doc_versions = _domain_map(a.doc_version, "--doc-version", "VERSION")
+    doc_variant = _domain_map(a.doc_variant, "--doc-variant", "VARIANT")
+    if doc_versions is None or doc_variant is None:
+        return 2
+    official = [norm_host(d.strip()) for d in a.official_domain]
     if official:
         if not all(official):
             print("srcscore: --official-domain expects a domain", file=sys.stderr)
@@ -110,9 +98,14 @@ def main(argv=None):
             print("srcscore: --official-domain is not available in --mode %s" % a.mode,
                   file=sys.stderr)
             return 2
-        policy = dict(policy, official_domains=official)
+    overrides = {k: v for k, v in (
+        ("doc_versions", doc_versions),
+        ("doc_variant", {d: v.lower() for d, v in doc_variant.items()}),
+        ("official_domains", official)) if v}
+    if overrides:
+        policy = dict(policy, **overrides)
         try:
-            validate_policy(policy, "merged policy + --official-domain")
+            validate_policy(policy, "merged policy + %s" % ", ".join(sorted(overrides)))
         except PolicyError as e:
             print("srcscore: %s" % e, file=sys.stderr)
             return 3
@@ -131,7 +124,12 @@ def main(argv=None):
             except OSError as e:
                 print("srcscore: cannot read input: %s" % e, file=sys.stderr)
                 return 2
-            items += parse_input(raw)
+            try:
+                items += parse_input(raw)
+            except ValueError as e:
+                print("srcscore: %s: not valid JSON: %s" % ("stdin" if infile == "-" else infile, e),
+                      file=sys.stderr)
+                return 2
     if not items:
         print("srcscore: no URLs in input", file=sys.stderr)
         return 2
@@ -139,6 +137,7 @@ def main(argv=None):
     cache = Cache(CACHE_DIR, float(policy["defaults"].get("cache_ttl_days", 14)))
     workers = a.workers or int(policy["defaults"].get("workers", 8))
     FAILURES.clear()
+    STATS.update(lookups=0, failed=0)
     rows = merge_same_paper(score_many(items, policy, cache, field, not a.no_net, workers))
     cache.flush()
 
@@ -151,8 +150,16 @@ def main(argv=None):
             "%s %s x%d" % (host, reason, n) for (host, reason), n in
             sorted(FAILURES.items(), key=lambda kv: (-kv[1], kv[0])))
         if STATS["failed"] * 2 >= STATS["lookups"]:
-            print("%s.\nScores would rest on the domain tier alone and mislead. Allow network "
-                  "access to %s, then run again.\n%s" % (msg, ", ".join(LOOKUP_HOSTS), by), file=sys.stderr)
+            throttled = {host: n for (host, reason), n in FAILURES.items() if reason == "http-429"}
+            if sum(throttled.values()) * 2 >= STATS["failed"]:
+                advice = ("The lookup APIs rate-limited the scorer (%s). Wait about a minute, then run the "
+                          "same command again; lookups that succeeded are cached. Only if it keeps failing, "
+                          "allow network access to %s, then run again." % (", ".join("%s x%d" % kv for kv in sorted(
+                              throttled.items(), key=lambda kv: (-kv[1], kv[0]))), ", ".join(LOOKUP_HOSTS)))
+            else:
+                advice = ("Scores would rest on the domain tier alone and mislead. Allow network access "
+                          "to %s, then run again." % ", ".join(LOOKUP_HOSTS))
+            print("%s.\n%s\n%s" % (msg, advice, by), file=sys.stderr)
             return 4
         print("%s; rows scored without their signals are flagged `lookup-failed`, and a doi.org "
               "link that could not be resolved keeps its doi.org address.\n%s" % (msg, by), file=sys.stderr)

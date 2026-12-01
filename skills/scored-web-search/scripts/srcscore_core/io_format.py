@@ -10,26 +10,29 @@ __all__ = ["parse_input", "tier_label", "render_table", "render_compact", "rende
 VERDICTS = ("PRIMARY", "SUPPORT", "SKIM", "WEAK", "DROP", "BLOCKED")
 
 
+# `{`, or `[` opening an array of objects, strings or nothing. A markdown link list (`[Title](https://...)`) is
+# line input.
+JSON_START = re.compile(r"\{|\[\s*(?:[{\"\]]|$)")
+
+
 def parse_input(text: str) -> list:
     text = text.strip()
     if not text:
         return []
-    if text[0] in "[{":
-        try:
-            j = json.loads(text)
-            if isinstance(j, dict):
-                j = j.get("results") or j.get("urls") or []
-            out = []
-            for e in j:
-                if isinstance(e, str):
-                    out.append({"url": e, "title": ""})
-                elif isinstance(e, dict) and e.get("url"):
-                    out.append({"url": e["url"], "title": e.get("title", ""),
-                                **({"date": e["date"]} if "date" in e else {})})
-            if out:
-                return out
-        except ValueError:
-            pass
+    if JSON_START.match(text):
+        # Not valid JSON raises: a line scan would keep the URLs and quietly lose titles and dates.
+        j = json.loads(text)
+        if isinstance(j, dict):
+            j = j.get("results") or j.get("urls") or []
+        out = []
+        for e in j:
+            if isinstance(e, str):
+                out.append({"url": e, "title": ""})
+            elif isinstance(e, dict) and e.get("url"):
+                out.append({"url": e["url"], "title": e.get("title", ""),
+                            **({"date": e["date"]} if "date" in e else {})})
+        if out:
+            return out
     out, seen = [], set()
     for line in text.splitlines():
         line = line.strip().lstrip("-*• ").strip()
@@ -45,7 +48,9 @@ def parse_input(text: str) -> list:
         m = re.search(r"https?://\S+", line)
         if not m:
             continue
-        u = m.group(0).rstrip(").,;\"'")
+        u = m.group(0).rstrip(".,;\"'")
+        while u.endswith(")") and u.count(")") > u.count("("):  # keep a `(...)` that is part of the URL
+            u = u[:-1].rstrip(".,;\"'")
         if u in seen:
             continue
         seen.add(u)

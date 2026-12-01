@@ -1,6 +1,6 @@
 ---
 name: scored-web-search
-description: Filter and rank web sources with heuristic scoring system before the main agent reads them. By using only select sources, this skill reduces context rot, improves the quality of research reports, and keeps low-quality page text out of the main context. This skill provides academic, non-academic, community-opinion, news, and official-document modes. Triggering expressions are "scored web search", "search", "research", "investigate", "find", "look up", "back it up", "evidence", "fact check", and similar. This skill intentionally drops some of web-search results - if you need those for example, searching for more possible options, please use regular web search instead.
+description: Filter and rank web sources with heuristic scoring system before the main agent reads them. By using only select sources, this skill reduces context rot, improves the quality of research reports, and keeps low-quality page text out of the main context. This skill provides academic, non-academic, community-opinion, news, and official-document modes. Use it also when the answer should come from a product's official documentation (what the docs say, setup steps, settings), even when you already know which doc pages to open. Triggering expressions are "scored web search", "search", "research", "investigate", "find", "look up", "back it up", "evidence", "fact check", and similar. This skill intentionally drops some of web-search results - if you need those for example, searching for more possible options, please use regular web search instead.
 ---
 
 # Scored Web Search
@@ -15,7 +15,7 @@ This skill filters sub-standard sources before the main agent reads them when hi
 2.5. Judge    (lightweight subagent)        → SUPPORT only: USE / SKIP / UNJUDGED
 3.   Read     (main agent)                        → PRIMARY + USE-judged SUPPORT only
 4.   Re-search (loop back to 1 if sources are thin)
-5.   Verify / follow-up (required in academic; optional otherwise) → claims vs. evidence, trace to originals
+5.   Verify / follow-up (before writing: required in academic or when asked for accuracy) → claims vs. evidence, trace to originals
 6.   Write    → every claim tagged with source + score
 ```
 
@@ -27,9 +27,9 @@ The main agent defines the search keywords. Delegate the actual web search to a 
 
 If the subagent could not write the file, it returns the records themselves. Write them to the path you named, go on, and count it under `step1-inline` in the report's `Degraded:` line (Step 6). They cost main context but carry no page text.
 
-Max 2 sub-topics per subagent. For 3 or more sub-topics, run subagents in parallel. Collect 60-90 URLs total at most.
+Max 2 sub-topics per subagent. For 3 or more sub-topics, run subagents in parallel. Collect 60-90 URLs per round at most.
 
-In `official-docs` mode, name the official docs host of the product the question is about (one or two, e.g. `docs.python.org`) and add `site:<host> <keywords>` queries next to the plain ones. Plain searches often miss the official page entirely.
+In `official-docs` mode, name the official docs host of the product the question is about (one or two, e.g. `docs.python.org`) and add `site:<host> <keywords>` queries next to the plain ones. Plain searches often miss the official page entirely. Do the same in any mode for a place the user names as where the evidence should come from (Reddit, Hacker News, a vendor's engineering blog): without `site:` queries its pages may never reach the scorer.
 
 No sub agent fallback: main agent calls the web-search tool itself. Extract only URL/title and any verified publication date from the results and write these JSON records straight to `urls.json` under `$TMPDIR`, as above. The caution for sub agents works same for main agent too.
 
@@ -37,7 +37,11 @@ No sub agent fallback: main agent calls the web-search tool itself. Extract only
 
 Pass every subagent's file to `scripts/srcscore.py` (`--in` is repeatable; `--help` for arguments) with `--format compact`.
 
-When the question names a docs version or variant, pass it: `--doc-version nextjs.org=14`, `--doc-variant nextjs.org=app` (variants are listed under `doc_variants` in `scripts/policy.json`). Pages for another version or variant then score as `stale-version` / `wrong-variant`. Without them, only paths that read as superseded on their own are penalised.
+Run it as is and read its whole output: no `| head`, `| tail` or `2>&1`. The output already holds only the rows you choose from. Cutting it drops SUPPORT rows, which then never reach the judge, and the footer whose counts the report's summary line needs; a pipe also hides the exit code.
+
+In `academic` mode pass `--field` (`ai`, `cs`, `bio`, `med`, `policy` or `general`): it sets how fast a paper is expected to gather citations.
+
+When the question names a docs version or variant, pass it: `--doc-version nextjs.org=14`, `--doc-variant nextjs.org=app` (variants are listed under `doc_variants` in `scripts/policy.json`). Pages for another version or variant then score as `stale-version` / `wrong-variant`. Without them, only paths that read as superseded on their own are penalised. A question about what changed between versions pins the version it asks about; pages of the other version need a scorer run of their own pinned to that version.
 
 In `official-docs` mode, pass the hosts you used for `site:` queries: `--official-domain biomejs.dev`. A host the policy does not know is then scored SUPPORT with `official-claimed` instead of the unregistered default, so Step 2.5 still vets each page. A registered host keeps its tier.
 
@@ -67,7 +71,7 @@ The URL column is the address to fetch: links WebFetch cannot follow are rewritt
 
 ### Step 2.5 — Judge: vet SUPPORT sources
 
-Whenever there are SUPPORT rows, this step is required: hand every SUPPORT URL, with the research question, to a **lightweight subagent** (same model rule as Step 1, no `fork`) and give it `references/judge-rubric.md` verbatim as its only instructions. It reads each page with `WebFetch` and returns only one line per URL: `url | USE/SKIP/UNJUDGED | reason`. Page text never reaches you. With no SUPPORT rows there is nothing to judge, which is not a shortfall.
+Whenever there are SUPPORT rows, this step is required: hand every SUPPORT URL, with the research question, to a **lightweight subagent** (same model rule as Step 1, no `fork`) and give it `references/judge-rubric.md` verbatim as its only instructions. It reads each page with `WebFetch` and returns only one line per URL: `url | USE/SKIP/UNJUDGED | reason`. Page text never reaches you. With no SUPPORT rows there is nothing to judge, which is not a shortfall. This holds in every round, and even when you plan to read only PRIMARY rows: each scorer run's new SUPPORT rows go to a judge before you read, because a USE verdict can cover a part of the question the PRIMARY rows miss.
 
 No sub agent fallback: only when no subagent can be launched at all, skip this step, read SUPPORT sources as before, and put `judge-unavailable` in the report's `Degraded:` line. A run that skipped it otherwise puts `judge-skipped` there, never `judge-unavailable`.
 
@@ -79,23 +83,27 @@ No sub agent fallback: only when no subagent can be launched at all, skip this s
 ### Step 3 — Read: open only what passed
 `WebFetch` only PRIMARY sources and USE-judged SUPPORT sources. **Open nothing else.** The moment you open a source that did not pass to judge it for yourself, the savings are gone — that is the exact problem this skill exists to solve.
 
+A page you want that no score table printed — an original a source cites, a release page, a doc you know of — is scored first: run the scorer on it (`-u <url>`, same mode and flags), and send it to Step 2.5 if it lands at SUPPORT. Another copy of a paper that passed (the arXiv HTML or PDF of a listed abstract page) counts as that paper. A score you did not see in a table is never written.
+
 When a WebFetch note says the page was read only up to some character, call again with the `offset` it gives only if what the question needs is likely in the unread part. Anything you did not read is "beyond what was read", never "not reported".
 
-Default cap: 8-12 sources. Up to 20 if the user asks for depth.
+Default cap: 8-12 sources. Up to 20 if the user asks for depth. A fetch that fails, or that returns a login, cookie or bot-check page instead of the content, does not count toward the cap; go on to the next passed source.
 
 ### Step 4 — Re-search: loop back to 1 when sources are thin
 
-When too few sources pass, do not promote anything below SUPPORT. Change the keywords and re-run from Step 1.
+Thin means a part of the question has no source that answers it, not a low pass count: a user who asked about three tools and got evidence on two has a thin answer however many sources passed. Before writing, list the parts of the question (each sub-question, and each tool, company, platform or outcome the user named) and check that every part has a source you read that answers it. For a part that has none, change the keywords to aim at that part and re-run from Step 1 on your own. Do not promote anything below SUPPORT.
 
-Two re-search rounds max. Beyond that, **ask the user explicitly** before searching again, and if they decline, state plainly in the answer that the evidence base is thin.
+Two re-search rounds max, and use both before you ask anything: offering a search instead of running it hands the work back to the user. Beyond that, **ask the user explicitly** before searching again, and if they decline, state plainly in the answer that the evidence base is thin. Name the parts still uncovered, and say that no source passed for them, not that none exists: what scored below SUPPORT was never read. The same goes for a place you sent `site:` queries for that has no passed row: search may not have returned it at all, so do not say it failed scoring.
 
 ### Step 5 — Verify / follow-up: claims vs. evidence
 
 Follow-up: as with any web search, terms found in sources you read may be searched. Never run that search yourself; send it through Step 1 and Steps 2-2.5. It counts toward the two re-search rounds.
 
-Verify: required in `academic` mode whenever Step 3 read anything; a run that did not run it puts `verify-skipped` in the report's `Degraded:` line. In other modes, only when the user has stressed accuracy, or the report carries a lot of figures. Give the URLs you read in Step 3 to a **lightweight subagent** and have it do **this and nothing else**:
+Verify: required in `academic` mode whenever Step 3 read anything, and in any mode when the user asks for accuracy or a fact check; optional when the report carries a lot of figures. Run it before you write. Readers put these figures in slides, design docs and briefings, and a fetch summary or an abstract can round, drop or misattribute a number, so the report's figures come from the Verify reply, not from your notes. Give a **lightweight subagent** the URLs you read in Step 3 and every figure and claim you plan to state, and have it do **this and nothing else**:
 
 > For each figure or claim: (a) does this document actually state that figure, (b) is this document the original source of the figure or is it citing someone else, (c) are sample size, time period, and measurement method stated. Answer only in the format `claim | supported/secondary/contradicted | location of evidence`.
+
+Write from its lines: a `supported` figure is stated with its source, a `secondary` one is traced as below, and a `contradicted` one is corrected from the document or dropped. A required Verify that did not run puts `verify-skipped` in the `Degraded:` line, and the body then says next to each figure that it was not checked against its source. The same note goes on any figure the Verify reply did not cover.
 
 When a figure turns out to be secondary, the document you read is not its source, and tracing it is required. Take the URL of the original it cites — a new source, not yet scored — and run that through steps 2-2.5 (when it names the original without a URL, find it through Step 1); if it passes, read it and attribute the figure to it. If the original is paywalled, dead, or fails step 2, keep the figure attributed to the document you read and mark it as a re-report — never present a re-report as a primary source. Tracing originals is one round of its own (`trace`); it does not count toward the two re-search rounds.
 
@@ -103,9 +111,13 @@ No sub agent fallback: only when no subagent can be launched, run the same claim
 
 ### Step 6 — Write
 
-Tag every figure and claim with its source and score: `... rose 32% (Nature 2025, PRIMARY 91)`. SKIM-or-below sources are never used. Any claim resting on SUPPORT sources alone gets a hedge — "not yet confirmed", "according to a single report".
+Write the body for the user, in their language. The scorer, subagents and flags belong in the closing lines, not in the findings.
 
-Close the report with three lines, in this order:
+Tag every figure and claim with its source and score, and link the source so the reader can open it: `... rose 32% ([Nature 2025](https://…), PRIMARY 91)`. Each bullet, table row and nested bullet that states a fact carries its own tag, not one per section; a summary sentence carries the tags of the claims it sums up. Date sources whose age matters to the question: threads, news, release notes, anything about "now" or "lately". Take the date from the page or the score table; when neither shows it, write that it is unknown, never an estimate. Right under the report's title, say in a few words what PRIMARY and SUPPORT mean (PRIMARY: the source itself or vetted original work; SUPPORT: corroboration, never the sole basis). SKIM-or-below sources are never used. Any claim resting on SUPPORT sources alone gets a hedge — "not yet confirmed", "according to a single report". A claim that something is absent, unchanged or not reported needs a source you read that says so; otherwise say it was not checked. Never describe a page you did not read.
+
+In `community-opinion` mode, keep what people report from their own use apart from advice and from measured data, give the count behind "most" or "many" (`4 of 6 threads`), and present threads older than the user's time window (their "lately" or "now"; without one, the last 12 months) as history.
+
+Close the report with three lines, in this order, even when the run stopped early. Nothing follows them.
 
 ```
 n sources collected → m passed → j judged-out → l read
@@ -113,15 +125,15 @@ Degraded: none
 Keywords: <round>: q1, q2 / <round>: q3
 ```
 
-`j` counts the SUPPORT sources the judge kept out (SKIP and UNJUDGED); it is 0 when the judge was unavailable or skipped, since those sources were read. `Degraded:` is always there, so a reader can tell a clean run from a line left out. It lists, joined by ` · ` and summed over all rounds, every way this run fell short of the pipeline, and says `none` only when nothing did:
+The four counts are exact and cover the whole run: read them off the scorer footers, counting a source once when a later scorer run included earlier files. `j` counts the SUPPORT sources the judge kept out (SKIP and UNJUDGED); it is 0 when the judge was unavailable or skipped, since those sources were read. `Degraded:` is always there, so a reader can tell a clean run from a line left out. It holds only the items below, no explanations, and lists, joined by ` · ` and summed over all rounds, every way this run fell short of the pipeline, and says `none` only when nothing did:
 - `step1-inline <k>/<n>`: k of n search subagents returned their records instead of writing the file.
-- `lookups-failed <f>/<t>`: srcscore's stderr reported f of t external lookups unreachable, so those rows were scored without their signals.
+- `lookups-failed <f>/<t>`: srcscore's stderr reported f of t external lookups unreachable, so those rows were scored without their signals. When a later scorer run re-scored earlier files, take its figures for them instead of adding both.
 - `judge-unavailable`: the Step 2.5 judge was launched and gave no verdicts, or no subagent could be launched at all.
 - `judge-skipped`: SUPPORT rows got no Step 2.5 judge although a subagent could be launched.
 - `unjudged <u> (fetch-error <f>, page <p>, missing <m>)`: SUPPORT sources the judge left UNJUDGED, by reason; `missing` counts those it left unanswered twice. Not listed in a round whose judge was unavailable; `judge-unavailable` covers it.
-- `verify-skipped`: `academic` mode, and Step 5 Verify did not run.
+- `verify-skipped`: Step 5 Verify was required (`academic` mode, or the user asked for accuracy) and did not run.
 
-`Keywords:` lists the keywords given to Step 1, in round order including re-search, follow-up and trace rounds.
+`Keywords:` lists the keywords given to Step 1, in round order including re-search, follow-up and trace rounds. Queries are separated by `, `; ` / ` only starts the next round.
 
 ## Scoring Policy
 
@@ -150,8 +162,15 @@ The same domain sits at different tiers in different modes, because a mode asks 
 | `community-opinion` | Discussion threads. Peer-review off, engagement weighted highest, short half-life, discussion hosts treated as primary sources |
 | `news` | Reporting. Peer-review off, recency dominant, own tier ladder |
 | `official-docs` | Product/framework docs. Recency, peer-review and engagement all off; official docs treated as primary sources |
+
+Choose the mode by the evidence the user asks for, not by the topic: papers and study figures → `academic`; how engineers build and run things (repositories, issues, engineering blogs) → `non-academic`; what people report from their own use in forums → `community-opinion`; recent events → `news`; what a product's docs say → `official-docs`. When the user names the kind of source (engineering blogs or repositories, or forum threads), that decides. Decide here even if you named a mode when you called the skill. Re-search rounds keep the mode. When part of a question needs a product's own docs (a feature, a setting), score those pages in a separate `official-docs` run with `--official-domain`.
+
 ## Error handling
-If `scripts/srcscore.py` fails, report it and stop; do not fall back to unscored reading. Exit 4 means most citation, star and HN lookups could not reach their APIs, so every score would rest on the domain tier alone. Tell the user the hosts to allow — the script names them — and stop. Do not re-run with `--no-net`: it drops those signals, and its verdicts are not this skill's.
+An exit 0 whose stderr says some lookups could not be reached is a working run, whatever the reason given (a 403, a 429): those rows carry `lookup-failed`, you go on with the table, and the count goes in `lookups-failed`. Only a non-zero exit is a failure. `api.github.com http-403` is GitHub's unauthenticated limit of 60 lookups an hour; a `GITHUB_TOKEN` in the environment lifts it, so say that once just above the closing lines.
+
+If `scripts/srcscore.py` fails, report it and stop; do not fall back to unscored reading. Exit 4 means most citation, star and HN lookups could not reach their APIs, so every score would rest on the domain tier alone. When its message says the APIs rate-limited it, wait about a minute and run the same command once more, with no new searches; that often clears it. Otherwise, or when the retry fails too, tell the user the hosts to allow — the script names them — and stop. Do not re-run with `--no-net`: it drops those signals, and its verdicts are not this skill's.
+
+When you stop, tell the user in plain words what failed and what a retry needs. Name no sources or findings from memory: they would be exactly the unscored material this skill keeps out.
 
 ## Don't Do This
 

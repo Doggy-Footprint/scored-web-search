@@ -49,6 +49,7 @@ class Cache:
         e = self.data.get(key)
         if not e or time.time() - e.get("_t", 0) > self.ttl:
             return None
+        _count()  # an answer from the cache is an answered lookup, so the exit-4 ratio counts it
         return e.get("v")
 
     def put(self, key, value):
@@ -89,7 +90,7 @@ FAILURES = Counter()
 _STATS_LOCK = Lock()
 
 
-def _count(url: str, reason=None):
+def _count(url: str = "", reason=None):
     with _STATS_LOCK:
         STATS["lookups"] += 1
         if reason:
