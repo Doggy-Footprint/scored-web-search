@@ -5,6 +5,7 @@ skill 동작과 배포에서 아직 정하거나 처리할 일이다. 평가 항
 ## skill 동작
 2026-10-26·27 arms에서 드러난 judge 누락·생략, academic Verify 미실행, 같은 논문 중복, 조회 실패 원인 미확인은 PR #13에서 고쳤고 효과는 pending-evals E9에서 잰다.
 - **S2 키 지원:** E9에서 조회 실패 대부분이 `api.semanticscholar.org http-429`로 나오면 `SRCSCORE_S2_KEY` 같은 키 지원을 정한다. arXiv는 OpenAlex를 먼저 부르고 S2는 fallback이다(`fetchers.arxiv_lookup`).
+- **경로 감점 재검토:** official-docs의 `seo_path_patterns`(-28, `off-reference-path`)가 공식 도메인의 `/blog/`·`/news/`도 한 단계 내린다. tier 1 `claude.com/blog/`가 60 SKIM이 되는 식이다. 이 감점을 유지할지, 도메인별 예외를 둘지 사용자와 다시 정한다.
 - **예전 PubMed 주소:** `www.ncbi.nlm.nih.gov/pubmed/<n>`에서 PMID를 못 뽑는다(issue #12).
 
 ## 배포

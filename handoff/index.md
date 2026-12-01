@@ -9,6 +9,6 @@ Related Files: policy-eval/METHODOLOGY.md, policy-eval/probe, policy-eval/contra
 Related Symbols: srcscore_core.scoring.official_claim, srcscore_core.scoring.merge_same_paper, srcscore_core.cli.main, srcscore_core.fetchers.LOOKUP_HOSTS, arms.extract, arms.degraded_traced, arms.degraded_check, srcscore_core.policy.validate_policy, srcscore_core.identifiers.fetch_url, srcscore_core.io_format.render_compact
 ---
 File: 599a859dd32c2d8b-skill-followups.md
-Summary: skill 동작에서 남은 결정(S2 키 지원, 예전 PubMed 주소)과 배포에 남은 일
-Related Files: skills/scored-web-search/scripts/srcscore_core/fetchers.py, skills/scored-web-search/scripts/srcscore_core/identifiers.py, README.md, .claude-plugin/plugin.json
+Summary: skill 동작에서 남은 결정(S2 키 지원, 경로 감점 재검토, 예전 PubMed 주소)과 배포에 남은 일
+Related Files: skills/scored-web-search/scripts/srcscore_core/fetchers.py, skills/scored-web-search/scripts/srcscore_core/identifiers.py, README.md, .claude-plugin/plugin.json, skills/scored-web-search/scripts/modes/official_docs.json
 Related Symbols: srcscore_core.fetchers.arxiv_lookup, srcscore_core.fetchers.s2_by_arxiv, srcscore_core.fetchers.FAILURES, srcscore_core.identifiers.PUBMED_RE

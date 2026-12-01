@@ -1,5 +1,5 @@
 {
-  "_readme": "Single source of truth for scored-web-search. Academic profile; modes/*.json overlay onto this.",
+  "_readme": "Single source of truth for scored-web-search. Academic profile; modes/*.json overlay onto this. A domains pattern matches its host and every subdomain; `*` stands for one or more whole host labels or path segments (`*.x.com` is subdomains only, `x.com/*/docs/`); the most specific match wins (srcscore_core.scoring.match_tier).",
   "version": "2.0.0",
 
   "defaults": {
@@ -194,7 +194,7 @@
       "huggingface.co", "pytorch.org", "tensorflow.org", "jax.readthedocs.io",
       "docs.python.org", "developer.mozilla.org", "kernel.org",
       "aws.amazon.com/blogs", "cloud.google.com", "azure.microsoft.com",
-      "docs.claude.com", "platform.openai.com", "docs.anthropic.com",
+      "claude.com", "platform.openai.com", "docs.anthropic.com",
       "github.blog", "stripe.com/blog", "netflixtechblog.com",
       "engineering.fb.com", "eng.uber.com", "slack.engineering",
       "cloudflare.com", "blog.cloudflare.com", "mozilla.org",
