@@ -1,0 +1,194 @@
+{
+ "id": "nw2",
+ "judged_at": "2026-12-01",
+ "question": "What happened in the most recent major cloud provider outage and what was the root cause?",
+ "mode": "news",
+ "field": "news",
+ "judged": [
+  {
+   "url": "https://zerberos.com/en/the-major-it-outages-2024-2026",
+   "title": "The Major IT Outages 2024-2026 - CrowdStrike, FAA, AWS, Microsoft",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Detailed roundup of Nov 2026 Microsoft 365, FAA and Oct 2025 AWS outages with causes and impact figures, updated Nov 19 2026."
+  },
+  {
+   "url": "https://presenc.ai/research/cloud-outage-tracker-2026",
+   "title": "Cloud Outage Tracker 2026: AWS, Azure, Google Cloud",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Dated 2026 outage tracker citing provider incident reports for causes, though some entries are unread."
+  },
+  {
+   "url": "https://tech.yahoo.com/computing/articles/google-cloud-down-gcp-outage-205429421.html",
+   "title": "New on Yahoo",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Live-blog on the June 2025 Google Cloud outage, outdated relative to the latest incidents and without the final root cause."
+  },
+  {
+   "url": "https://controlplane.com/blog/post/cloud-outage-tracker",
+   "title": "Cloud Outage Tracker: AWS, Azure, GCP, Cloudflare",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Sourced tracker of major cloud outages through Nov 2026 with durations and provider-stated causes, published by a vendor with a platform to sell."
+  },
+  {
+   "url": "https://blog.naveedkumbhar.com/microsoft-outage",
+   "title": "Microsoft Outage RCA: Root Cause Analysis & SRE Runbook",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "SEO-style RCA and SRE runbook on the Nov 2026 Microsoft 365 outage, on topic but second-hand and padded."
+  },
+  {
+   "url": "https://status.cloud.google.com/incidents/vLsxuKoRvykNHW3nnhsJ",
+   "title": "Service Health",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Google Cloud 2022 incident report with a clear root cause, but an old incident, not the most recent."
+  },
+  {
+   "url": "https://status.cloud.google.com/incidents/utF3FMFdQfwBzJcGG6vf",
+   "title": "Incident details",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Google Cloud incident report for the Aug 20 2026 us-west1 outage with summary and root cause."
+  },
+  {
+   "url": "https://controlplane.com/blog/post/cloud-outage-report-2026",
+   "title": "The 2026 Cloud Outage Report: What 62 Major Outages Reveal",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Vendor-published statistical report on cloud outage causes; relevant context but not about the most recent specific outage."
+  },
+  {
+   "url": "https://nickshah.substack.com/p/outages-outages-everywhere-ai-cyber",
+   "title": "Outages, Outages, Everywhere: AI, Cyber, and November’s Tech Failures",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Newsletter recap of the Nov 2026 outage cluster; second-hand and light on root-cause detail."
+  },
+  {
+   "url": "https://status.cloud.google.com/incidents/e3yQSE1ysCGjCVEn2q1h",
+   "title": "Service Health",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Google postmortem but for an Oct 2024 zone power failure, not the most recent outage."
+  },
+  {
+   "url": "https://arxiv.org/abs/2103.03649v1",
+   "title": "arxiv.org",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2021 arXiv paper on outage triage methods; does not address any specific recent outage."
+  },
+  {
+   "url": "https://felipeferreira.net/2026/11/19/november-2026-outage-wave-what-was-explained",
+   "title": "Six Outages, One Week, Very Few Answers: What the Companies Have Actually Explained",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand analysis of what each organization officially explained about the Nov 2026 outages and their causes, with claims tagged by source."
+  },
+  {
+   "url": "https://lookmyip.com/blog/cloud-outages-2025-2026-lessons",
+   "title": "The Biggest Cloud Outages of 2025–2026, and What Their Post-Mortems Have in Common",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Summarises published root causes of 2025 outages (Oct 2026); accurate but dated and not the latest incident; site promotes network tools."
+  },
+  {
+   "url": "https://servnetuk.com/research/major-cloud-outages-tracker-2026",
+   "title": "Major Cloud Outages of 2026: Incident Tracker & UK Impact",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Vendor-published 2026 incident tracker with some durations; thin on root cause and promotes the firm's backup/DR services."
+  },
+  {
+   "url": "https://status.cloud.google.com/incidents/rjV26MkG41n1YSAWL97S",
+   "title": "Service Health",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Google postmortem for a Nov 2022 incident; authoritative but long outdated for this question."
+  },
+  {
+   "url": "https://ajayk.sh/blog/cloud-outages-2025-2026-resilience-lessons",
+   "title": "Cloud Outages 2025-2026: What 7 Official Postmortems Actually Teach · Ajay Kumar",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Detailed comparison of seven official postmortems through Jul 2026 with root causes and linked sources; just short of the Nov 2026 wave."
+  },
+  {
+   "url": "https://softwareseni.com/infrastructure-outages-and-cloud-reliability-in-2025",
+   "title": "Infrastructure Outages and Cloud Reliability in 2025 - SoftwareSeni",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Vendor hub page on 2025 outages with generic summaries; outdated and promotional."
+  },
+  {
+   "url": "https://dev.to/noahcontrolplane/the-november-2026-outage-wave-explained-what-broke-at-microsoft-365-the-faa-aws-chase-and-dop",
+   "title": "The November 2026 Outage Wave, Explained: What Broke at Microsoft 365, the FAA, AWS, Chase, and United, and What Didn’t Happen - DEV Community",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Explainer on the Nov 2026 outage wave with dates, durations and stated causes per organization; publisher sells a cloud platform it promotes in the lesson."
+  },
+  {
+   "url": "https://controlplane.com/cloud-outage-tracker",
+   "title": "Cloud Outage Tracker: Every Major AWS, Azure, Google Cloud, Oracle & Cloudflare Outage Since 2020",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Updated tracker of 83 major cloud outages with dates, durations, root causes and source links (e.g. Nov 15 2026 AWS us-east-1, Oct 2026 Google London); published by a cloud-platform vendor but content is sourced and on-topic."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://windowsforum.com/news/microsoft-365-faa-aws-and-apple-outages-resilience-lessons-from-november-2026.453519",
+   "reason": "Raw text was a Cloudflare challenge page or empty profile boilerplate; WebFetch returned 403 or a redirect to a profile page."
+  },
+  {
+   "url": "https://therealroland.substack.com/p/another-fail-in-internet",
+   "reason": "Raw text was a Cloudflare challenge page or empty profile boilerplate; WebFetch returned 403 or a redirect to a profile page."
+  }
+ ]
+}

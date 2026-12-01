@@ -1,0 +1,209 @@
+{
+ "id": "na2",
+ "judged_at": "2026-12-01",
+ "question": "Which vector database should be used for a mid-scale RAG system?",
+ "mode": "non-academic",
+ "field": "cs",
+ "judged": [
+  {
+   "url": "https://arxiv.org/html/2506.00812",
+   "title": "VecFlow: A High-Performance Vector Data Management System for Filtered-Search on GPUs",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "arXiv paper on GPU filtered ANN search; solid research but only tangential to choosing a DB for mid-scale RAG."
+  },
+  {
+   "url": "https://qdrant.tech/articles/filtered-vector-search-acorn",
+   "title": "Filtered Vector Search: What ACORN Fixes, and What Fixes ACORN - Qdrant",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Qdrant's own benchmark of its filtered-search strategies; substantive but vendor-authored and narrow."
+  },
+  {
+   "url": "https://arxiv.org/html/2601.11557",
+   "title": "From HNSW to Information-Theoretic Binarization: Rethinking the Architecture of Scalable Vector Search",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Paper by authors from Moorcheh AI promoting their own binarization architecture against Pinecone/pgvector/Qdrant; off the mid-scale selection question."
+  },
+  {
+   "url": "https://tensoria.fr/en/blog/vector-database-comparison",
+   "title": "Pinecone vs Qdrant vs Weaviate vs pgvector: 100M Benchmark",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Engineering-first comparison of Pinecone, Qdrant, Weaviate and pgvector with scale-based recommendations and migration experience; directly answers the question."
+  },
+  {
+   "url": "https://launchlive.studio/blogs/vector-database-benchmarks-pgvector-qdrant-pinecone",
+   "title": "Vector DB Benchmarks 2026: pgvector vs Qdrant vs Pinecone",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Agency blog with benchmark claims and service plugs; methodology unverified and promotional."
+  },
+  {
+   "url": "https://inductivee.com/blog/vector-database-performance-benchmarks-2025",
+   "title": "Vector Database Comparison & Benchmarks 2025...",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Qualitative filtered-search comparison with a when-to-choose guide from an AI services firm; useful framing but dated and no data."
+  },
+  {
+   "url": "https://qdrant.tech/benchmarks",
+   "title": "Vector Search Benchmarks - Qdrant",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Qdrant's own benchmark page showing Qdrant winning; 2024 data, vendor-run."
+  },
+  {
+   "url": "https://markaicode.com/alternatives/pgvector-alternatives",
+   "title": "pgvector Alternatives 2026: When Postgres Vector Search Hits Its Limits",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Alternatives listicle with ad placement, explicitly not a controlled benchmark, favours Qdrant."
+  },
+  {
+   "url": "https://rivestack.io/blog/pgvector-vs-qdrant",
+   "title": "pgvector vs Qdrant (2026): Speed, Filtering, Cost, Ops",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Comparison of pgvector vs Qdrant from a managed-pgvector host; reasonable tradeoffs but vendor-slanted and limited to two options."
+  },
+  {
+   "url": "https://cognee.ai/best-vector-database",
+   "title": "Best Vector Database: Choosing for Search, RAG, and AI ...",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Long vendor-blog guide to vector DBs by use case; broad and current but generic and from an AI-memory product company."
+  },
+  {
+   "url": "https://pgxn.org/dist/pgContext/0.2.0/docs/benchmarks/pgvector.html",
+   "title": "pgvector / PostgreSQL Extension Network",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Project-run matched benchmark of pgContext vs pgvector vs Qdrant on GloVe-100 1.18M and 100k-1M corpora with methodology and reported losses, but by the vendor of one contender."
+  },
+  {
+   "url": "https://kalviumlabs.ai/blog/vector-databases-compared-pgvector-pinecone-qdrant-weaviate",
+   "title": "pgvector vs Pinecone vs Qdrant vs Weaviate (2026): Which We Actually Use in Production",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Consultancy write-up of production experience with pgvector, Pinecone, Qdrant and Weaviate with decision criteria, though some numbers are borrowed from vendor benchmarks."
+  },
+  {
+   "url": "https://arxiv.org/html/2409.17424",
+   "title": "Results of the Big ANN: NeurIPS'23 competition",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Academic report on Big ANN competition for filtered/sparse/streaming ANN algorithms; solid research but not about choosing a database for RAG."
+  },
+  {
+   "url": "https://nesyona.com/articles/best-vector-databases-for-rag",
+   "title": "Best Vector Databases for RAG 2026: 11 Compared & Ranked (Pinecone, Qdrant, Weaviate, pgvector) - Nesyona",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Listicle ranking 11 vector DBs by deployment shape with sensible guidance but no original measurements."
+  },
+  {
+   "url": "https://dev.to/fabwaseem/pgvector-vs-pinecone-vs-qdrant-benchmarked-for-rag-in-2026-56e4",
+   "title": "pgvector vs Pinecone vs Qdrant: Benchmarked for RAG in 2026 - DEV Community",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand 100k-vector benchmark of pgvector vs Qdrant with recall, latency and filtering, openly noting Pinecone was not run."
+  },
+  {
+   "url": "https://salttechno.ai/datasets/vector-database-performance-benchmark-2026",
+   "title": "Vector Database Benchmark 2026",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Consultancy dataset of vendor latency figures with unclear methodology and implausible-looking numbers, little verifiable evidence."
+  },
+  {
+   "url": "https://aiintelreport.com/enterprise-ai/best-vector-databases-rag-2026",
+   "title": "Best Vector Databases for RAG in 2026",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Ranked listicle drawing on second-hand benchmarks and promoting Iternal Blockify in its method section."
+  },
+  {
+   "url": "https://huggingface.co/blog/ImranzamanML/pgvector-vs-elasticsearch-vs-qdrant-vs-pinecone-vs",
+   "title": "pgvector vs Elasticsearch vs Qdrant vs Pinecone vs Weaviate: A 14-Case Benchmark",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Independent open-source 14-case benchmark of five vector DBs with methodology and findings on filtering, concurrency and pooling."
+  },
+  {
+   "url": "https://blog.redlinesoft.net/posts/vector-search-at-scale-pgvector-qdrant-pinecone",
+   "title": "Vector Search at Scale: pgvector vs. Qdrant vs. Pinecone",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short tutorial-style comparison of pgvector, Qdrant and Pinecone with rules of thumb but no measurements."
+  },
+  {
+   "url": "https://dev.to/krunalkanojiya/pinecone-vs-weaviate-vs-milvus-vs-qdrant-which-vector-db-in-2026-26dc",
+   "title": "Pinecone vs Weaviate vs Milvus vs Qdrant: Which Vector DB in 2026? - DEV Community",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "General opinionated comparison of four vector DBs with summary recommendations, largely second-hand figures."
+  },
+  {
+   "url": "https://arxiv.org/html/2606.14193",
+   "title": "Revisiting Filtered ANN Benchmarks: A Hardness-Controlled Benchmark Generator for Realistic Evaluation",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Academic paper on filtered ANN benchmark methodology; shows benchmarks are workload-sensitive, which is useful context, but it does not compare vector databases or advise on mid-scale RAG selection."
+  }
+ ],
+ "unreachable": []
+}

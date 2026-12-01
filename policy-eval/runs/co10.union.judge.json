@@ -1,0 +1,249 @@
+{
+ "id": "co10",
+ "judged_at": "2026-12-01",
+ "question": "What do practitioners say about teams that went back on splitting their system into services?",
+ "mode": "community-opinion",
+ "field": "opinion",
+ "judged": [
+  {
+   "url": "https://blog.naimmiah.com/the-surprising-pivot-of-amazon-prime-video-a-return-to-monolithic-architecture",
+   "title": "The Surprising Pivot of Amazon Prime Video: A Return to Monolithic Architecture",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Second-hand blog summary of Prime Video's move back to a monolith; thin, no primary analysis."
+  },
+  {
+   "url": "https://dev.to/kalyanidagde/from-monolith-to-microservices-lessons-learned-in-the-real-world-44i2",
+   "title": "DEV Community",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic pro-microservices migration lessons; not about reversing the split."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=25498079",
+   "title": "I've been merging microservices back into the monolith",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread of practitioners discussing merging microservices back into a monolith, with first-hand experiences."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=17499137",
+   "title": "Goodbye Microservices: From 100s of problem children to 1 superstar",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Large HN thread on Segment's return to a monolith with many practitioner critiques and counter-experiences."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=36382316",
+   "title": "How about just stop making microservices and go back to monoliths? Then you don’...",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread with some first-hand Amazon/Shopify comparison, but mostly general monolith vs microservices opinion."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=21853842",
+   "title": "We turned our monolith into a bunch of micro services almost 6 years ago to the ...",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread where practitioners share experiences of microservices regret and moving back to a monolith."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=23017160",
+   "title": "Why Segment Went Back to a Monolith",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread on Segment's return to a monolith with many practitioner comments on Conway's law and service ownership."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=30758723",
+   "title": "Microservices: Why Are We Doing This?",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread where practitioners describe reverting to monoliths and monorepos, with first-hand accounts."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=46257714",
+   "title": "Why Twilio Segment moved from microservices back to a monolith",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread with Segment engineer and others debating distributed monolith and shared-library tradeoffs."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=30077959",
+   "title": "Why our team cancelled our move to microservices",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread on a team cancelling its microservices move, with first-hand input such as Netflix service ratios."
+  },
+  {
+   "url": "https://dev.to/ciscoemerge/is-the-monolith-making-a-comeback-2o2e",
+   "title": "Is the Monolith Making a Comeback? - DEV Community",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Second-hand commentary on the Prime Video monolith move; the author works at Cisco, which sells platform tooling."
+  },
+  {
+   "url": "https://newsletter.resiliumlabs.com/p/respecting-what-came-before-premature-optimization-the-pitfalls-of-sensationalism-and-technology-fae0c7826808",
+   "title": "Respecting What Came Before, Premature Optimization, the Pitfalls of Sensationalism and Technology…",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand analysis by an ex-AWS engineer of the Prime Video move, adding context on changed requirements."
+  },
+  {
+   "url": "https://networkworld.com/article/972298/6-lessons-from-the-amazon-prime-video-serverless-vs-monolith-flap.html",
+   "title": "6 lessons from the Amazon Prime Video serverless vs. monolith flap",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Trade-press recap of the Prime Video case; on topic but second-hand with generic lessons."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=36663925",
+   "title": "Amazon Prime Video’s Microservices Move Doesn’t Lead to a Monolith After All",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "HN thread with practitioner anecdotes and critique on the Prime Video consolidation."
+  },
+  {
+   "url": "https://doi.org/10.3390/electronics13081452",
+   "title": "From Microservice to Monolith: A Multivocal Literature Review",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Peer-reviewed multivocal review of switching from microservices back to monolith, covering practitioner opinions and reasons."
+  },
+  {
+   "url": "https://zwischenzugs.com/2023/06/04/monoliths-microservervices-and-mainframes-reflections-on-amazon-prime-videos-monolith-move",
+   "title": "Monoliths, Microservervices and Mainframes",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Architect's detailed reflection on the Prime Video monolith move and practitioner reactions.",
+   "truncated": true
+  },
+  {
+   "url": "https://arxiv.org/pdf/2108.03384",
+   "title": "Design, Monitoring, and Testing of Microservices Systems: The Practitioners' Perspective",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Survey of 106 practitioners on microservices design/monitoring/testing; on microservices generally, not on reverting."
+  },
+  {
+   "url": "https://conf-micro.services/2023/papers/06-su-back-to-the-monolith.pdf",
+   "title": "Back to the Future: From Microservice to Monolith",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Multivocal literature review of microservice-to-monolith switch-backs (Istio, Prime Video, Segment, InVision) with reasons and practitioner opinions."
+  },
+  {
+   "url": "https://dev.to/chizurumchidimma/why-we-ditched-microservices-for-a-modular-monolith-lessons-learned-in-production-2ffn",
+   "title": "Why We Ditched Microservices for a Modular Monolith: Lessons Learned in Production - DEV Community",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic how-to on modular monolith migration with claimed lessons; little first-hand evidence.",
+   "truncated": true
+  },
+  {
+   "url": "https://blog.container-solutions.com/reflections-on-amazon-prime-videos-monolith-move",
+   "title": "Reflections on Amazon Prime Video’s Monolith Move",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Consultancy blog repost of the same reflection on Prime Video's move and reactions; substantive analysis."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=19382765",
+   "title": "Give Me Back My Monolith",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Large HN thread with practitioners' first-hand experiences of microservice pain and returning to monoliths.",
+   "truncated": true
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=35847988",
+   "title": "Prime Video service dumps microservices, cuts AWS bill 90%",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "HN thread with practitioner discussion of Prime Video's move, distributed monolith and context-dependence."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://medium.com/@devcommando/our-microservices-cost-300k-year-we-went-back-to-monolith-96a8414f81a7",
+   "reason": "Cloudflare challenge page in pagetext; WebFetch 403"
+  },
+  {
+   "url": "https://medium.com/@razkevich8/from-monoliths-to-microservices-and-back-a-decade-of-hard-won-lessons-f14484a7d588",
+   "reason": "Cloudflare challenge page in pagetext; WebFetch 403"
+  },
+  {
+   "url": "https://rebirth.devoteam.com/2023/07/13/prime-video-from-serverless-to-monolith",
+   "reason": "Empty pagetext; WebFetch DNS failure"
+  },
+  {
+   "url": "https://researchgate.net/publication/373487889_Back_to_the_Future_From_Microservice_to_Monolith",
+   "reason": "ResearchGate access-restricted page; WebFetch 403"
+  },
+  {
+   "url": "https://kuldeept.medium.com/why-we-killed-microservices-and-went-back-to-a-monolith-and-sleep-better-now-82006d21c264",
+   "reason": "Cloudflare challenge page from pagetext and HTTP 403 from WebFetch."
+  },
+  {
+   "url": "https://thenewstack.io/amazon-prime-videos-microservices-move-doesnt-lead-to-a-monolith-after-all",
+   "reason": "Cloudflare challenge via pagetext; WebFetch 403"
+  },
+  {
+   "url": "https://devops.com/microservices-amazon-monolithic-richixbw",
+   "reason": "Cloudflare challenge via pagetext; WebFetch 403"
+  }
+ ]
+}

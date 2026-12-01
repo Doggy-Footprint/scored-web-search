@@ -1,0 +1,282 @@
+{
+ "id": "na9",
+ "judged_at": "2026-12-01",
+ "question": "How well does server-side WebAssembly hold up for teams that actually shipped it?",
+ "mode": "non-academic",
+ "field": "cs",
+ "judged": [
+  {
+   "url": "https://dev.to/shubhamshaw/exploring-webassembly-on-the-server-beyond-the-browser-46e7",
+   "title": "Exploring WebAssembly on the Server Beyond the Browser - DEV Community",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Personal DEV post on prototyping server-side Wasm; first-hand but a prototype, not a shipped-team experience."
+  },
+  {
+   "url": "https://labhub.hopto.org/blog/ai/2026-03-17-webassembly-edge-computing-guide?lang=en",
+   "title": "WebAssembly & Edge Computing: Browser AI Inference, Cloudflare Workers, and IoT Wasm — LabHub Blog",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "General Wasm tutorial covering browser/edge/IoT; little on shipped server-side experience."
+  },
+  {
+   "url": "https://dokumen.pub/server-side-webassembly-building-portable-and-secure-multi-language-apps-1.html",
+   "title": "Server-Side WebAssembly: Building portable and secure multi-language apps 1 - DOKUMEN.PUB",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Pirated book copy (Server-Side WebAssembly); book is informed but front matter is advocacy and not about shipped-team outcomes."
+  },
+  {
+   "url": "https://jacar.es/en/wasi-preview-3-adoption-and-real-cases",
+   "title": "WASI preview 3: adoption and real cases - Jacar",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Blog on WASI preview 3 with unnamed anonymous production cases and honest friction notes; second-hand and unsourced."
+  },
+  {
+   "url": "https://javacodegeeks.com/2026/04/webassembly-in-2026-where-it-has-landed-what-wasi-0-2-changes-and-why-java-and-kotlin-developers-should-pay-attention-now.html",
+   "title": "WebAssembly in 2026: Where It Has Landed, What WASI 0.2 Changes, and Why Java and Kotlin Developers Should Pay Attention Now - Java Code Geeks",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Article assessing where server-side Wasm is production-ready (edge/FaaS/plugins) and where not, with some numbers."
+  },
+  {
+   "url": "https://byteiota.com/webassembly-production-2025-wasmgc-and-enterprise-adoption",
+   "title": "WebAssembly Production 2025: WasmGC and Enterprise Adoption",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Hype-heavy 2025 overview with a few sourced case studies (Sheets, Figma, Amex) but mostly browser and unsourced claims."
+  },
+  {
+   "url": "https://blog.cloudflare.com/python-workers",
+   "title": "Bringing Python to Workers using Pyodide and WebAssembly",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Cloudflare engineering post on Python Workers via Pyodide/Wasm with real implementation lessons; vendor promotes own product."
+  },
+  {
+   "url": "https://arxiv.org/html/2410.20984",
+   "title": "Overview of Current Challenges in Multi-Architecture Software Engineering and a Vision for the Future",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Multi-architecture software engineering vision paper; off-topic for server-side Wasm adoption."
+  },
+  {
+   "url": "https://javacodegeeks.com/2026/02/the-wasm-component-model-software-from-lego-bricks.html",
+   "title": "The WASM Component Model: Software from LEGO Bricks - Java Code Geeks",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Explainer on the Component Model, aggregated from other sources, little about teams' shipped experience.",
+   "truncated": true
+  },
+  {
+   "url": "https://gothartech.com/en/insights/rust-wasm-containers-2025",
+   "title": "The Five-Millisecond Cloud: Rust + WebAssembly Will (Sometimes) Replace Linux Containers — and That's the Point - Gothar",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Consultancy analysis of when Wasm beats containers, with a decision framework but second-hand figures and few named case studies.",
+   "truncated": true
+  },
+  {
+   "url": "https://tianpan.co/forum/t/webassembly-quietly-reached-41-production-adoption-wasi-1-0-lands-in-2026-and-nobodys-talking-about-it/567",
+   "title": "WebAssembly Quietly Reached 41% Production Adoption — WASI 1.0 Lands in 2026 and Nobody's Talking About It - General - 10x.pub",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Forum post citing a 41% adoption stat and one small personal experiment, with a cautious opinion on production readiness.",
+   "truncated": true
+  },
+  {
+   "url": "https://blog.cloudflare.com/exploring-webassembly-ai-services-on-cloudflare-workers",
+   "title": "Exploring WebAssembly AI Services on Cloudflare Workers",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Guest post by Latent AI on edge AI with Wasm on Workers; dated, promotional, not about production server-side experience."
+  },
+  {
+   "url": "https://jacar.es/en/fastly-compute-high-performance-edge-with-webassembly",
+   "title": "Fastly Compute: High-Performance Edge with WebAssembly",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2024 comparison of Fastly Compute and Cloudflare Workers; overview-level, limited real production evidence."
+  },
+  {
+   "url": "https://arcjet.com/blog/lessons-from-running-webassembly-in-production-with-go-wazero",
+   "title": "Lessons from running WebAssembly in production with Go & Wazero",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand lessons from running Rust-compiled Wasm in production Go services via Wazero by a vendor whose SDK uses it."
+  },
+  {
+   "url": "https://aioapex.com/en/blog/webassemblys-component-model-is-becoming-the-plugin-standard-nobody-voted-for-mu29mf1v",
+   "title": "WebAssembly Component Model: The New Plugin Standard",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "News-style piece citing CNCF survey and Amex use of wasmCloud; second-hand, focused on the Component Model."
+  },
+  {
+   "url": "https://shopifyseo.pro/blog/configuring-cloudflare-workers-fastly-compute-for-next-gen-image-transcoding-avif-webp-to-lower-mobile-bounce-rates-on-organic-landings",
+   "title": "Configuring Cloudflare Workers/Fastly Compute for Next-Gen Image Transcoding (AVIF/WebP) to Lower Mobile Bounce Rates on Organic Landings - shopifyseo.pro",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "SEO-style image transcoding guide for Shopify; not about the question."
+  },
+  {
+   "url": "https://refontelearning.com/blog/webassembly-on-the-server",
+   "title": "WebAssembly on the Server: What Changed for Clouds in 2026",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Training-vendor blog on 2026 Wasm server-side status (WASI 0.3, Wasmtime), mostly second-hand with some useful standards status.",
+   "truncated": true
+  },
+  {
+   "url": "https://shattered.io/cloudflare-workers-vs-fastly-compute-pricing-2026",
+   "title": "Cloudflare Workers vs Fastly Compute: $5 vs Quote [2026]",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Edge platform pricing comparison of Workers vs Fastly Compute; only tangential to how server-side Wasm holds up for shipped teams."
+  },
+  {
+   "url": "https://serverspotter.com/blog/best-cloudflare-workers-alternatives",
+   "title": "Best Cloudflare Workers Alternatives in 2026",
+   "judgment": "junk",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "AI-assisted affiliate directory listicle of Workers alternatives with no evidence on Wasm in production."
+  },
+  {
+   "url": "https://pockit.tools/blog/webassembly-wasi-2-component-model-beyond-browser-guide",
+   "title": "WebAssembly Beyond the Browser: WASI 2.0, the Component Model, and Why Wasm Is About to Change Everything - Pockit Blog",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "General WASI/Component Model explainer asserting production use at Cloudflare/Fastly without team-level experience reports."
+  },
+  {
+   "url": "https://blogs.abhipanseriya.dev/blog/cloudflare-workers-vs-fastly-compute-the-edge-runtime-decision",
+   "title": "Cloudflare Workers vs Fastly Compute (2026) — The Stack Dispatch",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Editorial comparison of Workers and Fastly Compute architectures; relevant to Wasm at the edge but second-hand and not about shipped-team outcomes."
+  },
+  {
+   "url": "https://javacodegeeks.com/2026/04/webassembly-in-2026-three-years-of-almost-ready.html",
+   "title": "WebAssembly in 2026: Three Years of \"Almost Ready\" - Java Code Geeks",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Critical analysis of why server-side Wasm keeps stalling despite real production uses, naming concrete gaps such as debugging and tooling."
+  },
+  {
+   "url": "https://meshworld.in/blog/web-dev/webassembly-production",
+   "title": "WebAssembly in Production: Real Use Cases Beyond Hello World",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Generic production Wasm primer with some useful runtime constraints (Workers threading, experimental WASI) but mostly explainer content."
+  },
+  {
+   "url": "https://dev.to/elysiumquill/why-webassembly-is-reshaping-cloud-computing-in-2026-a-practical-guide-2d34",
+   "title": "Why WebAssembly Is Reshaping Cloud Computing in 2026: A Practical Guide - DEV Community",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-person but thin hype-leaning overview of Wasm in cloud with unsourced claims and no concrete deployment details."
+  },
+  {
+   "url": "https://thebackenddevelopers.substack.com/p/webassembly-server-side-component",
+   "title": "WebAssembly Server-Side: Component Model, wasmCloud, and Spin in Production",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Newsletter overview of Component Model, wasmCloud and Spin that notes tooling rough edges but offers no named team case data."
+  },
+  {
+   "url": "https://books.google.de/books/about/Server_Side_WebAssembly.html?id=NR-KEQAAQBAJ&redir_esc=y",
+   "title": "Server-Side WebAssembly: Building portable and secure multi-language apps - Danilo Chiarlone - Google Books",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Google Books listing for a server-side Wasm book; only a publisher blurb, no evidence on shipped outcomes."
+  },
+  {
+   "url": "https://byteiota.com/wasi-0-3-0-webassembly-component-model-goes-production",
+   "title": "WASI 0.3.0: WebAssembly Component Model Goes Production",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Promotional-leaning article on WASI 0.3.0 with unsourced adoption stats, vendor-only examples, and a brief limitations section."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://faun.dev/toolbox/cloudflare-workers-vs-fastly-compute",
+   "reason": "pagetext got Cloudflare challenge; WebFetch returned 403."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2010.07115",
+   "reason": "PDF not extracted by pagetext; WebFetch returned only binary fragments, no readable text."
+  },
+  {
+   "url": "https://devstarsj.github.io/2026/02/09/webassembly-server-side-production",
+   "reason": "404 Not Found via pagetext and WebFetch"
+  }
+ ]
+}

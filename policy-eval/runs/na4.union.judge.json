@@ -1,0 +1,105 @@
+{
+ "id": "na4",
+ "judged_at": "2026-12-01",
+ "question": "How is Rust async runtime performance compared across tokio, async-std, and smol?",
+ "mode": "non-academic",
+ "field": "cs",
+ "judged": [
+  {
+   "url": "https://toolsku.com/en/blog/rust-async-runtime-comparison-2026",
+   "title": "Rust Async Runtimes 2026: Tokio vs async-std vs…",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Gives QPS/memory tables for the three runtimes but without methodology, with inconsistent code and self-contradicting claims."
+  },
+  {
+   "url": "https://abrarqasim.com/blog/rust-async-runtime-comparison-your-cargo-lock-already-chose",
+   "title": "Rust Async Runtime Comparison: Your Cargo.lock Already Chose - Abrarqasim Blogs",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Informed first-hand post on async-std deprecation, Send bounds and migration, but no performance data."
+  },
+  {
+   "url": "https://thebackenddevelopers.substack.com/p/event-driven-microservices-with-async",
+   "title": "Event-Driven Microservices with Async Rust: Patterns, Performance & Scalability",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic microservices post with a brief runtime summary citing unnamed benchmarks; no data."
+  },
+  {
+   "url": "https://matterai.so/guides/rust-networking-tokio-vs-async-std-vs-smol-for-async-network-programming",
+   "title": "Rust Async Runtimes Compared: tokio vs smol vs io_uring for Network Programming",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Architecture overview with qualitative performance table and no numbers; publisher is an AI code-review vendor."
+  },
+  {
+   "url": "https://github.com/smol-rs",
+   "title": "smol-rs · GitHub",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Org landing page for smol with repo list and star counts; no performance comparison."
+  },
+  {
+   "url": "https://pistack.xyz/posts/2026-09-03-rust-async-runtimes-tokio-async-std-smol-comparison",
+   "title": "Tokio vs async-std vs smol in 2026: Choosing the Right Rust Async Runtime",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Comparison with maintenance facts, star counts and decision matrix but no measured performance data."
+  },
+  {
+   "url": "https://moldstud.com/articles/p-rust-asynchronous-programming-comparing-tokio-with-other-libraries",
+   "title": "Rust Asynchronous Programming - Comparing Tokio with Other Libraries",
+   "judgment": "junk",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic SEO filler with unsourced statistics such as '30% better than async-std'; publisher is an agency."
+  },
+  {
+   "url": "https://mjmjmj.name/rust/async-rust-complete-guide",
+   "title": "Async Rust: The Complete Guide to Asynchronous Programming in Rust - SE with MJ",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "General async Rust tutorial with only a brief runtime comparison table and directional, uncited benchmarks (Tokio vs Go/Node), no tokio/async-std/smol performance data."
+  },
+  {
+   "url": "https://rustify.rs/articles/rust-async-runtimes-tokio-vs-async-std-2026",
+   "title": "Rust Async Runtimes: Tokio vs async-std vs smol 2026",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "On-topic runtime comparison but qualitative (ecosystem, downloads, design), no performance measurements, and promotes the publisher's paid Rust bootcamps."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10089155",
+   "reason": "Scanned patent PDF, no extractable text"
+  },
+  {
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11340942",
+   "reason": "Scanned patent PDF, no extractable text"
+  },
+  {
+   "url": "https://medium.com/@daxx5/tokio-is-fast-because-it-cheats-sort-of-2d0976ffb75e",
+   "reason": "Cloudflare challenge page; WebFetch returned 403"
+  }
+ ]
+}

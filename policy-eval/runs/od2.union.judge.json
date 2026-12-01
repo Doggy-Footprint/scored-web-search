@@ -1,0 +1,306 @@
+{
+ "id": "od2",
+ "judged_at": "2026-12-01",
+ "question": "What are the rate limits and retry semantics of the Anthropic Messages API?",
+ "mode": "official-docs",
+ "field": "ai",
+ "judged": [
+  {
+   "url": "https://platform.claude.com/docs/en/api/beta/organization/workspaces/rate_limits/update",
+   "title": "Set Workspace Rate Limits - Claude API Reference",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Admin API reference for setting workspace rate-limit overrides; primary docs but about configuring limits, not Messages API limit or retry semantics."
+  },
+  {
+   "url": "https://platform.claude.com/docs/en/api/beta/organization/workspaces/rate_limits",
+   "title": "Rate Limits - Claude API Reference",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Admin API reference listing workspace rate limits and limiter types; official but only tangential to Messages API retry behaviour."
+  },
+  {
+   "url": "https://docs.anthropic.com/en/api/creating-message-batches",
+   "title": "Create a Message Batch - Claude API Reference",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Message Batches create endpoint reference; on the Anthropic API but not about rate limits or retries."
+  },
+  {
+   "url": "https://platform.claude.com/docs/en/manage-claude/workspaces",
+   "title": "Workspaces - Claude Platform Docs",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Workspaces administration doc; mentions limits only as org management, little on rate-limit or retry semantics."
+  },
+  {
+   "url": "https://docs.anthropic.com/en/docs/build-with-claude/message-batches",
+   "title": "Batch processing - Claude Platform Docs",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Batch processing guide; related API but no rate-limit or retry content."
+  },
+  {
+   "url": "https://github.com/rajveer43/anthropic-sdk-python",
+   "title": "GitHub - rajveer43/anthropic-sdk-python · GitHub",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Old fork of the Anthropic Python SDK README (v0.3 era); outdated and thin on retries or rate limits."
+  },
+  {
+   "url": "https://github.com/ippontech/terraform-provider-anthropic/pull/408",
+   "title": "fix: retry non-idempotent SDK requests on 429 only by HectorBst · Pull Request #408 · ippontech/terraform-provider-anthropic · GitHub",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "PR discussion detailing SDK retry behaviour on 429/529, retry-after handling and caps; informed first-hand analysis of retry semantics."
+  },
+  {
+   "url": "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/web-search-tool",
+   "title": "Web search tool - Claude Platform Docs",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Web search tool doc; official but off the rate-limit and retry question."
+  },
+  {
+   "url": "https://github.com/johnathanchiu/actant/pull/61",
+   "title": "Leave Anthropic 429s to the SDK's own retries by johnathanchiu · Pull Request #61 · johnathanchiu/actant · GitHub",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "PR explaining the Anthropic SDK retries 429 itself (max_retries default 2, honors retry-after), a first-hand account of retry semantics."
+  },
+  {
+   "url": "https://docs.anthropic.com/en/api/files-metadata",
+   "title": "Get File Metadata - Claude API Reference",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Files metadata endpoint reference; only generic error codes, nothing on rate limits or retries."
+  },
+  {
+   "url": "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/python",
+   "title": "Python SDK - Claude Platform Docs",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Python SDK docs stating default retry policy (two retries, which statuses incl. 429 are retried)."
+  },
+  {
+   "url": "https://docs.anthropic.com/en/api/prompt-validation",
+   "title": "Using the Messages API - Claude Platform Docs",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Using the Messages API guide; on-topic API page but contains nothing on rate limits or retries."
+  },
+  {
+   "url": "https://docs.anthropic.com/en/release-notes/api",
+   "title": "Claude Platform release notes - Claude Platform Docs",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "API release notes with scattered rate-limit change entries; changelog, not a statement of semantics."
+  },
+  {
+   "url": "https://docs.anthropic.com/en/docs/claude-code/costs",
+   "title": "Manage costs effectively - Claude Code Docs",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Claude Code cost page; mentions org-level rate limits only tangentially for Claude Code."
+  },
+  {
+   "url": "https://docs.anthropic.com/en/api/files-content",
+   "title": "Download File - Claude API Reference",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Download File endpoint reference; only file error codes, nothing on rate limits or retries."
+  },
+  {
+   "url": "https://github.com/jt-mchorse/llm-eval-harness/issues/372",
+   "title": "judge retries: retry-after is ignored since #299 — a 429 with a 5 s window spends all 4 attempts in 3.5 s and exits 2, where the SDK client waits and succeeds · Issue #372 · jt-mchorse/llm-eval-harness · GitHub",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Issue with a reproduced 429 retry-after trace and notes on SDK retry-after / retry-after-ms handling and 60 s cap."
+  },
+  {
+   "url": "https://docs.anthropic.com/claude/reference/errors",
+   "title": "Claude API errors - Claude Platform Docs",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official errors page covering 429, retry-after header, x-should-retry and retries."
+  },
+  {
+   "url": "https://docs.anthropic.com/en/api/errors",
+   "title": "Claude API errors - Claude Platform Docs",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official errors page covering 429, retry-after header, x-should-retry and retries."
+  },
+  {
+   "url": "https://platform.claude.com/docs/en/api/organization/workspaces/rate_limits",
+   "title": "Rate Limits - Claude API Reference",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Admin API reference for per-workspace rate-limit overrides; not the Messages API limit or retry semantics."
+  },
+  {
+   "url": "https://docs.anthropic.com/en/api/messages-count-tokens",
+   "title": "Count tokens in a Message - Claude API Reference",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Token-counting endpoint reference; only tangential to rate limits."
+  },
+  {
+   "url": "https://docs.anthropic.com/en/docs/claude-code/troubleshooting",
+   "title": "Troubleshooting - Claude Code Docs",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Claude Code troubleshooting page; mentions retry/overload only in passing, not Messages API semantics."
+  },
+  {
+   "url": "https://learn.microsoft.com/en-us/microsoft-cloud/dev/dev-proxy/concepts/anthropic-529-overloaded-error",
+   "title": "Anthropic 529 overloaded_error: what it means and how to handle it - Dev Proxy",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Microsoft Learn page distinguishing 529, 429 and spend-cap errors with retry-after and backoff guidance, restating Anthropic docs accurately."
+  },
+  {
+   "url": "https://docs.claude.com/en/api/errors",
+   "title": null,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Anthropic errors reference covering 429/529, retry-after header and spend-cap behaviour."
+  },
+  {
+   "url": "https://docs.anthropic.com/en/docs/build-with-claude/token-counting",
+   "title": "Token counting - Claude Platform Docs",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official token-counting guide; no rate-limit or retry content."
+  },
+  {
+   "url": "https://platform.claude.com/docs/en/build-with-claude/fast-mode",
+   "title": "Fast mode - Claude Platform Docs",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official fast-mode doc with 429/retry-after and SDK retry behaviour, but specific to fast mode only."
+  },
+  {
+   "url": "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/ruby",
+   "title": "Ruby SDK - Claude Platform Docs",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Ruby SDK doc describing default automatic retries (2 retries on 408/409/429/5xx); SDK-level, not API semantics."
+  },
+  {
+   "url": "https://platform.claude.com/docs/en/api/http/beta/organization/workspaces/rate_limits/list",
+   "title": "List Workspace Rate Limits - Claude API Reference",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Beta API reference for listing workspace rate limits; admin configuration, not retry semantics."
+  },
+  {
+   "url": "https://docs.anthropic.com/en/docs/build-with-claude/search-results",
+   "title": "Search results - Claude Platform Docs",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Search results content-block feature doc; off-topic for rate limits and retries."
+  },
+  {
+   "url": "https://docs.anthropic.com/en/docs/build-with-claude/files",
+   "title": "Files API - Claude Platform Docs",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Files API guide; does not discuss Messages API rate limits or retry semantics beyond passing mentions, so off-topic."
+  },
+  {
+   "url": "https://github.com/NousResearch/hermes-agent/issues/26293",
+   "title": "fix(anthropic): SDK auto-retry + Retry-After 120s cap deadlock rate-limited Anthropic accounts · Issue #26293 · NousResearch/hermes-agent · GitHub",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand bug report describing SDK default max_retries=2, 429 with Retry-After and Tier 1 reset windows, but it is a third-party client issue, not authoritative on API semantics."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://github.com/Piebald-AI/claude-code-system-prompts/blob/main/system-prompts/data-claude-api-reference-python.md",
+   "reason": "404 not found via pagetext and WebFetch"
+  },
+  {
+   "url": "https://github.com/EnableEngineering/enable_agents/issues/13",
+   "reason": "404 not found via pagetext and WebFetch"
+  }
+ ]
+}

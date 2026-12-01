@@ -1,0 +1,197 @@
+{
+ "id": "nw6",
+ "judged_at": "2026-12-01",
+ "question": "What is the status of the EU proposal to require messaging services to scan private messages?",
+ "mode": "news",
+ "field": "news",
+ "judged": [
+  {
+   "url": "https://techradar.com/vpn/vpn-privacy-security/chat-control-eu-commissioner-backs-parliament-line-on-targeted-monitoring",
+   "title": "Chat Control: EU Commissioner backs Parliament line on targeted monitoring",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "TechRadar news report on Dec 2025 Commissioner Brunner remarks and trilogue start; on topic but dated relative to later developments."
+  },
+  {
+   "url": "https://le-vpn.com/chat-control-2026-vpn",
+   "title": "Chat Control 2026: the September 29 Trilogue Explained",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Detailed status recap through the Sept 2026 sixth trilogue with dates and votes; publisher is a VPN vendor but content is substantive."
+  },
+  {
+   "url": "https://numigtm.com/blog/chat-control-eu-csa-regulation-explained",
+   "title": "What Is EU Chat Control? The CSA Regulation Explained",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Long explainer with timeline through July 2026 and formal CSA Regulation context; publisher sells a meeting assistant and promotes it."
+  },
+  {
+   "url": "https://wespeakfreely.org/2026/07/10/chat-control-comes-in-two-versions-neither-respects-your-privacy",
+   "title": "Chat Control Comes in Two Versions. Neither Respects Your Privacy - SpeakFreely",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Opinion piece explaining Chat Control 1.0 vs 2.0 confusion in July 2026; useful framing but advocacy and second-hand."
+  },
+  {
+   "url": "https://mpg.de/25788438/chat-control-eu-client-side-scanning",
+   "title": "\"More monitoring, but not more protection\"",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Max Planck interview with an expert on the Council proposal from Nov 2025; credible expert analysis but outdated on status."
+  },
+  {
+   "url": "https://guptadeepak.com/eus-chat-control-proposal-balancing-child-protection-and-digital-rights",
+   "title": "EU Chat Control 2026: Where CSAR Talks Stand Now",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Status-focused explainer with dated legislative status section, trilogue dates, votes and regulation numbers as of Aug 2026."
+  },
+  {
+   "url": "https://stateofsurveillance.org/news/eu-chat-control-expires-april-3-scanning-ends-whats-next-2026",
+   "title": "Chat Control Is Dead. Long Live Chat Control.",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "April 2026 news on expiry of Chat Control 1.0 and Parliament vote; on topic but superseded by the July reinstatement."
+  },
+  {
+   "url": "https://wire.com/en/blog/chat-control-explained",
+   "title": "Chat Control 2026: What It Means for Encryption",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Wire blog with Sept 2026 status of Chat Control 1.0/2.0 and trilogue; vendor of encrypted messaging promotes its product but gives substantive status."
+  },
+  {
+   "url": "https://dialogociudadano.com/en/analysis/chat-control-eu-message-scanning-encryption-2026",
+   "title": "'Chat Control': Europe's plan to scan private messages collides with encryption — and the fight just changed shape — Diálogo Ciudadano",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Analysis piece summarizing deadlock timeline and encryption conflict; general and second-hand with little precise status."
+  },
+  {
+   "url": "https://fightchatcontrol.eu/chat-control-overview",
+   "title": "Chat Control 1.0 vs 2.0 - Fight Chat Control",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Advocacy site's dated explainer separating Chat Control 1.0 and 2.0 with current status and votes."
+  },
+  {
+   "url": "https://data.consilium.europa.eu/doc/document/ST-17104-2025-INIT/en/pdf",
+   "title": "data.consilium.europa.eu",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Council-registered Commission proposal COM(2025)797 to extend the interim regulation, primary text on the interim scanning regime's status."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Chat_Control",
+   "title": "Chat Control",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Wikipedia article on the CSA Regulation covering proposal history and positions, though flagged for LLM-written text."
+  },
+  {
+   "url": "https://thenewamerican.com/us/tech/the-scanners-are-coming-apple-microsoft-and-europes-chat-control",
+   "title": "The Scanners Are Coming: Apple, Microsoft, and Europe’s “Chat Control” - The New American",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Opinion piece on Apple, Microsoft and Chat Control scanning trends; only partly about the EU proposal's status."
+  },
+  {
+   "url": "https://techpolicy.press/how-europes-chat-control-regulation-could-compromise-american-communications",
+   "title": "How Europe’s “Chat Control” Regulation Could Compromise American Communications",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Legal opinion on how Chat Control would affect US data transfers; describes the proposal but focuses on a tangential angle."
+  },
+  {
+   "url": "https://continentalbrief.org/chat-control-eu-csam-regulation-explained",
+   "title": "What is Chat Control? EU CSAM regulation status in 2026",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Explainer with dated status of interim regulation and the permanent CSAR, with votes and regulation numbers."
+  },
+  {
+   "url": "https://closednetwork.io/eu-chat-control-the-fight-to-scan-every-private-message-live-tracker",
+   "title": "EU Chat Control: The Fight to Scan Every Private Message (Live Tracker)",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Dated live tracker of votes, trilogues and next steps on Chat Control 1.0 and 2.0."
+  },
+  {
+   "url": "https://patrick-breyer.de/en/posts/chat-control",
+   "title": "Chat Control: The EU’s CSAM scanner proposal",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Detailed dossier by an MEP covering the proposal, mandates, timeline and documents, though advocacy-oriented."
+  },
+  {
+   "url": "https://patrick-breyer.de/en/chat-control-2-0-trilogue-update-no-mass-scanning-deal-for-now-european-parliament-stands-firm-against-search-plans",
+   "title": "Chat Control 2.0 Trilogue Update: No mass scanning deal for now",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand advocacy update from a MEP on the 29 September trilogue outcome, with specifics on Council vs Parliament positions and next steps, though partisan."
+  },
+  {
+   "url": "https://europeanpirates.eu/scanning-the-horizon-where-the-eus-chat-control-proposal-stands-now",
+   "title": "Scanning the Horizon: Where the EU’s Chat Control Proposal Stands Now",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Party overview of Chat Control status as of early 2026; on topic but dated, advocacy-framed and thin on primary detail."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://nhimg.org/eu-chat-control-csa-regulation-and-encryption-guide",
+   "reason": "Cloudflare 'Just a moment' block page from pagetext; WebFetch returned HTTP 403."
+  },
+  {
+   "url": "https://consilium.europa.eu/en/press/press-releases/2025/11/26/child-sexual-abuse-council-reaches-position-on-law-protecting-children-from-online-abuse",
+   "reason": "Browser-check page via pagetext and HTTP 403 via WebFetch."
+  },
+  {
+   "url": "https://consilium.europa.eu/en/press/press-releases/2026/07/02/council-moves-to-reinstate-interim-measure-to-combat-child-sexual-abuse-online",
+   "reason": "Browser-check page via pagetext and HTTP 403 via WebFetch."
+  }
+ ]
+}

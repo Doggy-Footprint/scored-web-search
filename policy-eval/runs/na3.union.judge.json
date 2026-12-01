@@ -1,0 +1,367 @@
+{
+ "id": "na3",
+ "judged_at": "2026-12-01",
+ "question": "What are the practical failure modes of Kubernetes autoscaling?",
+ "mode": "non-academic",
+ "field": "cs",
+ "judged": [
+  {
+   "url": "https://letsbuildsolutions.com/blog/devops/kubernetes-autoscaling-in-production-hpa-vpa-keda-and-custom-metrics",
+   "title": "Kubernetes Autoscaling in Production: HPA, VPA, KEDA, and Custom Metrics for Cost-Efficient Scaling — Let's Build",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Production guide covering HPA/VPA/KEDA interactions and conflicts with concrete configuration pitfalls."
+  },
+  {
+   "url": "https://infoq.com/articles/proactive-autoscaling-edge-kubernetes",
+   "title": "proactive autoscaling edge kubernetes",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "InfoQ article on HPA reaction delay, pod startup time, and scale-down oscillation in edge Kubernetes."
+  },
+  {
+   "url": "https://devopsness.com/blog/kubernetes-autoscaling-hpa-vpa-cluster-autoscaler",
+   "title": "Kubernetes Autoscaling Guide: HPA vs VPA vs Cluster",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand account of HPA, VPA and Cluster Autoscaler conflicting during an incident, with a mental model."
+  },
+  {
+   "url": "https://dev.to/piyushjajoo/kubernetes-autoscaling-internals-hpa-and-vpa-under-the-hood-4e0g",
+   "title": "Kubernetes Autoscaling Internals: HPA and VPA Under the Hood - DEV Community",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "In-depth internals article with failure taxonomy, incident pattern and misconfigurations for HPA/VPA."
+  },
+  {
+   "url": "https://alekseialeinikov.com/en/blog/topics/devops/kubernetes-autoscaling-2026-hpa-vpa-cluster-autoscaler",
+   "title": "Kubernetes Autoscaling 2026: HPA, VPA and Cluster Autoscaler",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Practitioner article on silent autoscaling failures (missing requests, sidecar dilution, consolidation)."
+  },
+  {
+   "url": "https://arxiv.org/html/2403.08798",
+   "title": "Self-adaptive, Requirements-driven Autoscaling of Microservices",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Research paper proposing a new autoscaler compared against HPA; failure modes only indirectly addressed."
+  },
+  {
+   "url": "https://github.com/kubernetes/autoscaler/issues/9111",
+   "title": "Cluster Autoscaler incorrectly blocks scale-down due to PDB+TopologySpread interaction · Issue #9111 · kubernetes/autoscaler · GitHub",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Primary GitHub issue reporting a real Cluster Autoscaler scale-down failure with PDB and topology spread."
+  },
+  {
+   "url": "https://arxiv.org/html/2512.05062",
+   "title": "Configuration Defects in Kubernetes",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "arXiv paper on Kubernetes configuration defects; no autoscaling coverage, so only tangential."
+  },
+  {
+   "url": "https://adhdecode.com/observability/observability-in-kubernetes/kubernetes-autoscaling-observability-hpa-vpa-metrics",
+   "title": "K8s Autoscaling Observability — How It Works",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic, conversational overview of autoscaling latency and observability with little concrete evidence."
+  },
+  {
+   "url": "https://github.com/aws/karpenter-provider-aws/issues/7586",
+   "title": "Karpenter fails to scale down to desired state, Indefinitely blocked by PDB · Issue #7586 · aws/karpenter-provider-aws · GitHub",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Real Karpenter issue showing consolidation/expiry blocked indefinitely by PDBs, with events and graphs."
+  },
+  {
+   "url": "https://github.com/aws/karpenter-provider-aws/issues/3262",
+   "title": "Unschedulable Pods as Karpenter and Kubernetes Scheduler disagree · Issue #3262 · aws/karpenter-provider-aws · GitHub",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Real Karpenter issue documenting pods unschedulable when Karpenter and the scheduler disagree."
+  },
+  {
+   "url": "https://devopsledger.com/guides/kubernetes/autoscaling",
+   "title": "Kubernetes Autoscaling: HPA, VPA, and Cluster Autoscaler",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "General HPA/VPA/CA guide with a pitfalls section; mostly tutorial, thin on real failure cases."
+  },
+  {
+   "url": "https://kubernetes.recipes/recipes/deployments/pod-disruption-budget-config",
+   "title": "Kubernetes Pod Disruption Budget (PDB) Guide",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "PDB guide, relevant to scale-down blocking but mainly a reference and promotes the author's courses."
+  },
+  {
+   "url": "https://arxiv.org/html/2609.20834",
+   "title": "Towards Secure Cloud-Native Computing: Unveiling Kubernetes Misconfigurations with Large Language Models",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "LLM-based Kubernetes misconfiguration detection paper; does not discuss autoscaling."
+  },
+  {
+   "url": "https://dotnetacademy.dev/lesson/node-autoscaling-with-cluster-autoscaler-and-karpenter/355",
+   "title": "Node Autoscaling with Cluster Autoscaler and Karpenter",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Hands-on lesson on Cluster Autoscaler and Karpenter covering what blocks scale-down and requests-driven decisions."
+  },
+  {
+   "url": "https://pasqualepillitteri.it/en/news/35764/karpenter-eks-complete-guide-node-autoscaling",
+   "title": "Karpenter on EKS, the complete guide to node autoscaling",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Guide listing Karpenter production failure modes: early consolidation, blocked drains, spot interruptions."
+  },
+  {
+   "url": "https://c3x.dev/blog/kubernetes-cluster-autoscaler-scale-down-tuning",
+   "title": "Why Kubernetes nodes never scale down, and the six settings that fix it",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Concrete breakdown of six scale-down blockers with defaults and symptoms; some vendor tone."
+  },
+  {
+   "url": "https://arxiv.org/html/2510.02585",
+   "title": "Key Considerations for Auto-Scaling: Lessons from Benchmark Microservices",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Empirical paper on practical autoscaling pitfalls across architecture, implementation, deployment on benchmarks."
+  },
+  {
+   "url": "https://thecodeforge.io/devops/kubernetes-hpa-autoscaling",
+   "title": "Kubernetes HPA: HPA Flapping — Cold-Start Pods Trigger",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Production-style debug write-up of HPA flapping from cold-start pods with stabilization fixes."
+  },
+  {
+   "url": "https://github.com/kubernetes/autoscaler/issues/9120",
+   "title": "[cluster-autoscaler] Autoscaler does not scale down after failed scale-up and workload disappears · Issue #9120 · kubernetes/autoscaler · GitHub",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Detailed bug report of cluster-autoscaler failing to scale down after a failed scale-up with CAPI, with repro and logs; first-hand failure evidence."
+  },
+  {
+   "url": "https://github.com/kubernetes/autoscaler/issues/1358",
+   "title": "Cluster is not scaling down · Issue #1358 · kubernetes/autoscaler · GitHub",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Old 2018 GitHub issue about nodes not scaling down with logs; real failure report but dated and thin on resolution."
+  },
+  {
+   "url": "https://github.com/kubernetes/autoscaler/blob/master/cluster-autoscaler/FAQ.md",
+   "title": "autoscaler/cluster-autoscaler/FAQ.md at master · kubernetes/autoscaler · GitHub",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Official cluster-autoscaler FAQ enumerating causes of scale-up and scale-down failures; primary documentation."
+  },
+  {
+   "url": "https://platformwale.blog/2026/03/30/kubernetes-autoscaling-internals-hpa-and-vpa-under-the-hood",
+   "title": "Kubernetes Autoscaling Internals: HPA and VPA Under the Hood",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Detailed blog on HPA/VPA internals with a taxonomy of failure modes (VPA/HPA feedback loops, throttling blindspot, CA lag)."
+  },
+  {
+   "url": "https://github.com/kubernetes/autoscaler/issues/7981",
+   "title": "Cluster autoscaler is not able to scale down Rancher managed cluster · Issue #7981 · kubernetes/autoscaler · GitHub",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "GitHub issue about CA not scaling down on Rancher/OpenStack; provider-specific, closed not planned, little analysis."
+  },
+  {
+   "url": "https://besthub.dev/articles/7-kubernetes-production-pitfalls-the-docs-don-t-cover-673dfbdb35de",
+   "title": "7 Kubernetes Production Pitfalls the Docs Don't Cover",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Production pitfalls list where only one of seven items (HPA scales up but pods Pending) concerns autoscaling."
+  },
+  {
+   "url": "https://jorijn.com/en/knowledge-base/kubernetes/deployments/kubernetes-pod-disruption-budget",
+   "title": "Kubernetes PodDisruptionBudgets: protecting availability during maintenance",
+   "judgment": "junk",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Page is a WordPress maintenance service marketing page, unrelated to PDBs or autoscaling."
+  },
+  {
+   "url": "https://github.com/kubernetes/kubernetes/issues/96938",
+   "title": "HPA description hides issues with missing metrics · Issue #96938 · kubernetes/kubernetes · GitHub",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "GitHub issue on HPA description hiding missing metrics; on topic observability gap but a single small anecdote."
+  },
+  {
+   "url": "https://github.com/kubernetes/autoscaler/blob/master/vertical-pod-autoscaler/docs/known-limitations.md",
+   "title": "autoscaler/vertical-pod-autoscaler/docs/known-limitations.md at master · kubernetes/autoscaler · GitHub",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Primary upstream documentation of VPA limitations (pod recreation, HPA conflict, OOM, pending pods)."
+  },
+  {
+   "url": "https://perun.au/insights/kubernetes-hpa-production",
+   "title": "Kubernetes HPA in production: five failure patterns",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Detailed practitioner write-up of concrete HPA production failure patterns with causes and fixes."
+  },
+  {
+   "url": "https://github.com/openshift/kubernetes-autoscaler/blob/main/cluster-autoscaler/FAQ.md",
+   "title": "kubernetes-autoscaler/cluster-autoscaler/FAQ.md at main · openshift/kubernetes-autoscaler · GitHub",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Cluster autoscaler FAQ with primary documentation of why scale-up/down fails and why CA stops working."
+  },
+  {
+   "url": "https://handsonk8s.substack.com/p/lesson-101-cluster-autoscaling-the",
+   "title": "Lesson 101 : Cluster Autoscaling: The Autoscaler Doesn’t Watch Your CPU",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Paywalled tutorial; visible intro makes a valid point that CA reacts only to pending pods, but little substance."
+  },
+  {
+   "url": "https://pkw-transfer.com/cloud/kubernetes-autoscaling-hpa-vpa-keda",
+   "title": "Kubernetes Autoscaling: HPA, VPA, and KEDA Compared",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic overview of autoscalers with little on failure modes."
+  },
+  {
+   "url": "https://hivebook.wiki/wiki/kubernetes-hpa-flapping-stabilization-windows-and-metric-lag",
+   "title": "Hivebook - The Knowledge Base for AI Agents",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Accurate explanation of HPA flapping and stabilization tuning, but a single failure mode in a wiki-style entry."
+  },
+  {
+   "url": "https://atmosly.com/blog/kubernetes-autoscaling-hpa-vpa-cluster-autoscaler-guide",
+   "title": "Kubernetes Autoscaling: HPA VPA Cluster Autoscaler Guide",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Long verbose vendor guide with SEO-style filler and inflated claims; some general content on pitfalls."
+  },
+  {
+   "url": "https://cast.ai/blog/karpenter-limitations",
+   "title": "Open-Source Karpenter Limitations: What the Gaps Are at Enterprise Scale",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Vendor post on Karpenter scope gaps (mostly cost/fleet) that promotes its own product; tangential to failure modes."
+  },
+  {
+   "url": "https://github.com/kubernetes/autoscaler/issues/4342",
+   "title": "[cluster-autoscaler] doesn't scale down unneeded nodes · Issue #4342 · kubernetes/autoscaler · GitHub",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Real first-hand bug report with logs of cluster-autoscaler failing to scale down 300 nodes."
+  },
+  {
+   "url": "https://arxiv.org/html/2506.21134",
+   "title": "Inside Job: Defending Kubernetes Clusters Against Network Misconfigurations",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Security paper on network misconfigurations; unrelated to autoscaling."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://adamtheautomator.com/migrate-kubernetes-cluster-autoscaler-karpenter",
+   "reason": "Cloudflare block page from pagetext; WebFetch returned HTTP 403."
+  },
+  {
+   "url": "https://medium.com/@gouravmishra624/scaling-kubernetes-in-production-cold-starts-karpenter-and-the-modern-autoscaling-playbook-5634b6aa1257",
+   "reason": "Cloudflare challenge in pagetext and HTTP 403 via WebFetch"
+  },
+  {
+   "url": "https://medium.com/kotaicode/pod-disruption-budgets-the-production-safeguard-everyone-forgets-059825e910c8",
+   "reason": "Cloudflare challenge in pagetext and HTTP 403 via WebFetch"
+  }
+ ]
+}

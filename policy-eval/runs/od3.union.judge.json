@@ -1,0 +1,185 @@
+{
+ "id": "od3",
+ "judged_at": "2026-12-01",
+ "question": "How is authentication configured in the current version of Next.js App Router?",
+ "mode": "official-docs",
+ "field": "cs",
+ "judged": [
+  {
+   "url": "https://nextjs.org/docs/app/getting-started/proxy.md",
+   "title": "--- title: Proxy description: Learn how to use Proxy",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "Official Proxy getting-started page; current (v16) but only touches auth via optimistic checks, not configuration."
+  },
+  {
+   "url": "https://nextjs.org/learn/dashboard-app/adding-authentication",
+   "title": "App Router: Adding Authentication",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "Official Next.js Learn chapter walking through NextAuth.js setup, Proxy route protection and useActionState on the current App Router."
+  },
+  {
+   "url": "https://nextjs.org/docs/13/app",
+   "title": "Introduction: App Router",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "Version 13 App Router intro; outdated and has no authentication content."
+  },
+  {
+   "url": "https://nextjs.org/docs/app/guides/upgrading/version-16",
+   "title": "How to upgrade to version 16",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "Official v16 upgrade guide; relevant to current-version rot (middleware to proxy) but contains no auth configuration."
+  },
+  {
+   "url": "https://nextjs.org/docs/13/pages/building-your-application/routing/authenticating",
+   "title": "Authenticating",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "Official v13 Pages Router authentication patterns; real auth content but outdated and for the wrong router."
+  },
+  {
+   "url": "https://nextjs.org/docs/14/app",
+   "title": "App Router",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "Version 14 App Router intro with FAQ; no authentication content and outdated."
+  },
+  {
+   "url": "https://nextjs.org/docs/messages/middleware-to-proxy",
+   "title": "Renaming Middleware to Proxy",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "Official note on renaming Middleware to Proxy; explains a current change that affects auth setup but has no auth detail."
+  },
+  {
+   "url": "https://nextjs.org/learn/dashboard-app",
+   "title": "App Router",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "Learn course landing page that only lists authentication as a chapter."
+  },
+  {
+   "url": "https://nextjs.org/docs/app/api-reference/file-conventions/proxy",
+   "title": "proxy.js",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "Official proxy.js API reference for the current version, including notes on its role in auth checks and warnings to verify auth in Server Functions."
+  },
+  {
+   "url": "https://clerk.com/docs/reference/nextjs/app-router/auth",
+   "title": "auth() - App Router - Next.js",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "Clerk docs for auth() in App Router with current details (Cache Components, Suspense); substantive but vendor-specific and promotes Clerk."
+  },
+  {
+   "url": "https://nextjs.org/docs/app/guides/upgrading/codemods",
+   "title": "Codemods",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Codemod upgrade docs; only tangentially relevant to auth configuration."
+  },
+  {
+   "url": "https://nextjs.org/docs/app/api-reference/file-conventions/proxy.md",
+   "title": "--- title: proxy.js description: API reference for the proxy.js file.",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official proxy.js reference; auth is only a use case, not configuration guidance."
+  },
+  {
+   "url": "https://nextjs.org/docs/app/guides/backend-for-frontend",
+   "title": "How to use Next.js as a backend for your frontend",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official BFF guide on route handlers and proxy; auth only incidental."
+  },
+  {
+   "url": "https://nextjs.org/docs/app/getting-started/proxy",
+   "title": "Proxy",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Proxy intro; notes it is not a full auth solution, so only tangential."
+  },
+  {
+   "url": "https://nextjs.org/blog/building-apis-with-nextjs",
+   "title": "Building APIs with Next.js",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Vercel-published API blog with a brief auth FAQ and Vercel deployment promotion; thin on auth config."
+  },
+  {
+   "url": "https://nextjs.org/docs/app/guides/authentication-with-cache-components",
+   "title": "How to implement authentication with Cache Components",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official guide on session reads and authenticated UI under Cache Components, current-version auth patterns."
+  },
+  {
+   "url": "https://nextjs.org/docs/app/api-reference/functions/unauthorized",
+   "title": "unauthorized",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official reference for experimental unauthorized(); covers one auth-error piece and requires an experimental flag."
+  },
+  {
+   "url": "https://rc.nextjs.org/docs/app/building-your-application/authentication",
+   "title": "How to implement authentication in Next.js",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Next.js authentication guide covering auth, sessions, authorization and current-version notes."
+  }
+ ],
+ "unreachable": []
+}

@@ -1,0 +1,215 @@
+{
+ "id": "co1",
+ "judged_at": "2026-12-01",
+ "question": "What do practitioners say about whether AI coding assistants actually improve their productivity?",
+ "mode": "community-opinion",
+ "field": "opinion",
+ "judged": [
+  {
+   "url": "https://news.ycombinator.com/item?id=43815033",
+   "title": "AI Coding assistants provide little value because a programmer's job is to think",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread with ~200 practitioner comments on an essay arguing AI assistants add little; mixed anecdotes, partly off the productivity measurement angle."
+  },
+  {
+   "url": "https://arxiv.org/html/2607.01904",
+   "title": "AI Writes Faster Than Humans Can Review: A Longitudinal Study of an Enterprise 2x Mandate",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Longitudinal DiD study of 802 developers/196k PRs showing ~12% PR throughput gain and doubled review load; quantitative evidence, though not practitioner opinion."
+  },
+  {
+   "url": "https://vibegraveyard.ai/story/metr-ai-slows-experienced-developers-study",
+   "title": "METR study finds experienced developers were 19% slower...",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Secondary summary of the METR RCT (19% slower, believed 20% faster); accurate but second-hand."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=46820924",
+   "title": "How AI assistance impacts the formation of coding skills",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread (347 comments) on Anthropic skill-formation study with many practitioner views on productivity vs learning, plus the study's finding of no significant speedup."
+  },
+  {
+   "url": "https://arxiv.org/html/2604.16399",
+   "title": "IACDM: Interactive Adversarial Convergence Development Methodology -- A Structured Framework for AI-Assisted Software Development",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Methodology framework paper for AI-assisted development; mentions METR finding only in passing, tangential to practitioner productivity views."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=46542036",
+   "title": "AI coding assistants are getting worse?",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Large HN thread (738 comments) with first-hand practitioner reports on AI coding assistant quality and value."
+  },
+  {
+   "url": "https://arxiv.org/html/2510.24265",
+   "title": "The Fast and Spurious: Developer Productivity with GenAI",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Peer-reviewed study of how GenAI adoption affects multiple dimensions of developer productivity, with developer-reported evidence."
+  },
+  {
+   "url": "https://arxiv.org/html/2611.15310",
+   "title": "Technical Debt Risks in AI-Assisted Software Development: Insights from Practitioners",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Survey (n=137) plus 20 interviews of practitioners on technical debt risks and benefits of AI assistants; direct practitioner evidence (fetched via abs page)."
+  },
+  {
+   "url": "https://arxiv.org/html/2611.18939",
+   "title": "Level Up! AI-Driven Challenges and Adaptations to Code Review Practices",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Microsoft mixed-methods study (24 interviews, 2,590 survey responses) of how AI-driven code volume shapes review work; relevant practitioner evidence on productivity bottlenecks."
+  },
+  {
+   "url": "https://x.com/METR_Evals/status/2026355544668385373",
+   "title": "METR on X: \"Since early 2025, we've been studying how AI tools impact productivity among developers. Previously, we found a 20% slowdown. That finding is now outdated. Speedups now seem likely, but changes in developer behavior make our new results unreliable. We’re working to address this.\" / X",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "METR's own thread announcing its earlier 19% slowdown finding is outdated, with selection-effect caveats; primary, on-topic."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=45347197",
+   "title": "State of AI-assisted software development",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread on Google DORA survey; some practitioner remarks but mostly tangential debate."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=45230677",
+   "title": "AI coding",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Large HN thread with many first-hand practitioner opinions on AI coding productivity."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=47077676",
+   "title": "Productivity gains from AI coding assistants haven’t budged past 10%",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread where practitioners discuss why AI gains are limited by bottlenecks like review and decisions."
+  },
+  {
+   "url": "https://paddo.dev/blog/ai-developer-productivity-myth",
+   "title": "The 10x AI Developer is a Myth",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Second-hand blog roundup of studies (METR, Faros, GitClear) with opinionated framing."
+  },
+  {
+   "url": "https://arxiv.org/html/2601.18341",
+   "title": "Agentic Much? Adoption of Coding Agents on GitHub",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Empirical arXiv study of coding-agent adoption on GitHub; about adoption, not practitioner-perceived productivity."
+  },
+  {
+   "url": "https://arxiv.org/html/2606.14796",
+   "title": "Faster Code, Deeper Debt? A Multivocal Literature Review on Technical Debt and Its Early Signs in LLM-Assisted Software Development",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Literature review on technical debt from LLM-assisted coding; only tangential to productivity opinions."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=44522772",
+   "title": "Measuring the impact of AI on experienced open-source developer productivity",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN discussion of METR RCT with detailed practitioner reactions on productivity."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=47388646",
+   "title": "Ask HN: How is AI-assisted coding going for you professionally?",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Ask HN with hundreds of first-hand professional accounts of AI-assisted coding outcomes."
+  },
+  {
+   "url": "https://arxiv.org/html/2603.28592v1",
+   "title": "Debt Behind the AI Boom: A Large-Scale Empirical Study of AI-Generated Code in the Wild",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Empirical study of technical debt in AI-authored commits; rigorous but measures code quality, not practitioners' views on productivity, so only tangential."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=45503867",
+   "title": "Vibe engineering",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread with hundreds of practitioner comments on whether AI coding tools help their work, directly on topic first-hand opinion."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://towardsdatascience.com/developers-felt-20-faster-with-ai-they-were-19-slower",
+   "reason": "pagetext returned Cloudflare block page; WebFetch got HTTP 403"
+  },
+  {
+   "url": "https://metr.org/Early_2025_AI_Experienced_OS_Devs_Study-paper.pdf",
+   "reason": "PDF not extracted by pagetext and WebFetch returned only unreadable binary."
+  }
+ ]
+}

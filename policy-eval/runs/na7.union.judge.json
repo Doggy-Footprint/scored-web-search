@@ -1,0 +1,146 @@
+{
+ "id": "na7",
+ "judged_at": "2026-12-01",
+ "question": "How do teams find and fix memory leaks in long-running JVM and Node.js services?",
+ "mode": "non-academic",
+ "field": "cs",
+ "judged": [
+  {
+   "url": "https://sharafath.hashnode.dev/my-node-js-server-was-leaking-memory-in-production-here-s-how-i-found-it",
+   "title": "Memory Leaks in Node.js Garbage Collection , How to Debug",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand Node.js production leak incident write-up with heap/GC explanation and debugging approach."
+  },
+  {
+   "url": "https://javacodegeeks.com/2025/09/diagnosing-jvm-memory-leaks-in-production-tools-techniques-and-prevention-patterns.html",
+   "title": "Diagnosing JVM Memory Leaks in Production: Tools, Techniques, and Prevention Patterns - Java Code Geeks",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Detailed JVM production leak diagnosis guide covering symptoms, heap dumps and GC logs."
+  },
+  {
+   "url": "https://wise-hustlers.com/blog/nodejs-memory-leak-debugging",
+   "title": "Node.js Memory Leaks: How to Find Them Before They Find Production",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Concrete Node.js heap-snapshot comparison workflow with common causes and code, though published by an agency with promo banners."
+  },
+  {
+   "url": "https://dev.to/_d7eb1c1703182e3ce1782/nodejs-memory-management-and-profiling-find-and-fix-memory-leaks-in-2026-od4",
+   "title": "Node.js Memory Management and Profiling: Find and Fix Memory Leaks in 2026 - DEV Community",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Practical Node.js leak detection and fix guide with heap snapshot comparison and monitoring code."
+  },
+  {
+   "url": "https://timesofcloud.com/java/memory-leaks",
+   "title": "Java Memory Leaks and How to Find Them -",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic Java leak causes list with code patterns; little on production diagnosis workflow."
+  },
+  {
+   "url": "https://thecodeforge.io/java/jvm-memory-debugging",
+   "title": "JVM Memory Issues in Production: 14.2 Million",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Long production-incident debugging guide for JVM OOM, heap dumps and dominator tree analysis.",
+   "truncated": true
+  },
+  {
+   "url": "https://c-sharpcorner.com/article/how-to-detect-and-fix-memory-leaks-in-java-applications",
+   "title": "How to Detect and Fix Memory Leaks in Java Applications",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic Java leak tutorial on a content platform, with standard causes and tool mentions but thin depth."
+  },
+  {
+   "url": "https://oneuptime.com/blog/post/2026-01-26-nodejs-memory-leak-profiling/view",
+   "title": "How to Profile Node.js Applications for Memory Leaks",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Hands-on Node.js heap snapshot and allocation timeline profiling guide with a leaking example."
+  },
+  {
+   "url": "https://howtodoinjava.com/devops/how-to-debug-a-java-memory-leak-step-by-step",
+   "title": "How to Debug a Java Memory Leak Step by Step",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Step-by-step Java leak debugging with jcmd, heap dumps, MAT and before/after measurements."
+  },
+  {
+   "url": "https://techinsights.manisuec.com/nodejs/memory-management-debugging",
+   "title": "Node.js Memory Management and Debugging",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Detailed Node.js memory model and leak diagnosis guide (heapUsed vs rss, snapshot diffing, retainers)."
+  },
+  {
+   "url": "https://docs.oracle.com/en/java/javase/21/troubleshoot/troubleshooting-memory-leaks.html",
+   "title": "3 Troubleshoot Memory Leaks - Java",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Oracle JDK 21 troubleshooting chapter on diagnosing heap and native memory leaks."
+  },
+  {
+   "url": "https://netguru.com/blog/node-js-memory-leaks",
+   "title": "Node.js Memory Leaks: Find, Diagnose, and Fix Them",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Substantive Node.js leak patterns and snapshot workflow, but a consultancy blog that ends in a sales pitch and cites another blog second-hand."
+  },
+  {
+   "url": "https://browserless.io/blog/java-memory-leak",
+   "title": "How to Detect & Fix Java Memory Leaks",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Generic Java leak guide that pivots to promoting the publisher's managed-browser product."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://medium.com/@Nexumo_/find-the-leak-debugging-node-js-memory-issues-316afa8da44e",
+   "reason": "Cloudflare challenge via pagetext; WebFetch returned HTTP 403."
+  },
+  {
+   "url": "https://dev.to/samson_tanimawo/memory-leak-detection-in-long-running-services-3o45",
+   "reason": "404 page; WebFetch returned HTTP 404."
+  },
+  {
+   "url": "https://agilesoftlabs.com/blog/2026/03/nodejs-memory-leaks-production-debug",
+   "reason": "Not Found page; WebFetch returned HTTP 404."
+  }
+ ]
+}

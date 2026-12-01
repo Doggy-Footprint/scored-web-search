@@ -1,0 +1,172 @@
+{
+ "id": "co5",
+ "judged_at": "2026-12-01",
+ "question": "What are practitioners' complaints about the current state of MLOps tooling?",
+ "mode": "community-opinion",
+ "field": "opinion",
+ "judged": [
+  {
+   "url": "https://arxiv.org/html/2304.00078.pdf",
+   "title": "A Meta-Summary of Challenges in Building Products with ML Components",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Meta-summary of 50 practitioner studies on ML product challenges; tooling is one part, but it is first-hand-derived evidence."
+  },
+  {
+   "url": "https://arxiv.org/html/2504.12477",
+   "title": "Towards Conversational AI for Human-Machine Collaborative MLOps",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Research paper proposing an LLM agent for Kubeflow MLOps; mentions MLOps complexity only as motivation."
+  },
+  {
+   "url": "https://techinterview.org/post/3233475469/best-mlops-platform",
+   "title": "What actually matters when you pick an MLOps platform",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Opinion blog on choosing MLOps platforms noting catches such as lock-in, cost scaling and ops burden; second-hand and generic."
+  },
+  {
+   "url": "https://arxiv.org/html/2604.06414",
+   "title": "Reproducibility Beyond Artifacts: Interactional Support for Collaborative Machine Learning",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "CHI extended abstract on collaborative ML reproducibility from a clinical deployment; only tangential to tooling complaints."
+  },
+  {
+   "url": "https://nexnodo.com/blog/mlops-on-kubernetes-with-mlflow-and-kubeflow",
+   "title": "MLOps on Kubernetes: Managing the Model Lifecycle with MLflow and Kubeflow",
+   "judgment": "junk",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Hosting vendor blog promoting its Kubernetes catalog and GPU nodes with no practitioner complaints."
+  },
+  {
+   "url": "https://thesequence.substack.com/p/-the-mlops-space-is-getting-crowded",
+   "title": "Ⓜ️🌀 The MLOps Space is Getting Crowded and Confusing",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2021 editorial noting MLOps market is crowded and confusing, thin and dated, followed by funding news."
+  },
+  {
+   "url": "https://arxiv.org/html/2606.06535",
+   "title": "Architecturally Significant MLOps Guidelines for ML Model Integration and Deployment: a Gray Literature Review",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Gray literature review of architectural MLOps guidelines; on-topic but about guidance rather than tooling complaints."
+  },
+  {
+   "url": "https://bcloud.consulting/en/blog/mlops-consolidation-2025-wandb-coreweave-que-herramientas-usar",
+   "title": "MLOps Consolidation 2025: Weights & Biases Sold to CoreWeave - What Tools to Use Now",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Consultancy blog on W&B/Neptune consolidation, pricing and lock-in worries; relevant but second-hand and promotes its own migration services."
+  },
+  {
+   "url": "https://thesequence.substack.com/p/neptune2",
+   "title": "Guest post: How to setup MLOps at a reasonable scale: tips, tool stacks, and templates from companies that did",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2022 neptune.ai guest post with practitioner quotes on MLOps stacks; mostly advice and curation, little on complaints, and outdated."
+  },
+  {
+   "url": "https://aiacceleratorinstitute.com/llmops-tools-of-choice-2025",
+   "title": "LLMOps Tools of Choice Report 2026",
+   "judgment": "junk",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Landing page gating a report download with teaser claims and sponsor ads; no substantive evidence on the page."
+  },
+  {
+   "url": "https://ar5iv.labs.arxiv.org/html/2206.13655",
+   "title": "Deployment of ML Models using Kubeflow on Different Cloud Providers",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Student project report on deploying with Kubeflow including limitations; single-tool and dated, only tangential to practitioner complaints."
+  },
+  {
+   "url": "https://dev.to/rynld/too-many-tools-26gc",
+   "title": "DEV Community",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short DEV forum thread complaining of too many DevOps tools; first-hand but thin and not MLOps-specific."
+  },
+  {
+   "url": "https://ethical.institute/reports/state-of-ml-2025",
+   "title": "The State of Production ML 2025 - MLOps Practitioner Survey",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Practitioner survey data (135 responses) on production challenges, tooling gaps and tool adoption; direct evidence for tooling pain points."
+  },
+  {
+   "url": "https://arxiv.org/html/2503.15577",
+   "title": "arxiv.org",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Academic MLOps lifecycle/maturity/tools paper; touches deployment complexity but offers a framework, not practitioner complaints about tooling."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://sciencedirect.com/science/article/pii/S0950584926000182",
+   "reason": "Cloudflare error page via pagetext; WebFetch returned 403."
+  },
+  {
+   "url": "https://elsevier.es/en-revista-journal-innovation-knowledge-376-pdf-download-S2444569X24001768",
+   "reason": "PDF not extracted; WebFetch returned unreadable binary PDF."
+  },
+  {
+   "url": "https://markaicode.com/vs/mlflow-vs-kubeflow",
+   "reason": "410 Gone, content removed."
+  },
+  {
+   "url": "https://medium.com/@kanerika/mlflow-vs-kubeflow-vs-w-b-which-mlops-tool-fits-your-stack-b59007460b25",
+   "reason": "pagetext returned a block/captcha page and WebFetch returned HTTP 403"
+  },
+  {
+   "url": "https://researchgate.net/publication/403771320_A_Systematic_Review_of_MLOps_Tools_Tool_Adoption_Lifecycle_Coverage_and_Critical_Insights",
+   "reason": "pagetext returned a block/captcha page and WebFetch returned HTTP 403"
+  },
+  {
+   "url": "https://dl.acm.org/doi/10.1145/3793653.3793785",
+   "reason": "pagetext returned a block/captcha page and WebFetch returned HTTP 403"
+  },
+  {
+   "url": "https://sciencedirect.com/science/article/pii/S2444569X24001768",
+   "reason": "pagetext returned a block/captcha page and WebFetch returned HTTP 403"
+  }
+ ]
+}

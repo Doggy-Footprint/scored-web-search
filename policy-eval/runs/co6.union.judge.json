@@ -1,0 +1,207 @@
+{
+ "id": "co6",
+ "judged_at": "2026-12-01",
+ "question": "What do practitioners say about junior developers becoming dependent on AI coding assistants?",
+ "mode": "community-opinion",
+ "field": "opinion",
+ "judged": [
+  {
+   "url": "https://arxiv.org/html/2602.03593",
+   "title": "Beyond the Commit: Developer Perspectives on Productivity with AI Coding Assistants",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "ICSE-SEIP study with 2989 survey responses and 11 interviews at BNY Mellon, surfacing long-term factors like technical expertise and ownership."
+  },
+  {
+   "url": "https://techcrunch.com/2025/03/14/ai-coding-assistant-cursor-reportedly-tells-a-vibe-coder-to-write-his-own-damn-code",
+   "title": "ai coding assistant cursor reportedly tells a vibe coder to write his own damn code",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "News on Cursor refusing to write code for a vibe coder; anecdotal, no practitioner views on junior dependence."
+  },
+  {
+   "url": "https://addyo.substack.com/p/avoiding-skill-atrophy-in-the-age",
+   "title": "Avoiding Skill Atrophy in the Age of AI",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Addy Osmani's first-hand analysis of skill atrophy and cognitive offloading with AI assistants, with cited research and mitigations.",
+   "truncated": true
+  },
+  {
+   "url": "https://news.ycombinator.com/threads?id=softirq",
+   "title": "Hacker Newsnew | past | comments | ask | show | jobs | submit | softirq's commentslogin",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "A single user's HN comment history, mostly unrelated to junior dependence; no mention of juniors."
+  },
+  {
+   "url": "https://addyo.substack.com/p/ai-wont-kill-junior-devs-but-your",
+   "title": "AI Won't Kill Junior Devs - But Your Hiring Strategy Might",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Osmani's analysis of how AI affects junior developers and hiring, directly on topic with practitioner perspective."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=41340777",
+   "title": "Karpathy on VS Code Cursor and Sonnet 3.5 vs. GitHub Copilot",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "HN thread on Karpathy using Cursor vs Copilot; mostly tool comparison, little on junior dependence.",
+   "truncated": true
+  },
+  {
+   "url": "https://goodreads.com/author_blog_posts/25832197-are-developers-vibe-coding-themselves-out-of-a-job",
+   "title": "Are developers vibe coding themselves out of a job?",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Only a short excerpt of a blog post raising the junior reliance 'professional debt' concern; body not available."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=41757010",
+   "title": "'Students who use AI as a crutch don't learn anything'",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread with practitioner comments on students and juniors using AI as a crutch and not learning."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=43340662",
+   "title": "I use Cursor daily - here's how I avoid the garbage parts",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread where practitioners report AI reliance weakening junior engineers' reasoning and their own skills."
+  },
+  {
+   "url": "https://enterprisespectator.substack.com/p/gen-ai-coding-assistants-productivity/comments",
+   "title": "enterprisespectator.substack.com",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Comments on a Substack post about Copilot productivity; a few remarks on juniors not learning to code, thin."
+  },
+  {
+   "url": "https://addyo.substack.com/p/avoiding-skill-atrophy-in-the-age/comments",
+   "title": "addyo.substack.com",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Comment thread on an Addy Osmani skill-atrophy post with a few practitioner anecdotes, but little on juniors specifically."
+  },
+  {
+   "url": "https://buildonomy.substack.com/p/ai-assisted-everything",
+   "title": "ai assisted everything",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Personal essay on AI assistants and the '70% problem' for juniors; on topic in part but general and second-hand."
+  },
+  {
+   "url": "https://mr.technology/payloads/ai-coding-assistants-juniors-may-2026",
+   "title": "AI Coding Assistants Are Making Junior Developers Worse, Not Better",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Opinion piece claiming AI tools make juniors dependent, based on unsupported personal observation and no data."
+  },
+  {
+   "url": "https://willsentance.substack.com/p/sora-the-future-of-jobs-and-capacities/comments",
+   "title": "willsentance.substack.com",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Two short comments on an unrelated Sora post; one touches on copilot use by juniors versus seniors."
+  },
+  {
+   "url": "https://tech.yahoo.com/ai/articles/generational-clash-unfolds-senior-developers-192700961.html",
+   "title": "New on Yahoo",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Yahoo/TechRadar summary of a Fastly survey on senior versus junior AI use; says little about juniors' dependence."
+  },
+  {
+   "url": "https://addyo.substack.com/p/ai-wont-kill-junior-devs-but-your/comments",
+   "title": "addyo.substack.com",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Comment thread on a junior-hiring post; mostly about hiring, not dependence on AI assistants."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=43341506",
+   "title": "Eng leadership at my place are pushing Cursor pretty hard. It's great for bangin...",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Hacker News thread of first-hand practitioner reports on Cursor reliance, including juniors' weakened reasoning.",
+   "truncated": true
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=44444175",
+   "title": "Ask HN: Are AI Copilots Eroding Our Programming Skills?",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Ask HN thread with practitioners' first-hand views on skill erosion and juniors relying on AI output."
+  },
+  {
+   "url": "https://itbrief.news/story/senior-developers-doubt-juniors-ai-coding-readiness",
+   "title": "Senior developers doubt juniors' AI coding readiness",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "News report of a BairesDev survey of 1,569 developers on juniors' understanding of AI-generated code and their reliance on AI."
+  },
+  {
+   "url": "https://startupfortune.com/80-of-developers-say-ai-coding-tools-feel-like-dependence-not-help",
+   "title": "80% of Developers Say AI Coding Tools Feel Like Dependence, Not Help - Startup Fortune",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Second-hand write-up of a Coddy survey on dependence on AI tools; not specific to juniors and thinly sourced."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Hacker_News",
+   "title": "Hacker News",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Wikipedia article about the Hacker News site itself, with nothing on junior developers or AI coding assistant dependence."
+  }
+ ],
+ "unreachable": []
+}

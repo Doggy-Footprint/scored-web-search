@@ -1,0 +1,219 @@
+{
+ "id": "ac6",
+ "judged_at": "2026-12-01",
+ "question": "Why does fine-tuning a model on a new task make it worse at tasks it already handled?",
+ "mode": "academic",
+ "field": "ai",
+ "judged": [
+  {
+   "url": "https://arxiv.org/html/2602.08813",
+   "title": "Robust Policy Optimization to Prevent Catastrophic Forgetting",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Paper on safety forgetting after downstream fine-tuning with a robust RLHF method; direct evidence on why/how forgetting arises."
+  },
+  {
+   "url": "https://arxiv.org/html/2405.09673v2",
+   "title": "LoRA Learns Less and Forgets Less",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Empirical study comparing LoRA and full fine-tuning on learning versus forgetting; primary evidence on the question."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2307.09218",
+   "title": "A Comprehensive Survey of Forgetting in Deep Learning Beyond Continual Learning",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Comprehensive survey of forgetting in deep learning; broad primary overview of the phenomenon (read via PDF text)."
+  },
+  {
+   "url": "https://arxiv.org/html/2407.18369",
+   "title": "AI Safety in Generative AI Large Language Models: A Survey",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "General LLM AI-safety survey; only tangentially touches forgetting after fine-tuning."
+  },
+  {
+   "url": "https://arxiv.org/html/2610.14921",
+   "title": "Representation Drift in Continual Learning:LoRA versus N-gram Memory",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Measures representation drift and old-task loss under continual LoRA updates; relevant evidence on mechanism of degradation."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2011.10216",
+   "title": "Sequential Targeting: an incremental learning approach for data imbalance in text classification",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Text-classification imbalance paper using incremental learning with EWC; forgetting only a side issue."
+  },
+  {
+   "url": "https://arxiv.org/html/2410.21228",
+   "title": "LoRA vs Full Fine-tuning: An Illusion of Equivalence",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Spectral analysis showing LoRA intruder dimensions cause forgetting; mechanistic evidence."
+  },
+  {
+   "url": "https://arxiv.org/html/2511.00130v1",
+   "title": "A Comparative Analysis of LLM Adaptation: SFT, LoRA, and ICL in Data-Scarce Scenarios",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Comparison of SFT, LoRA and ICL showing catastrophic forgetting trade-offs; relevant empirical results."
+  },
+  {
+   "url": "https://arxiv.org/html/2512.15634v1",
+   "title": "How Much is Too Much? Exploring LoRA Rank Trade-offs for Retaining Knowledge and Domain Robustness",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Evaluates LoRA rank versus SFT on retention and task-specific forgetting with representational analysis; relevant data."
+  },
+  {
+   "url": "https://arxiv.org/html/2606.08452",
+   "title": "Theoretical Foundations of Continual Learning via Drift-Plus-Penalty",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Theoretical control-based CL framework with stability-plasticity bounds; on topic but about a mitigation method, not why fine-tuning causes forgetting."
+  },
+  {
+   "url": "https://arxiv.org/html/1612.00796v2.pdf",
+   "title": "Overcoming catastrophic forgetting in neural networks",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Original EWC paper from DeepMind; primary source explaining forgetting via overwriting of weights important to earlier tasks."
+  },
+  {
+   "url": "https://arxiv.org/html/2406.12227v2",
+   "title": "Interpretable Catastrophic Forgetting of Large Language Model Fine-tuning via",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Empirical study of LLM fine-tuning forgetting finding instruction-following shifts drive decline and fine-tuning adds specialized patterns; directly answers the question."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2309.10313",
+   "title": "Investigating the Catastrophic Forgetting in Multimodal Large Language Models",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Empirical evaluation of catastrophic forgetting in fine-tuned multimodal LLMs, showing loss of generalization as fine-tuning proceeds; relevant primary findings."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2110.01303",
+   "title": "Incremental Class Learning using Variational Autoencoders with Similarity Learning",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Incremental class learning study on similarity losses and VAE exemplars; about forgetting in image classifiers, only tangential to fine-tuned models."
+  },
+  {
+   "url": "https://arxiv.org/html/2504.01241",
+   "title": "Catastrophic Forgetting in LLMs: A Comparative Analysis Across Language Tasks",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Small empirical comparison of forgetting across sub-10B LLMs on GLUE tasks; on topic but narrow and descriptive, little on causes."
+  },
+  {
+   "url": "https://arxiv.org/html/2507.10485",
+   "title": "Overcoming catastrophic forgetting in neural networks",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Student replication of EWC on MNIST variants; on topic but second-hand and small-scale."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2105.04093",
+   "title": "arXiv:2105.04093v1 [cs.CV] 10 May 2021 Elastic Weight Consolidation (EWC):",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Tutorial report deriving EWC from Bayesian posterior and Fisher information; explains the mechanism behind forgetting mitigation."
+  },
+  {
+   "url": "https://arxiv.org/html/2407.19354",
+   "title": "The Emerged Security and Privacy of LLM Agent: A Survey with Case Studies",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Security/privacy survey of LLM agents that only mentions catastrophic forgetting in passing; does not explain why fine-tuning degrades prior abilities."
+  },
+  {
+   "url": "https://arxiv.org/html/2504.02268",
+   "title": "Advancing Semantic Caching for LLMs with Domain-Specific Embeddings and Synthetic Data",
+   "judgment": "junk",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Redis-authored paper on semantic caching embeddings; fine-tuning embedding models is not about forgetting of earlier tasks."
+  },
+  {
+   "url": "https://arxiv.org/html/2505.20216",
+   "title": "Continuous Learning for Children's ASR: Overcoming Catastrophic Forgetting with Elastic Weight Consolidation and Synaptic Intelligence",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Primary ASR study that explains fine-tuning on new data causes catastrophic forgetting and applies EWC/SI, but is domain-specific and not about LLM fine-tuning generally."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://pnas.org/doi/10.1073/pnas.2500077122",
+   "reason": "pagetext returned Cloudflare 'Just a moment' page; WebFetch got HTTP 403"
+  },
+  {
+   "url": "https://pnas.org/doi/10.1073/pnas.1611835114",
+   "reason": "pagetext returned a Cloudflare 'Just a moment' page and WebFetch got HTTP 403."
+  },
+  {
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11645509",
+   "reason": "Scanned patent image PDF with no text layer; pagetext and WebFetch gave no text."
+  },
+  {
+   "url": "https://biorxiv.org/content/10.1101/2024.12.19.629245v1.full",
+   "reason": "pagetext returned Cloudflare error 1015; WebFetch got HTTP 429"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2201.05867",
+   "reason": "PDF not extracted by pagetext; WebFetch returned only raw binary"
+  }
+ ]
+}

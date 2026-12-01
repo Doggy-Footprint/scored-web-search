@@ -1,0 +1,156 @@
+{
+ "id": "na6",
+ "judged_at": "2026-12-01",
+ "question": "How do teams keep one slow downstream service from taking down the rest of the system?",
+ "mode": "non-academic",
+ "field": "cs",
+ "judged": [
+  {
+   "url": "https://dev.to/serifcolakel/bulkheads-in-go-isolating-failures-across-dependencies-2oo",
+   "title": "Bulkheads in Go: Isolating Failures Across Dependencies - DEV Community",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Detailed first-hand walkthrough of dependency-specific bulkheads for a slow downstream, with admission policies and load verification."
+  },
+  {
+   "url": "https://lumigo.io/blog/amazon-builders-library-in-focus-1-timeouts-retries-and-backoff-with-jitter",
+   "title": "Amazon Builders’ Library in focus #1: Timeouts, retries, and backoff with jitter - Lumigo",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Short second-hand summary of the AWS article on timeouts, retries and jitter, on a vendor blog with product CTAs."
+  },
+  {
+   "url": "https://arxiv.org/html/2607.15899",
+   "title": "ContinuityBench: A Benchmark and Systems Study of Stateful Failover in Multi-Provider LLM Routing",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Paper on conversation-state preservation in LLM provider failover; only tangential to isolating a slow dependency, and authors' company sells the proxy."
+  },
+  {
+   "url": "https://codefarm.in/guides/backend-engineer/07-microservices-integration/resilience-patterns",
+   "title": "Resilience Patterns: Retries, Circuit Breakers, Bulkheads — Backend Engineer Guides — codefarm",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Thorough guide explaining why slow dependencies cascade and how timeouts, circuit breakers and bulkheads (Resilience4j) contain it."
+  },
+  {
+   "url": "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter",
+   "title": "timeouts retries and backoff with jitter",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Primary Amazon Builders' Library article on timeouts, retries and backoff preventing failures from magnifying into outages."
+  },
+  {
+   "url": "https://builder.aws.com/content/3LPO5vYxEVcBMB8eykYpWUA5BRQ/exponential-backoff-with-jitter-retries-in-typescript",
+   "title": "Exponential backoff with jitter: retries in TypeScript",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Retry-focused TypeScript tutorial; notes retry amplification but covers only one facet of containing a slow dependency."
+  },
+  {
+   "url": "https://behindscale.vercel.app/articles/aws-timeouts-retries-backoff-jitter",
+   "title": "The Selfish Retry: Timeouts, Backoff, and Jitter at Amazon · behindscale",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Second-hand breakdown of the Builders' Library retry article; accurate but derivative and narrow."
+  },
+  {
+   "url": "https://dev.to/rajkiran_389/system-design-18-fault-tolerance-patterns-circuit-breakers-bulkheads-and-the-art-of-failing-25e7",
+   "title": "System Design - 18. Fault Tolerance Patterns: Circuit Breakers, Bulkheads, and the Art of Failing Gracefully - DEV Community",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Explains the cascade mechanism step by step and the circuit breaker, bulkhead, timeout and fallback patterns that stop it."
+  },
+  {
+   "url": "https://builder.aws.com/content/3KMIhdKm6EWi9sE5BGBcaCfGD6E",
+   "title": "Designing for Failure: 6 AWS Reliability Patterns",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Covers bounded retries, circuit breakers, bulkheads, queues and load shedding with the retry-amplification example from the Builders' Library."
+  },
+  {
+   "url": "https://d1.awsstatic.com/builderslibrary/pdfs/timeouts-retries-and-backoff-with-jitter.pdf",
+   "title": "Timeouts, retries, and backoff with jitter - awsstatic.com",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Marc Brooker primary AWS article on timeouts, retries and jitter to avoid overload cascades from slow dependencies."
+  },
+  {
+   "url": "https://builder.aws.com/content/3KpTPQWh0RgINXoGq3MNomArfN3/retries-can-save-your-applicationor-take-it-down",
+   "title": "Retries Can Save Your Application—or Take It Down. 🔄💥",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short community post on retry storms, backoff and idempotency; second-hand and little on isolation patterns."
+  },
+  {
+   "url": "https://arxiv.org/html/2512.16959",
+   "title": "Resilient Microservices: A Systematic Review of Recovery Patterns, Strategies, and Evaluation Frameworks",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Systematic review of microservice recovery patterns (circuit breakers, backpressure, retries) with a taxonomy; on topic, though a literature survey."
+  },
+  {
+   "url": "https://tomodahinata.com/en/blog/retry-backoff-circuit-breaker-resilience-patterns-guide",
+   "title": "Designing Systems That Don't Fall Over When External Dependencies Do: A Retry, Exponential-Backoff + Jitter, and Circuit-Breaker Implementation Guide",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Detailed practitioner guide to timeouts, jittered retries, circuit breaker and bulkhead, citing AWS and Microsoft docs, with code."
+  },
+  {
+   "url": "https://arxiv.org/html/2506.12959",
+   "title": "Distributed Computing From First Principles",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "General distributed-computing textbook; only tangentially covers the specific slow-dependency isolation question."
+  },
+  {
+   "url": "https://builder.aws.com/learn/topics/builders-library",
+   "title": "Builders Library",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Index page of AWS Builders Library linking to relevant articles (dependency isolation, bulkheads) but without substantive content itself."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://medium.com/@bhardwajankur3/build-resilient-services-with-timeout-retry-circuit-breaker-and-bulkhead-patterns-d9d02246a7ce",
+   "reason": "Cloudflare challenge in pagetext and HTTP 403 from WebFetch."
+  }
+ ]
+}

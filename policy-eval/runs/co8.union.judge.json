@@ -1,0 +1,296 @@
+{
+ "id": "co8",
+ "judged_at": "2026-12-01",
+ "question": "How do Korean and Japanese developer communities assess adopting AI pair programming at work?",
+ "mode": "community-opinion",
+ "field": "opinion",
+ "judged": [
+  {
+   "url": "https://news.hada.io/topic?id=21091",
+   "title": "37P by GN⁺ 9달전 | ★ favorite | 댓글 25개",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "GeekNews page on 'The Copilot Delusion' with Korean and HN comment summaries on AI coding limits, juniors and management pressure."
+  },
+  {
+   "url": "https://news.hada.io/topic?id=22053",
+   "title": "28P by GN⁺ 8달전 | ★ favorite | 댓글 1개",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "GeekNews page with mixed Korean-hosted discussion of Cursor vs Claude Code at work, productivity claims and caveats."
+  },
+  {
+   "url": "https://kakao.github.io/ai-native-showcase/ko/part-02/ch02-coding-quality/ai-editor-productivity",
+   "title": "2.2. AI 에디터 활용 사례 및 개발 생산성",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Kakao's Korean showcase chapter on AI editor adoption and productivity, with organizational-culture discussion and cited studies.",
+   "truncated": true
+  },
+  {
+   "url": "https://konabayev.com/blog/ai-code-assistant-statistics-2026",
+   "title": "AI Code Assistant Statistics 2026: Copilot, Cursor and Claude Code",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "English statistics roundup of global surveys; little on Korean or Japanese communities.",
+   "truncated": true
+  },
+  {
+   "url": "https://note.com/jnymyk/n/n4b675475ee9a",
+   "title": "KAG開発業務における生成AIの活用 ~GitHub Copilot活用状況・導入効果と今後の展望について語りたい！！！~｜みやけ(jnymyk)",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "KDDI's KAG blog on Copilot adoption (30% acceptance, survey of effects), a first-hand Japanese enterprise account, though from 2023."
+  },
+  {
+   "url": "https://news.nate.com/view/20250706n04748",
+   "title": "카카오, 개발자 대상으로 'AI 마일리지' 프로그램 도입 : 네이트 뉴스",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Korean news on Kakao's AI mileage program for developers with survey figures (94% time saved, 63% fewer defects)."
+  },
+  {
+   "url": "https://labhub.hopto.org/blog/culture/2026-05-16-ai-coding-assistants-cursor-windsurf-copilot-continue-aider-cody-cline-devin-claude-code-2026-deep-dive",
+   "title": "AI 코딩 어시스턴트 2026 완전 분석 — Cursor, Windsurf, GitHub Copilot, Continue, Aider, Cody, Cline, Devin, Claude Code부터 Replit Agent, v0, Bolt까지 — LabHub 블로그",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Korean tool-comparison blog with a short Korean/Japanese corporate adoption list, mostly unsourced and second-hand."
+  },
+  {
+   "url": "https://news.hada.io/topic?id=22678",
+   "title": "17P by GN⁺ 7달전 | ★ favorite | 댓글 5개",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "GeekNews page with Korean commenters' views on AI coding, vibe coding maintenance risk and junior skill development."
+  },
+  {
+   "url": "https://news.hada.io/topic?id=26359",
+   "title": "21P by GN⁺ 1달전 | ★ favorite | 댓글 6개",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Korean GeekNews thread with anecdotal comments comparing Claude Code, Copilot and Gemini; on-community but about tool preference, not workplace pair-programming adoption."
+  },
+  {
+   "url": "https://shuaiguan.io/blog/ai-coding-assistant-statistics",
+   "title": "AI Coding Assistant Statistics — Shuai Guan",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Global AI coding assistant statistics roundup; solid but second-hand and not Korea/Japan specific."
+  },
+  {
+   "url": "https://news.hada.io/topic?id=22489",
+   "title": "18P by neo 7달전 | ★ favorite | 댓글 4개",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Korean GeekNews discussion where developers report real workplace experience with AI gains, limits and management pressure."
+  },
+  {
+   "url": "https://brunch.co.kr/@wikibook/47",
+   "title": "개발자로 살아남으려면 깃허브 코파일럿을 배워야 할까요?",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Korean publisher blog on chaebol Copilot adoption that ends by promoting its own Copilot book; thin and second-hand."
+  },
+  {
+   "url": "https://news.hada.io/topic?id=23212",
+   "title": "16P by neo 5달전 | ★ favorite | 댓글과 토론",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Korean GeekNews summary of a Pragmatic Engineer article on measuring AI impact; second-hand and mostly non-Korean companies."
+  },
+  {
+   "url": "https://ainow.jp/ai-pair-programming-guide-2026",
+   "title": "AI ペアプログラミング完全ガイド 2026｜Claude Code / Cursor / Copilot で生産性 3 倍",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Japanese editorial guide on AI pair programming with tool comparisons and productivity claims; largely generic and promotional in tone."
+  },
+  {
+   "url": "https://arxiv.org/html/2503.11453",
+   "title": "arxiv.org",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "arXiv experiment on programmers adopting AI-generated JavaScript; real research but not about Korean or Japanese communities."
+  },
+  {
+   "url": "https://it.impress.co.jp/articles/-/25293",
+   "title": "パナソニック コネクト、ソフトウェア開発にコード生成AI「GitHub Copilot」を試験導入",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Japanese IT Leaders report on Panasonic Connect's 50-developer Copilot trial with first-hand CTO assessment; dated 2023 but directly relevant."
+  },
+  {
+   "url": "https://tech.jcblab.jp/entry/2024/04/05/120000",
+   "title": "生成AI活用への取組〜AIペアプログラマー（GitHub Copilot） PoC実践編 - JCB Tech Blog",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "JCB first-hand Copilot PoC results with developer survey data from a Japanese company."
+  },
+  {
+   "url": "https://tech.hancom.com/ai-coding-assistant-guide",
+   "title": "AI 코딩 어시스턴트 도입을 위한 완벽 가이드: 기술 트렌드 및 기업 사례 중심 - 한컴테크",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Korean corporate blog overview of AI coding assistant trends and cases; second-hand, little community assessment."
+  },
+  {
+   "url": "https://engineerblog.mynavi.jp/technology/ai-survey-analysis",
+   "title": "社内アンケートから分析する、現場でのコード生成AIツールの活用実態",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Mynavi internal survey of ~100 Japanese engineers on satisfaction, productivity, quality and skills; direct evidence."
+  },
+  {
+   "url": "https://secondtalent.com/resources/ai-coding-assistant-statistics",
+   "title": "AI Coding Assistant Statistics & Trends [2026] - Second Talent",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Global statistics roundup from a talent firm; second-hand and not specific to Korean/Japanese communities."
+  },
+  {
+   "url": "https://blog.jetbrains.com/research/2026/04/which-ai-coding-tools-do-developers-actually-use-at-work",
+   "title": "Which AI Coding Tools Do Developers Actually Use at Work? - The JetBrains Blog",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "JetBrains global survey of tool adoption; solid data but not about Korean/Japanese community views, and JetBrains sells AI tools."
+  },
+  {
+   "url": "https://news.hada.io/topic?id=27128",
+   "title": "2P by GN⁺ 16시간전 | ★ favorite | 댓글 1개",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "GeekNews page relaying an essay and HN comments on AI easing coding but raising workload; Korean venue but second-hand discussion."
+  },
+  {
+   "url": "https://news.hada.io/topic?id=13088",
+   "title": "1P by GN⁺ 2024-01-29 | ★ favorite | 댓글 1개",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "GeekNews summary of GitClear Copilot code-quality study with HN comments; relevant but second-hand and dated."
+  },
+  {
+   "url": "https://news.hada.io/topic?id=22944",
+   "title": "6P by GN⁺ 6달전 | ★ favorite | 댓글 3개",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "GeekNews relay of a Register story on forced Copilot features with HN comments; only tangential to pair-programming adoption."
+  },
+  {
+   "url": "https://ninthcode.net/260421-github-copilot",
+   "title": "日本企業におけるGitHub Copilot活用事例｜生産性向上の最前線",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Japanese blog compiling company Copilot adoption cases, second-hand and ad-laden with AI school promotion."
+  },
+  {
+   "url": "https://kore1.com/ai-copilot-developer-productivity-2026",
+   "title": "AI Copilot Adoption & Developer Productivity 2026 - KORE1",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Staffing firm blog recapping global adoption and productivity stats (Stack Overflow, DX, METR) with no Korean or Japanese community content, and it promotes its own hiring services."
+  },
+  {
+   "url": "https://arxiv.org/html/2601.20112v1",
+   "title": "Usage, Effects and Requirements for AI Coding Assistants in the Enterprise: An Empirical Study",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "IBM Research survey of 57 enterprise developers plus a review of 35 surveys; it is real evidence on workplace adoption but has no Korea or Japan focus."
+  },
+  {
+   "url": "https://baeseokjae.github.io/posts/ai-coding-tool-adoption-statistics-2026",
+   "title": "AI Coding Tool Adoption Statistics 2026: JetBrains Survey of 10K Developers",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "Second-hand blog summary of the global JetBrains survey with adoption and trust figures but nothing specific to Korean or Japanese communities."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://clyr.co.jp/posts/ai-pair-programming-github-copilot-impact-3465",
+   "reason": "404 page not found"
+  },
+  {
+   "url": "https://exa-corp.co.jp/news/file/2023_knowledge-mall.pdf",
+   "reason": "PDF not extracted and WebFetch failed (host not resolvable)"
+  },
+  {
+   "url": "https://aiselect.dev/ai-coding-tool-user-satisfaction-survey-2025-real-developer-feedback-analyzed",
+   "reason": "Page returned 404 from both pagetext and WebFetch."
+  },
+  {
+   "url": "https://newspurt.co.kr/news/articleView.html?idxno=124",
+   "reason": "pagetext returned empty; WebFetch failed with a certificate hostname mismatch."
+  },
+  {
+   "url": "https://reinforz.co.jp/bizmedia/84303",
+   "reason": "403 Forbidden from both pagetext and WebFetch"
+  },
+  {
+   "url": "https://link.springer.com/article/10.1007/s10664-025-10730-1",
+   "reason": "pagetext returned only a client-challenge page and WebFetch was redirected to a Springer auth endpoint, so no article text was obtained."
+  }
+ ]
+}
