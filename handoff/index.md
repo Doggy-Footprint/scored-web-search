@@ -9,6 +9,6 @@ Related Files: policy-eval/METHODOLOGY.md, policy-eval/probe, policy-eval/contra
 Related Symbols: srcscore_core.scoring.official_claim, srcscore_core.scoring.merge_same_paper, srcscore_core.cli.main, srcscore_core.fetchers.LOOKUP_HOSTS, arms.extract, arms.degraded_traced, arms.degraded_check, srcscore_core.policy.validate_policy, srcscore_core.identifiers.fetch_url, srcscore_core.io_format.render_compact
 ---
 File: 599a859dd32c2d8b-skill-followups.md
-Summary: 2026-12-01 eval에서 드러난 skill 문제(Verify 미실행, judge 누락, Degraded 불일치, na/co recall)와 issue #4·#5 정리
+Summary: 2026-12-01 eval에서 드러난 skill 문제(Verify 미실행, judge 누락, Degraded 불일치, na/co recall은 issue #16)
 Related Files: skills/scored-web-search/scripts/srcscore_core/fetchers.py, skills/scored-web-search/SKILL.md, skills/scored-web-search/scripts/modes/official_docs.json, policy-eval/arms.py, README.md
 Related Symbols: srcscore_core.fetchers.FAILURES, srcscore_core.fetchers.LOOKUP_HOSTS, arms.degraded_traced
