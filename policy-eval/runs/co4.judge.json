@@ -1,0 +1,580 @@
+{
+ "id": "co4",
+ "judged_at": "2026-12-01",
+ "question": "Do developers find monorepos worth the tooling cost at mid-size companies?",
+ "mode": "community-opinion",
+ "field": "opinion",
+ "judged": [
+  {
+   "url": "https://gitkraken.com/blog/monorepos-benefits-costs-tools",
+   "title": "Join us December 10-11, 2024",
+   "rank": 2,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Guest-authored GitKraken blog listing generic monorepo benefits and costs, leaning promotional toward tooling; little evidence on mid-size teams."
+  },
+  {
+   "url": "https://www.infoq.com/presentations/monorepo-mistakes/",
+   "title": "monorepo mistakes",
+   "rank": 3,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "InfoQ transcript of an Nx director's talk on common monorepo mistakes from real company adoptions; practitioner experience, though from a tooling vendor."
+  },
+  {
+   "url": "https://vercel.com/i/monorepos-full-stack-teams",
+   "title": "Copy link to headingWhy Monorepos Succeed or Fail for Full-Stack Teams",
+   "rank": 4,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Vercel (Turborepo vendor) article with specific claims about caching savings and when monorepos break down; useful framing but promotes its own tooling.",
+   "truncated": false
+  },
+  {
+   "url": "https://www.techtarget.com/it-infrastructure/tip/The-pros-and-cons-of-using-monorepos",
+   "title": "Getty Images/iStockphoto",
+   "rank": 5,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "TechTarget expert overview of monorepo pros, cons and best practices; generic and second-hand.",
+   "truncated": false
+  },
+  {
+   "url": "https://www.techtarget.com/searchapparchitecture/tip/The-pros-and-cons-of-using-monorepos",
+   "title": "Getty Images/iStockphoto",
+   "rank": 6,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Near-duplicate TechTarget overview of monorepo pros and cons; generic and second-hand.",
+   "truncated": false
+  },
+  {
+   "url": "https://tianpan.co/forum/t/monorepos-at-scale-what-nx-turborepo-and-bazel-actually-deliver-honest-review/974",
+   "title": "Monorepos at Scale: What Nx, Turborepo, and Bazel Actually Deliver (Honest Review)",
+   "rank": 7,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand forum review from a VP of engineering running monorepos at 80 and 120 engineers, assessing what Nx/Turborepo/Bazel deliver versus the hype.",
+   "truncated": false
+  },
+  {
+   "url": "https://dev.to/mikenikles/comment/nh86",
+   "title": "dev.to",
+   "rank": 8,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Single 2020 dev.to comment from an engineer with a 15-20 person monorepo saying setup paid off; brief anecdote but on topic."
+  },
+  {
+   "url": "https://dev.to/deimosfr/comment/nh7p",
+   "title": "Don't you think \"the right attitude, team structures and guidelines in place\" cost too much for most of the companies?",
+   "rank": 9,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2020 dev.to comment thread questioning monorepo cost for most companies, with a short reply reporting a positive 15-20 engineer experience; thin and dated."
+  },
+  {
+   "url": "https://coderabbit.ai/blog/monorepo-vs-polyrepo",
+   "title": "CodeRabbit logoCodeRabbit logo",
+   "rank": 10,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "CodeRabbit blog on when a monorepo is worth it, with author migration experience, but it ends in promoting its own review product.",
+   "truncated": false
+  },
+  {
+   "url": "https://dev.to/roshan092/comment/1h1o2",
+   "title": "dev.to",
+   "rank": 11,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Two-comment dev.to thread with a brief opinion that monorepos need big-company tooling; on topic but thin."
+  },
+  {
+   "url": "https://www.greptile.com/content-library/what-is-a-monorepo",
+   "title": "what is a monorepo",
+   "rank": 13,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Greptile explainer on monorepo vs multi-repo; generic, ends in a pitch for its code-review product.",
+   "truncated": true
+  },
+  {
+   "url": "https://nx.dev/concepts/decisions/overview",
+   "title": "nx.dev",
+   "rank": 14,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Nx knowledge-base comparison with concrete dimensions and when to choose polyrepo; vendor sells monorepo tooling, but the content is substantive."
+  },
+  {
+   "url": "https://mergify.com/learn/monorepo",
+   "title": "mergify.com",
+   "rank": 15,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Mergify guide on monorepo CI and merge-queue costs; relevant to tooling cost but vendor-driven and not about mid-size opinions."
+  },
+  {
+   "url": "https://tianpan.co/forum/t/the-monorepo-tipping-point-when-does-coordination-tax-exceed-team-autonomy/1765",
+   "title": "The Monorepo Tipping Point: When Does Coordination Tax Exceed Team Autonomy?",
+   "rank": 16,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Forum thread by a 40-engineer company lead, with replies giving first-hand figures (6 weeks Nx setup, builds 45 to 8 min) and a hybrid-model criterion."
+  },
+  {
+   "url": "https://www.javacodegeeks.com/?p=144429",
+   "title": "Software Development",
+   "rank": 17,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Second-hand essay on monorepo trade-offs and tooling investment; sound but generic, no first-hand data."
+  },
+  {
+   "url": "https://nx.dev/blog/monorepo-myths-debunked",
+   "title": "monorepo myths debunked",
+   "rank": 18,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Nx blog debunking monorepo myths; promotional advocacy for Nx, little about cost at mid-size."
+  },
+  {
+   "url": "https://mintlify.com/blog/when-do-you-really-need-a-monorepo",
+   "title": "All articles",
+   "rank": 20,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Mintlify blog on when a monorepo is needed; generic overview from a docs vendor, thin on evidence."
+  },
+  {
+   "url": "https://github.com/joelparkerhenderson/monorepo-vs-polyrepo",
+   "title": "monorepo vs polyrepo",
+   "rank": 21,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Curated compilation of practitioner opinions from HN threads on monorepo vs polyrepo, directly community-opinion evidence.",
+   "truncated": true
+  },
+  {
+   "url": "https://dev.to/logical_bytes/managing-monorepos-at-scale-lessons-from-meta-aws-and-a-15-repo-migration-o84",
+   "title": "DEV Community",
+   "rank": 22,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand account of working in Meta's monorepo, AWS polyrepos, and a 15-repo migration with tradeoffs; startup scale but informed."
+  },
+  {
+   "url": "https://nx.dev/docs/concepts/decisions/monorepo-vs-polyrepo",
+   "title": "monorepo vs polyrepo",
+   "rank": 23,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Nx vendor knowledge-base page with generic comparison table; on topic but no practitioner evidence and promotes its tooling."
+  },
+  {
+   "url": "https://sourcegraph.com/blog/monorepo-vs-polyrepo",
+   "title": "monorepo vs polyrepo",
+   "rank": 24,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Sourcegraph blog with generic pros/cons and framework, promotes code search/AI agents; second-hand."
+  },
+  {
+   "url": "https://buildkite.com/blog/monorepo-polyrepo-choosing",
+   "title": "1. Resources",
+   "rank": 26,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Buildkite CI vendor blog giving a generic it-depends comparison with some opinion."
+  },
+  {
+   "url": "https://www.infoq.com/presentations/monorepo-dev-workflow",
+   "title": "monorepo dev workflow",
+   "rank": 27,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "InfoQ transcript of an IBM engineer's talk on monorepo workflows and organizational factors, first-hand.",
+   "truncated": true
+  },
+  {
+   "url": "https://dev.to/agenyc/monorepo-vs-polyrepo-45no",
+   "title": "DEV Community",
+   "rank": 28,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short generic DEV post listing monorepo/polyrepo tradeoffs without evidence."
+  },
+  {
+   "url": "https://nx.dev/docs/kb/monorepo-vs-polyrepo.md",
+   "title": "monorepo vs polyrepo",
+   "rank": 29,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Markdown copy of the Nx comparison guide; generic and vendor-authored."
+  },
+  {
+   "url": "https://proton.me/nb/blog/engineering-polyrepo-monorepo",
+   "title": "engineering polyrepo monorepo",
+   "rank": 30,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Proton engineering first-hand write-up of migrating polyrepo to monorepo with problems and outcomes."
+  },
+  {
+   "url": "https://vercel.com/academy/production-monorepos/monorepos-vs-polyrepos",
+   "title": "Vercel Logo",
+   "rank": 31,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Vercel Academy lesson promoting monorepos/Turborepo with a simulated workflow; on topic but little evidence on tooling cost."
+  },
+  {
+   "url": "https://dev.to/sebbdk/comment/nh7m",
+   "title": "dev.to",
+   "rank": 32,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand comment describing one failed and one successful commercial monorepo, with team-size tradeoffs."
+  },
+  {
+   "url": "https://dev.to/beefedai/monorepo-vs-polyrepo-decision-framework-for-engineering-leaders-12nc",
+   "title": "DEV Community",
+   "rank": 33,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Substantive decision framework covering ownership, CI tooling cost, and migration patterns for monorepo vs polyrepo."
+  },
+  {
+   "url": "https://caishengold.github.io/ai-agent-wire/posts/post_1771723170786",
+   "title": "post 1771723170786",
+   "rank": 34,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic AI-style article with a fabricated anecdote persona and no real data."
+  },
+  {
+   "url": "https://www.aviator.co/blog/tag/polyrepo/",
+   "title": "Monorepo vs Polyrepo: Which Repository Strategy is Right for Your Team?",
+   "rank": 35,
+   "judgment": "junk",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Tag archive page with a teaser and blog boilerplate, published by a dev-tooling vendor."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=30687044",
+   "title": "news.ycombinator.com",
+   "rank": 37,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "HN comment with 5 years of first-hand monorepo experience and a low-tooling approach, plus replies."
+  },
+  {
+   "url": "https://jmmv.dev/2023/08/costs-exposed-monorepo-multirepo.html",
+   "title": "costs exposed monorepo multirepo",
+   "rank": 38,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Experienced engineer's analysis of monorepo vs multirepo costs with concrete examples."
+  },
+  {
+   "url": "https://rants.readthedocs.io/monorepos.html",
+   "title": "I don’t like monorepos¶",
+   "rank": 39,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Informed first-hand critique of monorepos covering tooling and organizational costs."
+  },
+  {
+   "url": "https://news.ycombinator.com/threads?id=gresrun",
+   "title": "Hacker Newsnew | past | comments | ask | show | jobs | submit | gresrun's commentslogin",
+   "rank": 40,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "A single user's HN comment history; mostly off-topic with a few relevant comments from a Google engineer on monorepo maintenance."
+  },
+  {
+   "url": "https://blog.matt-rickard.com/p/whats-holding-monorepos-back",
+   "title": "What's Holding Monorepos Back?",
+   "rank": 43,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "Short 2022 opinion post speculating why monorepo tooling is lacking; notes mid-size difficulty but offers no first-hand evidence."
+  },
+  {
+   "url": "https://danluu.com/monorepo/",
+   "title": "Advantages of monorepos | Patreon",
+   "rank": 45,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "Dan Luu's detailed first-hand account of monorepo advantages at large companies, a widely cited analysis though not specific to mid-size firms."
+  },
+  {
+   "url": "https://dev.to/biros/comment/77j4",
+   "title": "dev.to",
+   "rank": 46,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "2018 dev.to comment thread with practitioners raising concerns about monorepos in large multi-language companies; anecdotal."
+  },
+  {
+   "url": "https://dev.to/andreidascalu/comment/1fn15",
+   "title": "dev.to",
+   "rank": 47,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "dev.to comment arguing monorepo costs appear at production versioning; brief single-opinion practitioner view."
+  },
+  {
+   "url": "https://hackers.pub/@jnkrtech@treehouse.systems/0199594c-b4a0-7086-834c-e3e60e8d88ef/quotes",
+   "title": "hackers.pub",
+   "rank": 48,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "Single fediverse post saying the author likes monorepo orchestrators more than monorepos; thin but a practitioner take."
+  },
+  {
+   "url": "https://www.teamblind.com/post/lets-talk-poly-repos-ozj2upfs",
+   "title": "lets talk poly repos ozj2upfs",
+   "rank": 49,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "Blind thread of practitioners from Dropbox/Lyft etc. discussing mono vs poly repos tradeoffs with first-hand experience."
+  },
+  {
+   "url": "https://www.yosefk.com/blog/dont-ask-if-a-monorepo-is-good-for-you-ask-if-youre-good-enough-for-a-monorepo.html",
+   "title": "dont ask if a monorepo is good for you ask if youre good enough for a monorepo",
+   "rank": 50,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "Experienced engineer's argued essay on when monorepos fail for average teams (branching, modularity, tooling), directly on worth-vs-cost."
+  },
+  {
+   "url": "https://dev.to/codenamegrant/monorepos-a-year-in-review-16b8",
+   "title": "DEV Community",
+   "rank": 51,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand one-year retrospective of a two-person team migrating to an Nx monorepo, with wins and warts."
+  },
+  {
+   "url": "https://depot.dev/blog/monorepos-worth-the-hype",
+   "title": "The monorepo",
+   "rank": 52,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Balanced overview of monorepo tradeoffs, but published by a CI vendor that closes with a product pitch and gives general guidelines rather than data."
+  },
+  {
+   "url": "https://css-tricks.com/?p=333045",
+   "title": "css tricks",
+   "rank": 53,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short CodePen first-hand note on moving back to a monorepo; genuine but brief, small-team, and tooling cost barely addressed."
+  },
+  {
+   "url": "https://dev.to/pykero/monorepo-vs-polyrepo-45no",
+   "title": "DEV Community",
+   "rank": 54,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic monorepo vs polyrepo comparison with no first-hand data; useful framing but thin."
+  },
+  {
+   "url": "https://dev.to/denis_bratchikov/monorepo-in-practice-part-1-between-please-dont-and-please-do-3l7f",
+   "title": "DEV Community",
+   "rank": 55,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand migration report from a 25-30 dev frontend team with concrete codebase size and pain points, directly relevant to mid-size tooling cost."
+  },
+  {
+   "url": "https://dev.to/kodus/monorepo-vs-multiple-repositories-whats-the-best-strategy-for-a-growing-codebase-ini",
+   "title": "DEV Community",
+   "rank": 56,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic strategy comparison from a code-review tool vendor blog; second-hand and promotional-leaning."
+  },
+  {
+   "url": "https://dev.to/denis_bratchikov/monorepo-in-practice-part-2-so-was-it-worth-it-1a24",
+   "title": "DEV Community",
+   "rank": 57,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand verdict from a 25-30 dev team on whether the monorepo was worth it, including benefits and downsides."
+  },
+  {
+   "url": "https://graphite.com/guides/when-to-use-monorepo",
+   "title": "Table of contents",
+   "rank": 58,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic when-to-use guide from Graphite, a vendor that promotes its own PR-stacking product; little evidence."
+  },
+  {
+   "url": "https://last9.io/blog/monorepo/",
+   "title": "Monorepos - The Good, Bad, and Ugly",
+   "rank": 59,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2021 generic pros-and-cons article from an observability vendor blog; dated and second-hand."
+  },
+  {
+   "url": "https://makmel.pages.dev/blog/2026-04-30-monorepo-small-team",
+   "title": "2026 04 30 monorepo small team",
+   "rank": 60,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Opinion post on small-team monorepos with no evidence and little on mid-size tooling cost."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://dev.to/johalputt/hot-take-you-dont-need-a-monorepo-for-teams-smaller-than-50-engineers-in-2026-5bk5",
+   "reason": "dev.to 404 page not found (pagetext and WebFetch both 404)"
+  },
+  {
+   "url": "https://dev.to/devops-make-it-run/when-to-use-a-monorepo-3mj9",
+   "reason": "pagetext returned a 404 page and WebFetch also returned HTTP 404"
+  },
+  {
+   "url": "https://dev.to/therizwansaleem/monorepo-vs-polyrepo-choosing-the-right-repository-structure-4k3k",
+   "reason": "pagetext returned a 404 page and WebFetch also returned HTTP 404"
+  },
+  {
+   "url": "https://dzone.com/articles/should-you-switch-to-a-monorepo-developers-guide",
+   "reason": "Cloudflare block page from pagetext; WebFetch returned HTTP 403"
+  },
+  {
+   "url": "https://medium.com/@adamhjk/monorepo-please-do-3657e08a4b70",
+   "reason": "Cloudflare block page from pagetext; WebFetch returned HTTP 403."
+  },
+  {
+   "url": "https://ask.live.com.de/24719525",
+   "reason": "Empty pagetext; WebFetch connection refused"
+  },
+  {
+   "url": "https://ua.linkedin.com/in/valentyn-mudryk",
+   "reason": "LinkedIn login wall; WebFetch HTTP 999"
+  },
+  {
+   "url": "https://thenewstack.io/the-case-for-and-against-monorepos-on-the-frontend/",
+   "reason": "Cloudflare challenge page; WebFetch HTTP 403"
+  }
+ ]
+}

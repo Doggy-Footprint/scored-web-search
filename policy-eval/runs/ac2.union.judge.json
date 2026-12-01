@@ -1,0 +1,264 @@
+{
+ "id": "ac2",
+ "judged_at": "2026-12-01",
+ "question": "What is the measured efficacy of GLP-1 receptor agonists for weight maintenance after discontinuation?",
+ "mode": "academic",
+ "field": "med",
+ "judged": [
+  {
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2841273",
+   "title": "Cardiometabolic Parameter Change by Weight Regain on Tirzepatide Withdrawal in Adults With Obesity: A Post Hoc Analysis of the SURMOUNT-4 Trial",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "JAMA IM post hoc SURMOUNT-4 analysis giving regain distribution after tirzepatide withdrawal; Lilly-sponsored but substantive primary data."
+  },
+  {
+   "url": "https://livrepository.liverpool.ac.uk/3154777",
+   "title": "Weight regain and cardiometabolic effects after withdrawal of semaglutide: The STEP 1 trial extension - The University of Liverpool Repository",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Repository record with full abstract of the STEP 1 extension: two-thirds of lost weight regained one year after semaglutide withdrawal."
+  },
+  {
+   "url": "https://doi.org/10.3390/metabo16100757",
+   "title": "Weight Regain After Discontinuation of GLP-1 and GIP/GLP-1 Receptor Agonists: A Systematic Review",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "2026 systematic review on weight regain after GLP-1/GIP-GLP-1 RA discontinuation, directly on topic."
+  },
+  {
+   "url": "https://newsroom.clevelandclinic.org/2026/03/12/what-happens-when-patients-stop-taking-glp-1-drugs-new-cleveland-clinic-study-reveals-real-world-insights",
+   "title": "What Happens When Patients Stop Taking GLP-1 Drugs? New Cleveland Clinic Study Reveals Real World Insights",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Hospital press release on a real-world cohort of ~8,000 patients; relevant data but second-hand summary."
+  },
+  {
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2848034",
+   "title": "Understanding Weight Regain After Tirzepatide Withdrawal",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Letter to the editor commenting on the SURMOUNT-4 withdrawal analysis; gives mechanistic speculation and limitations but no new data."
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8039463",
+   "title": "Effect of Liraglutide on Cardiometabolic Risk Profile in People with Coronary Artery Disease with or without Type 2 Diabetes: A Systematic Review and Meta-Analysis of Randomized Controlled Trials",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Liraglutide cardiometabolic meta-analysis in coronary artery disease; does not address weight maintenance after discontinuation."
+  },
+  {
+   "url": "https://academic.oup.com/lifemeta/article/4/5/loaf024/8160888",
+   "title": "Weight loss maintenance after tirzepatide cessation in people with overweight/obesity: a real-world follow-up of the phase 3 SURMOUNT-CN trial",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Real-world 26-week follow-up of SURMOUNT-CN after tirzepatide cessation with quantified regain and retained loss (Lilly-funded but data-reporting)."
+  },
+  {
+   "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2841273?guestAccessKey=d27e8e8b-cc68-47ac-b2f9-32f27bc745cf",
+   "title": "Cardiometabolic Parameter Change by Weight Regain on Tirzepatide Withdrawal in Adults With Obesity: A Post Hoc Analysis of the SURMOUNT-4 Trial",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "JAMA IM post hoc analysis of SURMOUNT-4 giving regain by category after tirzepatide withdrawal (82.5% regained >=25% of lost weight); Lilly-sponsored study but journal page."
+  },
+  {
+   "url": "https://hcplive.com/view/surmount-4-tirzepatide-withdrawal-20-percentage-point-weight-gain",
+   "title": "SURMOUNT-4: Tirzepatide Withdrawal Linked to 20 Percentage-Point Weight Regain",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "HCPLive news summary of SURMOUNT-4 with key numbers (14% regain vs 5.5% loss) but second-hand and quotes Lilly."
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13043475",
+   "title": "Trajectory of weight regain after cessation of GLP-1 receptor agonists: a systematic review and nonlinear meta-regression - PMC",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Systematic review and nonlinear meta-regression: about 60% of lost weight regained at 1 year, plateau near 75%."
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13463575",
+   "title": "WEIGHT CHANGES FROM GLUCAGON-LIKE PEPTIDE-1 RECEPTOR AGONIST (GLP-1) USE AND DISCONTINUATION: A RETROSPECTIVE COHORT STUDY OF ELECTRONIC HEALTH RECORDS - PMC",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Retrospective EHR cohort of real-world BMI change after GLP-1 discontinuation with large samples and stated limitations."
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10550307",
+   "title": "Effect on Hemoglobin A1c (HbA1c) and Body Weight After Discontinuation of Tirzepatide, a Novel Glucose-Dependent Insulinotropic Peptide (GIP) and Glucagon-Like Peptide-1 (GLP-1) Receptor Agonist: A Single-Center Case Series Study",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Case series of 9 patients on tirzepatide discontinuation; on topic but too small to generalize."
+  },
+  {
+   "url": "https://ciplamed.com/explore/key-trials/impact-of-continued-tirzepatide-treatment-on-maintaining-weight-reduction-insights-from-surmount-4",
+   "title": "Impact of Continued Tirzepatide Treatment on Maintaining Weight Reduction: Insights from SURMOUNT 4",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Second-hand summary of the SURMOUNT-4 JAMA trial with accurate withdrawal-vs-continuation numbers (+14.8% vs -6.7% weight change), but a pharma-company digest rather than the primary source."
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6313696",
+   "title": "Report from the Scientific Poster Session at the 13th Annual Cardiometabolic Health Congress in Boston, USA, 24–27 October 2018",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "2018 congress poster-abstract collection on assorted cardiometabolic topics; nothing on weight maintenance after GLP-1 RA discontinuation."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/obr.13929",
+   "reason": "Block/captcha/403 on pagetext and WebFetch"
+  },
+  {
+   "url": "https://dom-pubs.onlinelibrary.wiley.com/doi/10.1111/dom.70660",
+   "reason": "Block/captcha/403 on pagetext and WebFetch"
+  },
+  {
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41284285",
+   "reason": "Block/captcha/403 on pagetext and WebFetch"
+  },
+  {
+   "url": "https://semanticscholar.org/paper/Weight-regain-and-cardiometabolic-effects-after-of-Wilding-Batterham/affabf9a514a6d5a047b73f03a1755c01264d89b",
+   "reason": "Block/captcha/403 on pagetext and WebFetch"
+  },
+  {
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42729958",
+   "reason": "Block/captcha/403 on pagetext and WebFetch"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13681875",
+   "reason": "Block/captcha/403 on pagetext and WebFetch"
+  },
+  {
+   "url": "https://link.springer.com/article/10.1186/s40001-026-04862-3",
+   "reason": "Springer client challenge/redirect; no article text"
+  },
+  {
+   "url": "https://clinicaltrials.gov/study/NCT03548935",
+   "reason": "ClinicalTrials.gov returned only header boilerplate"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12510984",
+   "reason": "reCAPTCHA block page, WebFetch also blocked"
+  },
+  {
+   "url": "https://digitalcommons.library.tmc.edu/cgi/viewcontent.cgi?article=5395&context=uthmed_docs",
+   "reason": "Cloudflare challenge, WebFetch got 403"
+  },
+  {
+   "url": "https://scholars.northwestern.edu/en/publications/weight-regain-and-cardiometabolic-effects-after-withdrawal-of-sem",
+   "reason": "Northwestern Scholars sunset notice/redirect, no abstract"
+  },
+  {
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35441470",
+   "reason": "PubMed cookie wall, no abstract"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13564392",
+   "reason": "reCAPTCHA block page, WebFetch also blocked"
+  },
+  {
+   "url": "https://dom-pubs.onlinelibrary.wiley.com/doi/10.1111/dom.14725",
+   "reason": "Cloudflare challenge; WebFetch 403"
+  },
+  {
+   "url": "https://thelancet.com/journals/eclinm/article/PIIS2589-5370(26)00240-3/fulltext",
+   "reason": "Cloudflare challenge; WebFetch 403"
+  },
+  {
+   "url": "https://researchgate.net/publication/360069304_Weight_regain_and_cardiometabolic_effects_after_withdrawal_of_semaglutide_The_STEP_1_trial_extension",
+   "reason": "ResearchGate access restricted; WebFetch 403"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13464992",
+   "reason": "PMC reCAPTCHA page; WebFetch returned verification page"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9542252",
+   "reason": "PMC reCAPTCHA page; WebFetch returned verification page"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11928677",
+   "reason": "unreachable: no usable page text from pagetext or WebFetch (reCAPTCHA block)"
+  },
+  {
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41938838",
+   "reason": "unreachable: no usable page text from pagetext or WebFetch (cookie wall)"
+  },
+  {
+   "url": "https://thelancet.com/journals/eclinm/article/PIIS2589-5370(26)00043-X/fulltext",
+   "reason": "unreachable: no usable page text from pagetext or WebFetch (403/Cloudflare)"
+  },
+  {
+   "url": "https://figshare.le.ac.uk/articles/journal_contribution/Weight_regain_and_cardiometabolic_effects_after_withdrawal_of_semaglutide_The_STEP_1_trial_extension/20012732",
+   "reason": "unreachable: no usable page text from pagetext or WebFetch (empty text, 403)"
+  },
+  {
+   "url": "https://sciencedirect.com/science/article/abs/pii/S2451847625000788",
+   "reason": "unreachable: no usable page text from pagetext or WebFetch (Cloudflare error, 403)"
+  },
+  {
+   "url": "https://cdn.clinicaltrials.gov/large-docs/78/NCT03048578/Prot_SAP_000.pdf",
+   "reason": "unreachable: no usable page text from pagetext or WebFetch (PDF not extracted)"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13707256",
+   "reason": "unreachable: no usable page text from pagetext or WebFetch (reCAPTCHA block)"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11043580",
+   "reason": "unreachable: no usable page text from pagetext or WebFetch (reCAPTCHA block)"
+  },
+  {
+   "url": "https://thelancet.com/journals/eclinm/article/PIIS2589-5370(25)00614-5/fulltext",
+   "reason": "Cloudflare challenge via pagetext; WebFetch 403"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11398621",
+   "reason": "reCAPTCHA block in pagetext and WebFetch"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559773",
+   "reason": "reCAPTCHA block in pagetext and WebFetch"
+  },
+  {
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40186344",
+   "reason": "cookie wall in pagetext and WebFetch"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10667099",
+   "reason": "reCAPTCHA block in pagetext and WebFetch"
+  }
+ ]
+}

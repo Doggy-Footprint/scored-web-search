@@ -1,0 +1,544 @@
+{
+ "id": "na2",
+ "judged_at": "2026-12-01",
+ "question": "Which vector database should be used for a mid-scale RAG system?",
+ "mode": "non-academic",
+ "field": "cs",
+ "judged": [
+  {
+   "url": "https://www.zenml.io/blog/vector-databases-for-rag.md",
+   "title": "# We Tried and Tested 10 Best Vector Databases for RAG Pipelines",
+   "rank": 1,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "ZenML (MLOps vendor) listicle of 10 vector DBs with criteria and strengths but largely generic, not clearly mid-scale-specific."
+  },
+  {
+   "url": "https://www.splunk.com/en_us/blog/artificial-intelligence/vector-database-architectures.html",
+   "title": "How To Choose a Vector Database Architecture",
+   "rank": 3,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Splunk article with concrete sizing figures, index tradeoffs and decision criteria for RAG; closes by promoting Splunk observability."
+  },
+  {
+   "url": "https://www.pingcap.com/compare/best-vector-database/",
+   "title": "Best Vector Database for RAG: Top Picks for 2026",
+   "rank": 5,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "PingCAP comparison table and use-case picks; useful framing but publisher sells TiDB Vector Search, which it ranks first for production RAG."
+  },
+  {
+   "url": "https://pingcap.com/ko/compare/best-vector-database/",
+   "title": "best vector database",
+   "rank": 7,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Korean-path copy of the PingCAP English comparison page; same vendor-biased content as rank 5."
+  },
+  {
+   "url": "https://www.firecrawl.dev/blog/best-vector-databases",
+   "title": "best vector databases",
+   "rank": 8,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Detailed 2026 comparison of ~20 databases with VectorDBBench figures and decision matrices by scale; Firecrawl is a web-data vendor, not a vector DB seller."
+  },
+  {
+   "url": "https://www.firecrawl.dev/blog/best-vector-databases-2025",
+   "title": "best vector databases 2025",
+   "rank": 9,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Earlier 2025 version of the Firecrawl comparison guide; same content, more outdated."
+  },
+  {
+   "url": "https://dev.to/darshit_01/the-best-vector-database-in-2026-qdrant-vs-pinecone-vs-weaviate-vs-milvus-vs-pgvector-3147",
+   "title": "DEV Community",
+   "rank": 12,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Practitioner comparison with latency and pricing tables, but self-reported benchmarks with no methodology, and Qdrant is declared winner."
+  },
+  {
+   "url": "https://dev.to/jangwook_kim_e31e7291ad98/vector-database-comparison-2026-qdrant-vs-pinecone-vs-chroma-3b0p",
+   "title": "DEV Community",
+   "rank": 13,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic 2026 comparison of six databases with market-stat framing and little primary evidence."
+  },
+  {
+   "url": "https://buttondown.com/ultradune/archive/eval-002-vector-databases-in-2026-qdrant-vs",
+   "title": "EVAL #002: Vector Databases in 2026 — Qdrant vs Pinecone vs Weaviate vs Chroma vs pgvector vs Milvus",
+   "rank": 14,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Newsletter comparison table with approximate pricing and latency figures attributed vaguely to independent benchmarks; opinionated and thin on method."
+  },
+  {
+   "url": "https://dev.to/comparedge/-why-70-of-rag-projects-never-reach-production-in-2026-2bg7",
+   "title": "DEV Community",
+   "rank": 15,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Essay on why RAG projects fail, noting the pipeline breaks before the vector DB; useful framing but only tangential to choosing a database."
+  },
+  {
+   "url": "https://dev.to/ayinedjimi-consultants/chromadb-vs-qdrant-vs-weaviate-vs-pgvector-vector-database-shootout-2026-14n7",
+   "title": "DEV Community",
+   "rank": 17,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short practitioner comparison of four databases with real tradeoffs such as post-filtering in Chroma, but little data."
+  },
+  {
+   "url": "https://engineersguide.substack.com/p/best-vector-databases-rag",
+   "title": "Best vector databases for production RAG in 2026: Performance and cost guide",
+   "rank": 18,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Per-database guide with pros and cons and pricing models; mostly feature restatement with no measured benchmarks.",
+   "truncated": true
+  },
+  {
+   "url": "https://www.zenml.io/blog/vector-databases-for-rag",
+   "title": "17 minsLLMOps",
+   "rank": 20,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "ZenML blog listing ten vector databases mostly from vendor docs; ZenML sells an MLOps product it promotes on the page.",
+   "truncated": true
+  },
+  {
+   "url": "https://aimultiple.com/open-source-vector-databases?nonamp=1%2F",
+   "title": "open source vector databases",
+   "rank": 21,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Controlled benchmark of seven open-source vector DBs for RAG with stated datasets, recall-matched QPS, concurrency and memory results."
+  },
+  {
+   "url": "https://futureagi.com/blog/best-vector-databases-for-rag-2026/",
+   "title": "best vector databases for rag 2026",
+   "rank": 22,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Generic 7-way comparison with use-case picks by an AI eval vendor; reasonable criteria but little original measurement."
+  },
+  {
+   "url": "https://www.bacancytechnology.com/insights/vector-db-for-rag",
+   "title": "Quick Summary",
+   "rank": 23,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Agency listicle of 10 vector DBs with qualitative verdicts, no numeric results, ending in a services pitch."
+  },
+  {
+   "url": "https://azumo.com/artificial-intelligence/ai-insights/top-vector-database-solutions",
+   "title": "Top 6 Vector Database Solutions for RAG Applications in 2026",
+   "rank": 24,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Dev-services agency listicle of six vector DBs; feature summary with no measurements."
+  },
+  {
+   "url": "https://dev.to/kencho/vector-database-performance-compared-pgvector-vs-pinecone-vs-qdrant-vs-weaviate-2b4h",
+   "title": "DEV Community",
+   "rank": 25,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Practitioner post with approximate latency/recall tables, unsourced methodology, author sells a pgvector-based product."
+  },
+  {
+   "url": "https://dev.to/kencho/vector-database-performance-compared-pgvector-vs-pinecone-vs-qdrant-vs-weaviate-2ne6",
+   "title": "DEV Community",
+   "rank": 26,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Duplicate of the rank-25 post with approximate unsourced latency/recall tables; author sells a pgvector-based product."
+  },
+  {
+   "url": "https://dev.to/polliog/postgresql-as-a-vector-database-when-to-use-pgvector-vs-pinecone-vs-weaviate-4kfi",
+   "title": "DEV Community",
+   "rank": 27,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Claims a 10M-vector test but leans on cited Timescale numbers; useful pgvector-vs-managed framing but weakly verified."
+  },
+  {
+   "url": "https://dev.to/nazar_boyko/vector-databases-compared-pgvector-qdrant-pinecone-weaviate-57an",
+   "title": "DEV Community",
+   "rank": 28,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Informed explanation of HNSW and how pgvector, Qdrant, Pinecone and Weaviate differ in filtering and scaling, with a decision framing."
+  },
+  {
+   "url": "https://www.pinecone.io/compare/pgvector/",
+   "title": "Pinecone vs pgvector",
+   "rank": 30,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Pinecone comparison page with a described benchmark (dataset, hardware, recall, filtering) and when-to-use guidance, but vendor-authored."
+  },
+  {
+   "url": "https://encore.dev/resources/best-vector-databases",
+   "title": "best vector databases",
+   "rank": 31,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Listicle comparing seven vector databases with general tradeoffs; broadly relevant but second-hand and without original benchmarks."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2507.00379",
+   "title": "Towards Robustness: A Critique of Current Vector Database Assessments",
+   "rank": 32,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Academic critique of average-recall in vector DB benchmarks; useful for judging benchmarks but does not help choose a database."
+  },
+  {
+   "url": "https://doris.apache.org/docs/4.x/table-design/index/vector-index/performance/",
+   "title": "Performance Testing and Analysis",
+   "rank": 33,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Apache Doris benchmark of its own vector index; single-system, not a cross-database comparison."
+  },
+  {
+   "url": "https://sqlite.org/vec1/doc/trunk/doc/vec1test.md",
+   "title": "sqlite.org",
+   "rank": 34,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "SQLite Vec1 extension overview with little content; one niche option and no comparison data."
+  },
+  {
+   "url": "https://docs.weaviate.io/weaviate/benchmarks/ann",
+   "title": "docs.weaviate.io",
+   "rank": 35,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Weaviate benchmarking its own ANN performance; vendor self-benchmark with no comparison."
+  },
+  {
+   "url": "https://www.percona.com/blog/benchmarking-vector-search-in-six-database-engines/embed/",
+   "title": "Benchmarking Vector search in six database engines",
+   "rank": 37,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Percona benchmark of six database engines on 990k 1536-d embeddings covering build time, memory, recall and throughput; directly relevant mid-scale data."
+  },
+  {
+   "url": "https://weaviate.io/developers/weaviate/benchmarks/ann",
+   "title": "weaviate.io",
+   "rank": 38,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Weaviate benchmarking its own ANN performance; vendor self-benchmark with no comparison."
+  },
+  {
+   "url": "https://www.percona.com/blog/benchmarking-vector-search-in-six-database-engines/",
+   "title": "Benchmarking Vector search in six database engines",
+   "rank": 39,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Percona benchmark of six database engines on 990k 1536-d embeddings covering build time, memory, recall and throughput; directly relevant mid-scale data."
+  },
+  {
+   "url": "https://docs.rs/oxirs-vec/0.3.1/src/oxirs_vec/ann_benchmark.rs.html",
+   "title": "ann benchmark.rs",
+   "rank": 40,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Rust source code of a benchmarking utility in a crate; no evidence for choosing a database."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2611.15105",
+   "title": "VecDBLens: An Evaluatology-Based Framework for Vector Database Diagnosis",
+   "rank": 41,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Abstract of a vector DB diagnostic-framework paper; names no products and gives no selection guidance."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2411.11895",
+   "title": "Deploying Large Language Models With Retrieval Augmented Generation",
+   "rank": 42,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Abstract of a RAG pilot/governance paper; does not address vector database choice."
+  },
+  {
+   "url": "https://aws.amazon.com/blogs/machine-learning/selecting-a-vector-store-for-amazon-bedrock-knowledge-bases/",
+   "title": "Artificial Intelligence",
+   "rank": 43,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "AWS blog with benchmark data (NDCG, latency, memory) comparing OpenSearch, Aurora pgvector and S3 Vectors for RAG use cases, though it favours AWS services."
+  },
+  {
+   "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/choosing-an-aws-vector-database-for-rag-use-cases/introduction.html",
+   "title": "Choosing an AWS vector database for RAG use cases - AWS Prescriptive Guidance",
+   "rank": 44,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "AWS prescriptive guidance intro page; only audience and overview text, AWS-only scope."
+  },
+  {
+   "url": "https://dev.to/rosgluk/vector-stores-for-rag-comparison-3pjh",
+   "title": "DEV Community",
+   "rank": 45,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Dev.to comparison listing pros, cons and best-for per vector store with code snippets; second-hand, no benchmarks."
+  },
+  {
+   "url": "https://notes.kodekloud.com/docs/Fundamentals-of-RAG/Vector-Databases/Vector-Database-Options-for-RAG/page",
+   "title": "notes.kodekloud.com",
+   "rank": 49,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "KodeKloud course notes giving general criteria and a local/self-hosted/managed comparison; generic, second-hand."
+  },
+  {
+   "url": "https://aicloudweekly.substack.com/p/top-7-vector-databases-for-rag-applications",
+   "title": "📚 Top 6 Vector Databases for RAG Applications: A Comparative Analysis",
+   "rank": 50,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Substack newsletter summarizing six vector databases qualitatively; thin and second-hand."
+  },
+  {
+   "url": "https://somiljain7.github.io/posts/2025/10/blog-post-8",
+   "title": "I Benchmarked 6 Vector Databases for RAG — Here’s What Surprised Me Most",
+   "rank": 51,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Personal blog benchmark on only 54 docs; thin but gives some latency and hybrid-support observations."
+  },
+  {
+   "url": "https://www.scaler.com/topics/choosing-a-vector-database-for-rag/",
+   "title": "Choosing a Vector Database for RAG: The Trade-offs That Matter at Every Scale",
+   "rank": 52,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Scale-staged guide on trade-off axes for RAG vector DB choice, directly addresses mid-scale selection."
+  },
+  {
+   "url": "https://community.openai.com/t/best-vector-database-to-use-with-rag/615350.md",
+   "title": "# Best vector database to use with RAG",
+   "rank": 53,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short forum thread with little evidence, mostly pointing to Qdrant."
+  },
+  {
+   "url": "https://forum.langchain.com/t/what-are-the-recommendations-for-choosing-a-vector-database-when-doing-rag/3128",
+   "title": "What are the recommendations for choosing a vector database when doing RAG?",
+   "rank": 55,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Forum answer listing popular options generically without data."
+  },
+  {
+   "url": "https://redis.io/en/blog/vector-database-alternatives-rag-pipelines/",
+   "title": "vector database alternatives rag pipelines",
+   "rank": 56,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Redis vendor blog comparing alternatives and favouring Redis; some useful tradeoff content."
+  },
+  {
+   "url": "https://redis.io/blog/vector-database-alternatives-rag-pipelines/",
+   "title": "vector database alternatives rag pipelines",
+   "rank": 57,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Duplicate of the Redis vendor blog; promotional comparison."
+  },
+  {
+   "url": "https://community.openai.com/t/best-vector-database-to-use-with-rag/615350",
+   "title": "Best vector database to use with RAG",
+   "rank": 58,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short forum thread with little evidence, mostly pointing to Qdrant."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://medium.com/data-science-collective/pinecone-vs-weaviate-vs-qdrant-vs-milvus-66d5bfbcc460",
+   "reason": "Cloudflare challenge in pagetext; WebFetch returned 403."
+  },
+  {
+   "url": "https://www.digitalocean.com/community/conceptual-articles/how-to-choose-the-right-vector-database",
+   "reason": "pagetext gave only site boilerplate; WebFetch also returned no article body."
+  },
+  {
+   "url": "https://www.digitalocean.com/community/tutorials/how-to-choose-the-right-vector-database",
+   "reason": "pagetext gave only site boilerplate; WebFetch also returned no article body."
+  },
+  {
+   "url": "https://www.pingcap.com/ko/?p=31932",
+   "reason": "404 page not found."
+  },
+  {
+   "url": "https://medium.com/@pratik-rupareliya/top-15-vector-databases-in-2026-a-production-decision-guide-from-100-enterprise-deployments-dd58a04f51a5",
+   "reason": "pagetext hit a Cloudflare challenge and WebFetch returned HTTP 403"
+  },
+  {
+   "url": "https://dev.to/johalputt/vector-databases-for-rag-pinecone-vs-weaviate-vs-milvus-vs-pgvector-08-postgresql-18-3l88",
+   "reason": "404 page not found from pagetext"
+  },
+  {
+   "url": "https://www.pingcap.com/?p=31932",
+   "reason": "404 page not found from pagetext"
+  },
+  {
+   "url": "https://dev.to/_6638a39c349d7e9c85ee20/vector-database-comparison-2026-pinecone-vs-weaviate-vs-qdrant-vs-milvus-vs-pgvector-2b0o",
+   "reason": "404 page not found from both pagetext and WebFetch"
+  },
+  {
+   "url": "https://doris.apache.org/docs/dev/ai/vector-search/performance",
+   "reason": "Page Not Found (404) via pagetext and WebFetch"
+  },
+  {
+   "url": "https://medium.com/@mutahar789/optimizing-rag-a-guide-to-choosing-the-right-vector-database-480f71a33139",
+   "reason": "pagetext returned a Cloudflare challenge and WebFetch got 403"
+  },
+  {
+   "url": "https://dataplatform.cloud.ibm.com/docs/content/wsj/analyze-data/autoai-rag-vector-store.html?context=wx",
+   "reason": "pagetext and WebFetch returned only navigation boilerplate, no article body"
+  },
+  {
+   "url": "https://packtpub.com/en-tr/product/unlocking-data-with-generative-ai-and-rag-9781835887905/chapter/chapter-7-the-key-role-vectors-and-vector-stores-play-in-rag-9/section/choosing-a-vector-store-ch09lvl1sec71",
+   "reason": "pagetext returned a Cloudflare challenge and WebFetch got 403"
+  },
+  {
+   "url": "https://www.gartner.com/peer-community/poll/vectordatabase-storedo-use-forretrieval-augmented-generation-rag-yourgenerative-aiapplications",
+   "reason": "Gartner returned a captcha page and WebFetch got HTTP 403"
+  },
+  {
+   "url": "https://dev.to/saaswithalex/vector-databases-compared-scale-cliffs-and-the-pricing-lie-132m",
+   "reason": "404 not found"
+  },
+  {
+   "url": "https://dev.to/johalputt/vector-search-benchmark-faiss-19-vs-chroma-06-vs-pinecone-16-for-100m-embedding-datasets-4m2d",
+   "reason": "404 not found"
+  }
+ ]
+}

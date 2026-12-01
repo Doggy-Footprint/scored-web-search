@@ -1,0 +1,485 @@
+{
+ "id": "co9",
+ "judged_at": "2026-12-01",
+ "question": "What is the practitioner verdict on Rust in Linux kernel development?",
+ "mode": "community-opinion",
+ "field": "opinion",
+ "judged": [
+  {
+   "url": "https://tech.slashdot.org/story/25/12/13/0347245/",
+   "title": "Rust in Linux's Kernel 'is No Longer Experimental' (thenewstack.io) 90",
+   "rank": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Slashdot digest of a second-hand report that kernel maintainers dropped Rust's experimental tag; thin but cites maintainers."
+  },
+  {
+   "url": "https://linux.slashdot.org/story/25/12/13/0347245/rust-in-linuxs-kernel-is-no-longer-experimental",
+   "title": "Rust in Linux's Kernel 'is No Longer Experimental' (thenewstack.io) 90",
+   "rank": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Same Slashdot story as rank 1 on a different subdomain; second-hand summary."
+  },
+  {
+   "url": "https://usenix.org/system/files/atc24-li-hongyu.pdf",
+   "title": "atc24 li hongyu",
+   "rank": 5,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "USENIX ATC24 empirical study of Rust-for-Linux drivers and community; primary research with findings on benefits and developer costs."
+  },
+  {
+   "url": "https://lwn.net/SubscriberLink/1050174/24bc80a780a59dd5/",
+   "title": "lwn.net",
+   "rank": 6,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "LWN report by Corbet on the 2025 Maintainers Summit session judging the Rust experiment a success; first-hand maintainer discussion."
+  },
+  {
+   "url": "https://forums.theregister.com/forum/all/2025/02/11/rust_for_linux_project_support/",
+   "title": "back to article 'Key kernel maintainers' still back Rust in the Linux kernel, despite the doubters",
+   "rank": 7,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Register forum thread; mostly anonymous commenter opinions with little evidence."
+  },
+  {
+   "url": "https://drewdevault.com/blog/Does-Rust-belong-in-Linux/",
+   "title": "Does Rust belong in Linux",
+   "rank": 8,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Drew DeVault's 2022 blog opinion arguing Rust does not belong in Linux; informed but dated and polemical."
+  },
+  {
+   "url": "https://linux.slashdot.org/story/25/02/22/0543255/greg-kroah-hartman-supports-rust-in-the-kernel",
+   "title": "Greg Kroah-Hartman Supports Rust in the Kernel (phoronix.com) 82",
+   "rank": 9,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Slashdot excerpts of Greg Kroah-Hartman's LKML post on why Rust helps kernel code; first-hand maintainer reasoning."
+  },
+  {
+   "url": "https://developers.slashdot.org/story/26/07/20/0417244/rust-will-help-linux-succeed-and-makes-coding-fun-says-greg-kroah-hartman?sbsrc=md",
+   "title": "Forgot your password?",
+   "rank": 10,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Slashdot summary of a ZDNet report on Kroah-Hartman's keynote; practitioner view but second-hand."
+  },
+  {
+   "url": "https://linux.slashdot.org/story/24/09/02/194205/rust-for-linux-maintainer-steps-down-in-frustration-with-nontechnical-nonsense",
+   "title": "Forgot your password?",
+   "rank": 11,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Slashdot story on Wedson Almeida Filho's resignation with comment thread; second-hand summary plus mixed commenter opinion."
+  },
+  {
+   "url": "https://linux.slashdot.org/story/25/02/18/227222/linus-torvalds-would-reportedly-merge-rust-kernel-code-over-maintainers-objections?sdsrc=rel",
+   "title": "linus torvalds would reportedly merge rust kernel code over maintainers objections",
+   "rank": 12,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Slashdot post quoting Hellwig's thread excerpt with comments; second-hand, noisy opinion."
+  },
+  {
+   "url": "https://www.theregister.com/2025/02/05/mixing_rust_and_c_linux/?td=rt-3a",
+   "title": "Mixing Rust and C in Linux likened to cancer by kernel maintainer",
+   "rank": 13,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "The Register report quoting Hellwig, Ojeda, Krummrich directly from the mailing list on Rust/C friction; solid coverage of maintainer positions."
+  },
+  {
+   "url": "https://lwn.net/Articles/1008896",
+   "title": "lwn.net",
+   "rank": 14,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "LWN reader comments on a Rust tutorial for maintainers; tangential to the verdict, a few informed remarks."
+  },
+  {
+   "url": "https://lwn.net/Articles/1008874",
+   "title": "lwn.net",
+   "rank": 15,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "LWN comments (Linus veto question, merge dynamics); informed but speculative and partial thread."
+  },
+  {
+   "url": "https://www.theregister.com/2025/02/11/rust_for_linux_project_support/",
+   "title": "'Key kernel maintainers' still back Rust in the Linux kernel, despite the doubters",
+   "rank": 18,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "The Register article on Ojeda's Rust kernel policy and maintainer support/doubts; informative on practitioner positions."
+  },
+  {
+   "url": "https://lwn.net/Articles/1009045",
+   "title": "lwn.net",
+   "rank": 20,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "LWN comments on a Rust tutorial for kernel developers; on topic for adoption barriers but only tangentially a verdict."
+  },
+  {
+   "url": "https://lwn.net/Articles/1050174/",
+   "title": "lwn.net",
+   "rank": 22,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "LWN report by Corbet on the 2025 Maintainers Summit session concluding the kernel Rust experiment is a success, with first-hand maintainer discussion."
+  },
+  {
+   "url": "https://linux.slashdot.org/story/25/02/22/0524210/torvalds-rust-kernel-code-isnt-forced-in-over-maintainers-objections?sdsrc=rel",
+   "title": "Torvalds: Rust Kernel Code Isn't Forced In Over Maintainers' Objections (kernel.org) 137",
+   "rank": 28,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Slashdot story quoting Torvalds' response to Hellwig on Rust and maintainer vetoes, plus comment discussion; second-hand but quotes primary practitioner statements."
+  },
+  {
+   "url": "https://hn.svelte.dev/item/43101204",
+   "title": "hn.svelte.dev",
+   "rank": 32,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread on Greg K-H and Linus replies on Rust in kernel; practitioner opinion but mostly commenter chatter, second-hand."
+  },
+  {
+   "url": "https://linux.slashdot.org/story/25/02/06/1830233/mixing-rust-and-c-in-linux-likened-to-cancer-by-kernel-maintainer",
+   "title": "Mixing Rust and C in Linux Likened To Cancer By Kernel Maintainer (theregister.com) 76",
+   "rank": 34,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Slashdot summary of Hellwig 'cancer' dispute plus reader comments; second-hand news aggregation, thin."
+  },
+  {
+   "url": "https://hackaday.com/2022/05/17/things-are-getting-rusty-in-kernel-land",
+   "title": "things are getting rusty in kernel land",
+   "rank": 35,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Detailed Hackaday explainer of why Rust is entering the kernel, memory-safety rationale and unsafe caveats; informed analysis though 2022."
+  },
+  {
+   "url": "https://linux.slashdot.org/story/22/09/19/205239/linus-torvalds-rust-will-go-into-linux-61?sdsrc=rel",
+   "title": "Linus Torvalds: Rust Will Go Into Linux 6.1 (zdnet.com) 124",
+   "rank": 38,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Slashdot post on Torvalds confirming Rust for 6.1; short and dated with comment noise, little verdict evidence."
+  },
+  {
+   "url": "https://www.theregister.com/2025/02/07/linus_torvalds_rust_driver/",
+   "title": "'Maybe the problem is you' ... Linus Torvalds wades into Linux kernel Rust driver drama",
+   "rank": 39,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "The Register report quoting Torvalds and the Hellwig/Martin dispute; direct maintainer quotes on Rust driver friction."
+  },
+  {
+   "url": "https://lkml.iu.edu/hypermail/linux/kernel/2502.2/08504.html",
+   "title": "Re: Rust kernel policy",
+   "rank": 41,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Linus Torvalds primary mailing-list post on maintainers and Rust code, direct evidence of kernel leadership stance."
+  },
+  {
+   "url": "https://lkml.iu.edu/2502.2/03668.html",
+   "title": "Re: Rust kernel policy",
+   "rank": 42,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Miguel Ojeda mailing-list reply in the Rust kernel policy debate, first-hand practitioner discussion of objections and tradeoffs."
+  },
+  {
+   "url": "https://hackaday.com/2025/06/21/if-your-kernel-development-is-a-little-rusty",
+   "title": "If Your Kernel Development Is A Little Rusty",
+   "rank": 44,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Hackaday blurb on Asterinas Rust kernel with reader comments; only tangential to Linux kernel Rust verdict."
+  },
+  {
+   "url": "https://linux.slashdot.org/story/19/08/31/2138249/should-the-linux-kernel-accept-drivers-written-in-rust",
+   "title": "Forgot your password?",
+   "rank": 45,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "2019 Slashdot discussion of Rust drivers with a Greg KH remark; outdated and mostly anonymous comments."
+  },
+  {
+   "url": "https://tech.yahoo.com/computing/articles/why-m-excited-rust-coming-110017731.html",
+   "title": "New on Yahoo",
+   "rank": 46,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Second-hand opinion piece (How-To Geek via Yahoo) welcoming Rust in the kernel; thin and not practitioner-sourced."
+  },
+  {
+   "url": "https://linux.slashdot.org/story/22/06/28/0448235/linus-torvalds-is-cautiously-optimistic-about-bringing-rust-into-linux-kernels-next-release",
+   "title": "Linus Torvalds Is Cautiously Optimistic About Bringing Rust Into Linux Kernel's Next Release (zdnet.com) 123",
+   "rank": 47,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "2022 Slashdot summary of a ZDNet report on Torvalds being cautiously optimistic; second-hand and dated."
+  },
+  {
+   "url": "https://forums.theregister.com/forum/all/2021/11/10/where_rust_fits_into_linux/",
+   "title": "The Register Home Page",
+   "rank": 48,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "2021 Register forum comments on Rust in Linux; mixed opinions, dated and unvetted."
+  },
+  {
+   "url": "https://lkml.iu.edu/2601.2/00914.html",
+   "title": "Re: [PATCH] rust: conclude the Rust experiment",
+   "rank": 49,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Kernel mailing-list patch noting the Rust experiment was concluded at the Maintainers Summit, primary evidence of the outcome."
+  },
+  {
+   "url": "https://itsfoss.com/news/nova-gpu-driver-linux/",
+   "title": "Nvidia Driver Written in Rust Could Arrive With Linux Kernel 6.15",
+   "rank": 52,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "News blurb on the Nova Rust driver's first kernel submission; second-hand and says little about practitioner verdict."
+  },
+  {
+   "url": "https://rust-for-linux.com/nova-gpu-driver",
+   "title": "Nova GPU Driver",
+   "rank": 54,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Project page explaining why Nova is written in Rust; first-hand rationale but a single-driver, promotional-leaning overview, not a verdict."
+  },
+  {
+   "url": "https://docs.kernel.org/_sources/gpu/nova/guidelines.rst.txt",
+   "title": "docs.kernel.org",
+   "rank": 56,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Kernel doc with Nova coding guidelines (Rust required, avoid unsafe); on topic but procedural."
+  },
+  {
+   "url": "https://linux.slashdot.org/story/21/03/24/2115238/linus-torvalds-on-where-rust-will-fit-into-linux",
+   "title": "Linus Torvalds On Where Rust Will Fit Into Linux (zdnet.com) 115",
+   "rank": 57,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2021 Slashdot excerpt of Torvalds and Kroah-Hartman views on Rust; relevant first-hand quotes but outdated and second-hand."
+  },
+  {
+   "url": "https://linux.slashdot.org/story/26/07/12/2126243/linus-torvalds-on-rust-c-bugs-and-ai-patch-checking-tools",
+   "title": "Linus Torvalds on Rust, C, Bugs, and AI Patch-Checking Tools (zdnet.com) 37",
+   "rank": 58,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2026 Slashdot summary of Torvalds' recent statements on Rust vs C limits and logic bugs, with reader comments; current practitioner opinion."
+  },
+  {
+   "url": "https://rust-lang.github.io/goals/2026/roadmap-rust-for-linux.html",
+   "title": "Rust for Linux",
+   "rank": 59,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Rust Project goals page on Rust for Linux; states Rust is integral and lists stabilization work, but is project planning, not practitioner verdict."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://thenewstack.io/rust-goes-mainstream-in-the-linux-kernel/?p=22809343",
+   "reason": "Cloudflare 'Just a moment' block page; WebFetch returned 403"
+  },
+  {
+   "url": "https://thenewstack.io/rust-goes-mainstream-in-the-Linux-kernel/",
+   "reason": "Cloudflare 'Just a moment' block page; WebFetch returned 403"
+  },
+  {
+   "url": "https://lore.kernel.org/ksummit/Yq70keAYGQQmyJLm@pendragon.ideasonboard.com/",
+   "reason": "Anubis proof-of-work bot challenge page from pagetext; WebFetch returned HTTP 403."
+  },
+  {
+   "url": "https://lore.kernel.org/ksummit/YrL1tsoKLoVTbDIH@pendragon.ideasonboard.com/",
+   "reason": "Anubis proof-of-work bot challenge page from pagetext; WebFetch returned HTTP 403."
+  },
+  {
+   "url": "https://lore.kernel.org/ksummit/CANiq72keYwLBY7_nRUN5RTxhQATgsi=LpYsCb59Zv+D4sg=iDg@mail.gmail.com/",
+   "reason": "Anubis proof-of-work bot challenge page from pagetext; WebFetch returned HTTP 403."
+  },
+  {
+   "url": "https://lore.kernel.org/all/CANiq72=vjXYN-A1gZysXzKvR+NgmxpSGOiOGro0S6tMhYAwR6Q@mail.gmail.com/",
+   "reason": "Anubis bot check; WebFetch 403"
+  },
+  {
+   "url": "https://lwn.net/Articles/1006805/",
+   "reason": "LWN rate-limit block; WebFetch 429"
+  },
+  {
+   "url": "https://lwn.net/SubscriberLink/870555/0935beef2c82aa00/",
+   "reason": "LWN rate-limit block; WebFetch 429"
+  },
+  {
+   "url": "https://lwn.net/SubscriberLink/1050174/63aa7da43214c3ce",
+   "reason": "LWN rate-limit block; WebFetch 429"
+  },
+  {
+   "url": "https://lore.kernel.org/all/20200728204037.GC1012@bug/t/",
+   "reason": "Anubis bot check; WebFetch 403"
+  },
+  {
+   "url": "https://lwn.net/SubscriberLink/991062/9de8e9a466a3faf5",
+   "reason": "LWN rate-limit block; WebFetch 429"
+  },
+  {
+   "url": "https://lwn.net/Articles/991062",
+   "reason": "LWN rate-limit block; WebFetch 429"
+  },
+  {
+   "url": "https://thenewstack.io/rust-integration-in-linux-kernel-faces-challenges-but-shows-progress/",
+   "reason": "Cloudflare challenge; WebFetch 403"
+  },
+  {
+   "url": "https://lwn.net/Articles/1050308/",
+   "reason": "LWN blocked (excessive requests); WebFetch 429"
+  },
+  {
+   "url": "https://lwn.net/Articles/1011852/",
+   "reason": "LWN blocked; WebFetch 429"
+  },
+  {
+   "url": "https://devclass.com/?p=7796",
+   "reason": "URL resolves to DevClass front page, not the article"
+  },
+  {
+   "url": "https://lwn.net/Articles/988438",
+   "reason": "LWN blocked; WebFetch 429"
+  },
+  {
+   "url": "https://lwn.net/Articles/1011197",
+   "reason": "LWN blocked; WebFetch 429"
+  },
+  {
+   "url": "https://lwn.net/Articles/1007064",
+   "reason": "LWN returned a block page (excessive requests) via pagetext and HTTP 429 via WebFetch."
+  },
+  {
+   "url": "https://lwn.net/headlines/870555",
+   "reason": "LWN returned a block page (excessive requests) via pagetext and HTTP 429 via WebFetch."
+  },
+  {
+   "url": "https://www.phoronix.com/forums/forum/software/programming-compilers/1278355-the-latest-progress-on-rust-for-the-linux-kernel?p=1278400",
+   "reason": "Cloudflare challenge page from pagetext; WebFetch returned HTTP 403"
+  },
+  {
+   "url": "https://phoronix.com/news/NOVA-Driver-For-Linux-6.15",
+   "reason": "Cloudflare challenge page from pagetext; WebFetch returned HTTP 403"
+  },
+  {
+   "url": "https://phoronix.com/news/NVIDIA-Nova-Linux-7.4-Changes",
+   "reason": "Cloudflare challenge page from pagetext; WebFetch returned HTTP 403"
+  },
+  {
+   "url": "https://phoronix.com/news/linux-7.0-rust",
+   "reason": "Cloudflare challenge page from pagetext; WebFetch returned HTTP 403"
+  }
+ ]
+}

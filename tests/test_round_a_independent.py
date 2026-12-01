@@ -328,16 +328,31 @@ class VersionPathTests(unittest.TestCase):
         self.assertEqual(float(cfg["points"]), -28.0)
 
     def test_path_penalty_helper_shared_with_seo(self):
-        for pol in (self.pol, P.load_policy()):
+        """The SEO read goes through the same `path_penalty` helper. In every
+        mode with SEO patterns the first one fires at the configured penalty;
+        official-docs has none (2026-12-01), so the helper finds nothing there
+        even for a base listicle slug."""
+        base = P.load_policy()
+        self.assertEqual(base["penalties"]["seo_path"]["flag"], "seo-path")
+        self.assertEqual(self.pol["seo_path_patterns"], [])
+        for slug in base["seo_path_patterns"]:
+            with self.subTest(mode="official-docs", slug=slug):
+                self.assertEqual(
+                    SC.path_penalty("https://example.com/%s/page" % str(slug).strip("/"),
+                                    self.pol["seo_path_patterns"],
+                                    self.pol["penalties"]["seo_path"]),
+                    (0.0, None))
+        for mode in ("academic", "non-academic", "community-opinion", "news"):
+            pol = merged(mode)
             cfg = pol["penalties"]["seo_path"]
+            self.assertTrue(pol["seo_path_patterns"], mode)
             pattern = str(pol["seo_path_patterns"][0]).strip("/")
             pts, flag = SC.path_penalty("https://example.com/%s/page" % pattern,
                                         pol["seo_path_patterns"], cfg)
-            with self.subTest(flag=cfg.get("flag")):
-                self.assertEqual(flag, cfg["flag"])
+            with self.subTest(mode=mode, flag=cfg.get("flag")):
+                self.assertEqual(flag, "seo-path")
                 self.assertEqual(pts, float(cfg["points"]))
                 self.assertLess(pts, 0)
-        self.assertEqual(P.load_policy()["penalties"]["seo_path"]["flag"], "seo-path")
 
     def test_no_false_positives_on_current_docs(self):
         """Asserted through `version_penalty`, not the raw regex: after the

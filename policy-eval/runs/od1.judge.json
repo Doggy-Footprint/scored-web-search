@@ -1,0 +1,549 @@
+{
+ "id": "od1",
+ "judged_at": "2026-12-01",
+ "question": "How does Python's asyncio handle task cancellation and cleanup?",
+ "mode": "official-docs",
+ "field": "cs",
+ "judged": [
+  {
+   "url": "https://www.c-sharpcorner.com/article/python-asyncio-cancellation-how-to-stop-tasks-without-leaving-resources-open",
+   "title": "python asyncio cancellation how to stop tasks without leaving resources open",
+   "rank": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "Accurate tutorial on CancelledError, finally cleanup, TaskGroup; restates the official docs without new evidence."
+  },
+  {
+   "url": "https://discuss.python.org/t/about-the-task-cancel-messages/17122/2",
+   "title": "About the task cancel messages",
+   "rank": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short forum post pointing to a cancellation paper and listing wishes; thin but by a core contributor."
+  },
+  {
+   "url": "https://discuss.python.org/t/asyncio-cancel-a-cancellation-utility-as-a-coroutine-this-time-with-feeling/26304.md",
+   "title": "Asyncio.cancel() a cancellation utility as a coroutine [This time with feeling]",
+   "rank": 3,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "Python core discussion proposing asyncio.cancel with detailed analysis of cancel/await/uncancel semantics and edge cases."
+  },
+  {
+   "url": "https://discuss.python.org/t/asyncio-cancel-a-cancellation-utility-as-a-coroutine-this-time-with-feeling/26304/3",
+   "title": "discuss.python.org",
+   "rank": 4,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Core-developer thread quoting a CPython issue on safe cancellation and CancelledError swallowing versus uncancel."
+  },
+  {
+   "url": "https://www.python.org/pipermail/python-list/2016-February/853245.html",
+   "title": "asyncio - how to stop background task cleanly",
+   "rank": 5,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2016 mailing-list reply with a simple cancel-then-cleanup pattern; dated and minimal."
+  },
+  {
+   "url": "https://discuss.python.org/t/how-to-cancel-all-tasks-created-within-same-taskgroup/30215.md",
+   "title": "How to cancel all tasks created within same TaskGroup",
+   "rank": 6,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "Long forum thread with expert answers on cancelling TaskGroup tasks, with code and semantics explained."
+  },
+  {
+   "url": "https://www.c-sharpcorner.com/article/python-asyncio-task-cancellation-how-to-avoid-stuck-background-jobs",
+   "title": "python asyncio task cancellation how to avoid stuck background jobs",
+   "rank": 8,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "Generic tutorial on cancellation and stuck background jobs; correct but second-hand."
+  },
+  {
+   "url": "https://github.com/agronholm/anyio/blob/3.x/docs/cancellation.rst",
+   "title": "github.com",
+   "rank": 10,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "AnyIO cancel-scope docs; authoritative for AnyIO but a different model than plain asyncio."
+  },
+  {
+   "url": "https://gitlab.com/BuildGrid/buildgrid/-/merge_requests/575/pipelines",
+   "title": "gitlab.com",
+   "rank": 11,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Draft GitLab MR for a different project (BuildGrid) cancelling cleanup tasks before stopping the loop; brief, anecdotal, tangential."
+  },
+  {
+   "url": "https://discuss.python.org/t/about-the-task-cancel-messages/17122.md",
+   "title": "About the task cancel messages",
+   "rank": 12,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Discourse thread proposing a reason argument on Task.cancel; discusses shutdown vs timeout cleanup but is a design proposal, not documentation."
+  },
+  {
+   "url": "https://github.com/temporalio/samples-python/blob/main/hello/hello_cancellation.py",
+   "title": "hello cancellation",
+   "rank": 13,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Temporal workflow sample showing cancellation and cleanup activity; the asyncio relevance is incidental to Temporal's own API."
+  },
+  {
+   "url": "https://discuss.python.org/t/evaluating-the-state-of-the-art-of-python-asyncio-with-the-cancellation-in-systems-paper/18350.md",
+   "title": "Evaluating the state of the art of Python asyncio with the Cancellation in Systems paper",
+   "rank": 14,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Informed first-hand analysis mapping asyncio's cancellation behavior (shield, TaskGroup, timeouts) against the OSDI cancellation paper."
+  },
+  {
+   "url": "https://discuss.python.org/t/cancelable-tasks-cannot-safely-use-semaphores/70949",
+   "title": "Cancelable tasks cannot safely use semaphores",
+   "rank": 15,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Core-contributor discussion of a real asyncio cancellation/cleanup hazard (cancelled task never runs its finally) with linked CPython issues."
+  },
+  {
+   "url": "https://docs.python.org/id/3.16/library/asyncio-task.html",
+   "title": "Coroutines and tasks",
+   "rank": 16,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Python 3.16 dev asyncio docs (Indonesian-site shell, English body) covering Task.cancel, CancelledError, TaskGroup and timeouts."
+  },
+  {
+   "url": "https://docs.python.org/zh-tw/3.16/library/asyncio-task.html",
+   "title": "asyncio task",
+   "rank": 17,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Python 3.16 dev asyncio docs (zh-tw shell, English body) with primary documentation of task cancellation semantics."
+  },
+  {
+   "url": "https://docs.python.org/ru/3.16/library/asyncio-task.html",
+   "title": "Coroutines and tasks",
+   "rank": 18,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Python 3.16 dev asyncio docs (Russian shell, English body) with primary documentation of task cancellation semantics."
+  },
+  {
+   "url": "https://docs.python.org/bn-in/dev/library/asyncio-task.html",
+   "title": "Coroutines and tasks",
+   "rank": 19,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Python 3.16 dev asyncio docs (bn-in shell, English body) with primary documentation of task cancellation semantics."
+  },
+  {
+   "url": "https://docs.python.org/de/3.16/library/asyncio-task.html",
+   "title": "Coroutines and tasks",
+   "rank": 20,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Python 3.16 dev asyncio docs (German shell, English body) with primary documentation of task cancellation semantics."
+  },
+  {
+   "url": "https://docs.python.org/el/3.14/library/asyncio-task.html",
+   "title": "Coroutines and tasks",
+   "rank": 21,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official asyncio Tasks reference (Greek-localized chrome, English content) covering Task.cancel, CancelledError, uncancel, TaskGroup and shield."
+  },
+  {
+   "url": "https://docs.python.org/pl/3.15/library/asyncio-task.html",
+   "title": "Coroutines and tasks",
+   "rank": 22,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official asyncio Tasks reference (Polish-localized, 3.15) covering cancellation semantics, CancelledError and cleanup."
+  },
+  {
+   "url": "https://docs.python.org/pl/3.16/library/asyncio-task.html",
+   "title": "Coroutines and tasks",
+   "rank": 23,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official asyncio Tasks reference (Polish-localized, 3.16 alpha) with the same cancellation and cleanup documentation."
+  },
+  {
+   "url": "https://docs.python.org/ja/3.16/library/asyncio-task.html",
+   "title": "Coroutines and tasks",
+   "rank": 24,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official asyncio Tasks reference in Japanese, explicitly advising to re-raise CancelledError after cleanup and avoid swallowing it."
+  },
+  {
+   "url": "https://www.python.org/pipermail/python-checkins/2014-June/130319.html",
+   "title": "[Python-checkins] cpython (3.4): Issue #21601: Document asyncio.Task.cancel()",
+   "rank": 25,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2014 python-checkins commit diff adding the first Task.cancel() docs; accurate but outdated and superseded."
+  },
+  {
+   "url": "https://docs.python.org/pt-br/3.13/library/asyncio-task.html",
+   "title": "Coroutines and tasks",
+   "rank": 26,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official asyncio Tasks reference (pt-BR chrome, 3.13) covering cancellation and cleanup."
+  },
+  {
+   "url": "https://docs.python.org/uk/3.13/library/asyncio-task.html",
+   "title": "Coroutines and tasks",
+   "rank": 27,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official asyncio Tasks reference (uk chrome, 3.13) covering cancellation and cleanup."
+  },
+  {
+   "url": "https://llvm.googlesource.com/third_party/cpython/+/refs/heads/main/Doc/library/asyncio-task.rst",
+   "title": "asyncio task",
+   "rank": 28,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Raw reStructuredText source of the CPython asyncio-task docs, containing the cancellation documentation, though in markup form."
+  },
+  {
+   "url": "https://www.python.org/pipermail/docs/2014-June/018985.html",
+   "title": "[docs] [issue21601] Cancel method for Asyncio Task is not documented",
+   "rank": 29,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2014 bug-tracker mailing-list comment closing the Task.cancel documentation issue; thin and tangential."
+  },
+  {
+   "url": "https://www.python.org/pipermail/python-bugs-list/2014-June/242787.html",
+   "title": "[issue21601] Cancel method for Asyncio Task is not documented",
+   "rank": 30,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Same 2014 issue21601 closing comment mirrored on another list; thin and tangential."
+  },
+  {
+   "url": "https://chromium.googlesource.com/external/github.com/python/cpython/+/9ee94d139197c0df8f4e096957576d124ad31c8e/Doc/library/asyncio-task.rst",
+   "title": "asyncio task",
+   "rank": 31,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Old pinned commit of the asyncio-task docs source in a Chromium mirror; relevant but possibly outdated and a duplicate of official docs."
+  },
+  {
+   "url": "https://chromium.googlesource.com/external/github.com/python/cpython/+/60eca2df18fcd47d71ab136e460efabbc2f4a044/Doc/library/asyncio-task.rst",
+   "title": "asyncio task",
+   "rank": 32,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Older pinned commit of the asyncio-task docs source in a Chromium mirror; relevant but outdated and duplicative."
+  },
+  {
+   "url": "https://gitverse.ru/githubmirror/cpython/tag/v3.14.6/Doc/library/asyncio-task.rst",
+   "title": "asyncio task",
+   "rank": 33,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Mirror of the asyncio-task.rst for Python 3.14.6 covering Task.cancel, uncancel, TaskGroup, timeout and shield semantics."
+  },
+  {
+   "url": "https://docs.python.org/3.13/library/asyncio-task.html",
+   "title": "Coroutines and tasks",
+   "rank": 34,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Python 3.13 docs on Task.cancel(), CancelledError, uncancel, TaskGroup and timeouts."
+  },
+  {
+   "url": "https://github.com/python/cpython/issues/102780",
+   "title": "gh-102780 asyncio timeout uncancel",
+   "rank": 35,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "CPython issue discussing CancelledError handling, task.uncancel() and asyncio.timeout in cleanup code."
+  },
+  {
+   "url": "https://docs.python.org/pt-br/3/library/asyncio-task.html",
+   "title": "Corrotinas e Tarefas",
+   "rank": 36,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Portuguese (pt-br) docs page, largely untranslated and duplicating the English reference."
+  },
+  {
+   "url": "https://anyio.readthedocs.io/en/stable/cancellation.html",
+   "title": "Cancellation and timeouts",
+   "rank": 37,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "AnyIO docs explaining cancel scopes, shielding and cleanup under cancellation; informative comparison for asyncio."
+  },
+  {
+   "url": "https://mail.python.org/pipermail/python-list/2023-January/909080.html",
+   "title": "asyncio questions",
+   "rank": 38,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short mailing-list post with a snippet of cancel-and-await cleanup; thin and low-context."
+  },
+  {
+   "url": "https://mail.python.org/pipermail/new-bugs-announce/2022-February/045513.html",
+   "title": "[New-bugs-announce] [issue46752] Introduce task groups to asyncio and change task cancellation semantics",
+   "rank": 39,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Guido's proposal introducing TaskGroup and uncancel(), explaining the cancellation semantics change."
+  },
+  {
+   "url": "https://www.python.org/pipermail/python-checkins/2022-August/178338.html",
+   "title": "[Python-checkins] GH-95704: Don't suppress errors from tasks when TG is cancelled",
+   "rank": 40,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Commit email on TaskGroup error propagation when a task raises during cancellation; on topic but narrow and second-hand."
+  },
+  {
+   "url": "https://go.mail-archive.com/python-bugs-list@python.org/msg479695.html",
+   "title": "New submission from Guido van Rossum",
+   "rank": 42,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Bug-tracker proposal by Guido introducing TaskGroup and cancellation semantics; primary rationale but a design proposal, not usage docs."
+  },
+  {
+   "url": "https://www.python.org/pipermail/python-checkins/2022-June/177449.html",
+   "title": "[Python-checkins] GH-90908: Document asyncio.TaskGroup",
+   "rank": 45,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Commit diff adding official TaskGroup documentation to asyncio-task.rst, including cancellation-related behavior."
+  },
+  {
+   "url": "https://chromium.googlesource.com/external/github.com/python/cpython/+/70bd1c2dd293a34cf242564787fb1fc8e9da9ab0/Lib/asyncio/taskgroups.py",
+   "title": "asyncio taskgroups.py",
+   "rank": 46,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Source of asyncio TaskGroup (3.11-era) showing exactly how cancellation and cleanup are implemented."
+  },
+  {
+   "url": "https://www.python.org/pipermail/python-bugs-list/2022-February/507370.html",
+   "title": "[issue46752] Introduce task groups to asyncio and change task cancellation semantics",
+   "rank": 47,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short tracker comment with a TODO list on uncancel() in TaskGroup; thin."
+  },
+  {
+   "url": "https://chromium.googlesource.com/external/github.com/python/cpython/+/39f6a0489fcc815a578d27dfee2feea003c896f8/Doc/library/asyncio-task.rst",
+   "title": "asyncio task",
+   "rank": 48,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Historical asyncio-task.rst with a Task Cancellation section covering CancelledError and cleanup; official docs, older revision."
+  },
+  {
+   "url": "https://www.python.org/pipermail/python-checkins/2022-February/174930.html",
+   "title": "[Python-checkins] Taskgroup tweaks (GH-31559)",
+   "rank": 49,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Commit diff reworking TaskGroup to use cancel()/uncancel(), with explanatory comments on cancellation propagation."
+  },
+  {
+   "url": "https://chromium.googlesource.com/external/github.com/python/cpython/+/9512cff6a0c8ec05be498dc97104697346bc4b45/Doc/library/asyncio-task.rst",
+   "title": "asyncio task",
+   "rank": 50,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Historical asyncio-task.rst documenting cancellation, shielding and cleanup; official docs, older revision."
+  },
+  {
+   "url": "https://github.com/python/cpython/issues/116720",
+   "title": "github.com/python/cpython/issues/116720",
+   "rank": 51,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "CPython bug report with reproduction and discussion of nested TaskGroup swallowing cancellation, directly relevant to cancellation semantics."
+  },
+  {
+   "url": "https://docs.python.org/3.16/library/asyncio-task.html",
+   "title": "Coroutines and tasks",
+   "rank": 52,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official asyncio docs covering Task.cancel(), CancelledError, TaskGroup, shielding and timeouts; primary documentation, though for a dev alpha version."
+  },
+  {
+   "url": "https://docs.python.org/3.15/library/asyncio-task.html",
+   "title": "Coroutines and tasks",
+   "rank": 53,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official asyncio docs covering Task.cancel(), CancelledError, TaskGroup and timeouts; primary documentation."
+  },
+  {
+   "url": "https://docs.python.org/ja/dev/library/asyncio-task.html",
+   "title": "Coroutines and tasks",
+   "rank": 54,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Japanese translation of the official asyncio task docs covering cancellation; primary documentation though non-English."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://docs.python.org/3/_sources/library/asyncio-task.rst.txt",
+   "reason": "pagetext returned a Page-not-found page; WebFetch gave HTTP 404"
+  },
+  {
+   "url": "https://sources.debian.org/src/pymongo/4.15.3-1/test/asynchronous/test_async_cancellation.py",
+   "reason": "pagetext returned only a stub; WebFetch gave HTTP 404"
+  },
+  {
+   "url": "https://sources.debian.org/src/python3.11/3.11.2-6%2Bdeb12u6/Lib/asyncio/taskgroups.py",
+   "reason": "Anubis challenge page via pagetext; WebFetch 404"
+  },
+  {
+   "url": "https://av.tib.eu/media/68642",
+   "reason": "No text extracted; WebFetch failed (socket closed)"
+  },
+  {
+   "url": "https://sources.debian.org/src/python3.14/3.14.3-4/Lib/asyncio/taskgroups.py",
+   "reason": "Anubis challenge page via pagetext; WebFetch 404"
+  }
+ ]
+}

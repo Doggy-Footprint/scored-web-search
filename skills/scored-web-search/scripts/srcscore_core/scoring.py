@@ -12,7 +12,7 @@ from .fetchers import FETCH_FAILED, arxiv_lookup, doi_target, github_repo, hn_it
 from .identifiers import arxiv_id_age_years, extract_hn_item_id, extract_ids, fetch_url, \
     extract_person_handle, paper_key
 from .policy import blocked_name, signal_enabled, tier_base, verdict_for
-from .util import age_years, date_age_years, now_year_frac, host_matches, host_path, human, norm_host
+from .util import age_years, date_age_years, now_year_frac, host_matches, host_path, human, norm_host, wildcard_regex
 
 __all__ = [
     "match_tier", "citation_points", "recency_points", "engagement_points",
@@ -23,23 +23,28 @@ __all__ = [
 
 
 def match_tier(url: str, policy: dict):
-    """Return (tier_name, matched_pattern). Longer patterns win; a
-    `host/path` pattern always beats a host-only one."""
+    """Return (tier_name, matched_pattern). Longer patterns win, length
+    counted without `*`, and a literal pattern wins a tie with a wildcard one;
+    a `host/path` pattern always beats a host-only one. `*.x.com` therefore
+    beats `x.com`, which is the only way it can take effect: every host it
+    matches is a subdomain of x.com."""
     hp = host_path(url).lower()
     host = norm_host(url)
-    best = None  # (specificity, tier_name, pattern)
+    best = None  # ((specificity, is_literal), tier_name, pattern)
     for tier_name, patterns in policy["domains"].items():
         for pat in patterns:
             p = str(pat).lower()
-            if "/" in p:
-                if hp.startswith(p) or ("/" + p) in ("/" + hp):
-                    cand = (len(p) + 100, tier_name, pat)
-                else:
-                    continue
-            elif host_matches(host, p):
-                cand = (len(p), tier_name, pat)
+            if "*" in p:
+                rx = wildcard_regex(p)
+                hit = rx.search(hp) if "/" in p else rx.match(host)
+            elif "/" in p:
+                hit = hp.startswith(p) or ("/" + p) in ("/" + hp)
             else:
+                hit = host_matches(host, p)
+            if not hit:
                 continue
+            spec = len(p.replace("*", "")) + (100 if "/" in p else 0)
+            cand = ((spec, "*" not in p), tier_name, pat)
             if best is None or cand[0] > best[0]:
                 best = cand
     if best is None:

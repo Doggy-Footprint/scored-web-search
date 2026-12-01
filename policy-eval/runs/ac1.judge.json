@@ -1,0 +1,482 @@
+{
+ "id": "ac1",
+ "judged_at": "2026-12-01",
+ "question": "Do chain-of-thought traces faithfully reflect the model's actual reasoning process?",
+ "mode": "academic",
+ "field": "ai",
+ "judged": [
+  {
+   "url": "https://par.nsf.gov//servlets/purl/10542779",
+   "title": "Language Models Don't Always Say What They Think (NSF PAR copy)",
+   "rank": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "truncated": true,
+   "reason": "Turpin et al. NSF copy: shows CoT explanations can systematically misrepresent the true reason for predictions (biased-context experiments)."
+  },
+  {
+   "url": "https://aigi.ox.ac.uk/wp-content/uploads/2025/07/Cot_Is_Not_Explainability.pdf",
+   "title": "Cot Is Not Explainability",
+   "rank": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "truncated": true,
+   "reason": "Position paper arguing CoT rationales are not reliable explanations of model computation, with literature evidence."
+  },
+  {
+   "url": "https://arxiv.org/html/2508.19827v1",
+   "title": "Analysing Chain of Thought Dynamics",
+   "rank": 3,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Empirical study of whether CoT actively guides answers or is post-hoc rationalisation across models and tasks."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2305.04388v2.pdf",
+   "title": "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting",
+   "rank": 4,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "truncated": true,
+   "reason": "Turpin et al. paper: biasing features change answers while CoT omits them, directly measuring unfaithfulness."
+  },
+  {
+   "url": "https://ar5iv.labs.arxiv.org/html/2307.13702",
+   "title": "Measuring Faithfulness in Chain-of-Thought Reasoning",
+   "rank": 5,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Anthropic paper measuring faithfulness via truncation/mistake/paraphrase interventions, finding it varies by task and model size."
+  },
+  {
+   "url": "https://arxiv.org/html/2512.23032v1",
+   "title": "Is Chain-of-Thought Really Not Explainability?",
+   "rank": 6,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Rebuttal-style study arguing CoT can be faithful without hint verbalization, a direct counterpoint on the question."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2602.11201",
+   "title": "Mechanistic Evidence for Faithfulness Decay in Chain-of-Thought Reasoning",
+   "rank": 7,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "truncated": true,
+   "reason": "Workshop paper giving mechanistic evidence that CoT faithfulness decays; relevant but small, less established work."
+  },
+  {
+   "url": "https://arxiv.org/html/2505.05410v1",
+   "title": "Reasoning Models Don't Always Say What They Think",
+   "rank": 8,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Anthropic study showing reasoning models verbalize used hints only a minority of the time, with RL and reward-hacking analysis."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2305.04388",
+   "title": "Language Models Don't Always Say What They Think",
+   "rank": 9,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "truncated": true,
+   "reason": "Duplicate PDF of the Turpin et al. paper on unfaithful CoT explanations."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2307.13702",
+   "title": "Measuring Faithfulness in Chain-of-Thought Reasoning",
+   "rank": 10,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "truncated": true,
+   "reason": "PDF of Lanham et al. on measuring CoT faithfulness through interventions."
+  },
+  {
+   "url": "https://anthropic.com/research/measuring-faithfulness-in-chain-of-thought-reasoning",
+   "title": "Measuring Faithfulness in Chain of Thought Reasoning",
+   "rank": 12,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Anthropic abstract of primary CoT-faithfulness study with intervention experiments and findings."
+  },
+  {
+   "url": "https://www.anthropic.com/news/measuring-faithfulness-in-chain-of-thought-reasoning",
+   "title": "Measuring Faithfulness in Chain of Thought Reasoning",
+   "rank": 13,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Same Anthropic CoT-faithfulness research page, duplicate URL; primary findings in abstract."
+  },
+  {
+   "url": "https://www.anthropic.com/index/measuring-faithfulness-in-chain-of-thought-reasoning",
+   "title": "Measuring Faithfulness in Chain of Thought Reasoning",
+   "rank": 14,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Same Anthropic CoT-faithfulness research page, duplicate URL; primary findings in abstract."
+  },
+  {
+   "url": "https://www.anthropic.com/research/reasoning-models-dont-say-think",
+   "title": "Reasoning Models Don't Always Say What They Think",
+   "rank": 15,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Anthropic write-up of experiments showing reasoning models often omit hints used in their CoT, with results."
+  },
+  {
+   "url": "https://www.anthropic.com/research/reasoning-models-dont-say-think?s=08",
+   "title": "Reasoning Models Don't Always Say What They Think",
+   "rank": 16,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Duplicate of the Anthropic reasoning-models faithfulness write-up with tracking parameter."
+  },
+  {
+   "url": "https://assets.anthropic.com/m/71876fabef0f0ed4",
+   "title": "Anthropic asset (faithfulness reasoning)",
+   "rank": 18,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Anthropic homepage with product announcements; nothing on CoT faithfulness."
+  },
+  {
+   "url": "https://arxiv.org/abs/2305.04388v2",
+   "title": "Language Models Don't Always Say What They Think",
+   "rank": 19,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "arXiv abstract of Turpin et al. showing CoT explanations can misrepresent the true reason for predictions."
+  },
+  {
+   "url": "https://arxiv.org/abs/2305.04388v1",
+   "title": "Language Models Don't Always Say What They Think",
+   "rank": 20,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "arXiv v1 abstract of the same Turpin et al. unfaithful-CoT paper; primary research."
+  },
+  {
+   "url": "https://neurips.cc/virtual/2023/poster/71118",
+   "title": "Language Models Don't Always Say What They Think: NeurIPS 2023 poster",
+   "rank": 21,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "NeurIPS poster page with only the abstract of Turpin et al.; on topic but thin, the full paper is the evidence."
+  },
+  {
+   "url": "https://arxiv.org/html/2305.04388v2",
+   "title": "Language Models Don't Always Say What They Think",
+   "rank": 22,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Full text of Turpin et al., primary experiments showing biased CoT explanations omit the true cause."
+  },
+  {
+   "url": "https://arxiv.org/abs/2505.05410",
+   "title": "Reasoning Models Don't Always Say What They Think",
+   "rank": 23,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "arXiv abstract page for Chen et al. (Anthropic) on reasoning-model CoT faithfulness; abstract has key findings but no detail."
+  },
+  {
+   "url": "https://arxiv.org/html/2603.22582v1",
+   "title": "Lie to Me: cross-family CoT faithfulness in open-weight reasoning models",
+   "rank": 24,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Full paper testing CoT faithfulness across 12 open-weight reasoning models with hint injection; primary data."
+  },
+  {
+   "url": "https://arxiv.org/abs/2503.08679v1",
+   "title": "Chain-of-Thought Reasoning In The Wild Is Not Always Faithful",
+   "rank": 25,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "arXiv abstract page for Arcuschin et al.; abstract only, outdated version of the paper."
+  },
+  {
+   "url": "https://arxiv.org/html/2503.08679v4",
+   "title": "Chain-of-Thought Reasoning In The Wild Is Not Always Faithful",
+   "rank": 27,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Full text of Arcuschin et al. showing unfaithful CoT on natural prompts (implicit post-hoc rationalization); primary evidence."
+  },
+  {
+   "url": "https://arxiv.org/abs/2503.08679v2",
+   "title": "Chain-of-Thought Reasoning In The Wild Is Not Always Faithful",
+   "rank": 28,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "arXiv abstract page for Arcuschin et al. v2; abstract only, duplicate of other versions."
+  },
+  {
+   "url": "https://arxiv.org/html/2511.08525v3",
+   "title": "Investigating CoT Monitorability in Large Reasoning Models",
+   "rank": 30,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Full paper on CoT monitorability and faithfulness in large reasoning models, with experiments on whether CoT reflects reasoning."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2510.27378",
+   "title": "Measuring Chain-of-Thought Monitorability Through Faithfulness and Verbosity",
+   "rank": 31,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Primary paper introducing a verbosity+faithfulness monitorability score evaluated on BBH/GPQA/MMLU; shows faithful-looking CoT can omit key factors."
+  },
+  {
+   "url": "https://neurips.cc/virtual/2026/poster/140099",
+   "title": "Chain-of-Thought Oversight Should Not Treat Faithfulness as Monitorability",
+   "rank": 32,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Conference poster page with full abstract arguing faithfulness, localizability and monitorability need separate evidence, backed by case studies on three open-weight models."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2611.01620",
+   "title": "Chain-of-Thought Oversight Requires Separate Evidence for Faithfulness and Monitorability",
+   "rank": 34,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Primary paper with probe/ablation case studies showing evidence of internal faithfulness does not imply monitorability, proposing an evidential-chain reporting standard."
+  },
+  {
+   "url": "https://arxiv.org/abs/2510.27378",
+   "title": "Measuring Chain-of-Thought Monitorability Through Faithfulness and Verbosity",
+   "rank": 35,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "arXiv abstract page for the same monitorability paper; gives abstract only, no results detail."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2510.22362",
+   "title": "Mapping Faithful Reasoning in Language Models",
+   "rank": 37,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Primary paper (Concept Walk) using activation-space analysis to show decorative versus faithful reasoning in a Qwen 3-4B case study."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2603.01437",
+   "title": "Chain-of-thought faithfulness paper (arXiv 2603.01437)",
+   "rank": 38,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Primary paper with probing and steering evidence that models often fix their answer before CoT, i.e. post-hoc reasoning."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2402.14897",
+   "title": "Chain-of-thought faithfulness paper (arXiv 2402.14897)",
+   "rank": 39,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Primary TMLR paper replicating and re-examining Lanham et al. CoT faithfulness scaling, showing a normalized metric changes conclusions."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2510.04040",
+   "title": "FaithCoT-Bench: Benchmarking Instance-Level Faithfulness of Chain-of-Thought Reasoning",
+   "rank": 40,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Primary ICLR 2026 paper introducing an expert-annotated benchmark for detecting instance-level CoT unfaithfulness."
+  },
+  {
+   "url": "https://ar5iv.arxiv.org/html/2402.14897",
+   "title": "Chain-of-thought faithfulness paper (arXiv 2402.14897, ar5iv)",
+   "rank": 43,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Replication study testing whether CoT faithfulness scaling results from Lanham et al. generalize across model families; direct empirical evidence."
+  },
+  {
+   "url": "https://arxiv.org/html/2603.22816v3",
+   "title": "Reasoning rigidity in chain-of-thought (arXiv 2603.22816)",
+   "rank": 44,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Paper introducing a black-box step-removal metric and measuring reasoning rigidity across 16 frontier models; direct evidence on whether CoT is used."
+  },
+  {
+   "url": "https://arxiv.org/html/2605.25052",
+   "title": "BonaFide: benchmark for CoT faithfulness metrics (arXiv 2605.25052)",
+   "rank": 45,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Meta-evaluation of CoT faithfulness metrics with ground-truth tasks, showing metrics may not measure faithfulness; relevant methodological evidence."
+  },
+  {
+   "url": "https://arxiv.org/html/2603.20172v1",
+   "title": "Measuring Faithfulness Depends on How You Measure (arXiv 2603.20172)",
+   "rank": 46,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Empirical study showing faithfulness rates differ by classifier across 10k traces from 12 models; informs how reliable faithfulness claims are."
+  },
+  {
+   "url": "https://arxiv.org/abs/2602.11201v2",
+   "title": "Mechanistic Evidence for Faithfulness Decay in Chain-of-Thought Reasoning",
+   "rank": 47,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "arXiv abstract page of a paper proposing a step-corruption metric (NLDD) for CoT faithfulness decay; abstract-only but on topic with findings."
+  },
+  {
+   "url": "https://arxiv.org/abs/2602.11201",
+   "title": "Mechanistic Evidence for Faithfulness Decay in Chain-of-Thought Reasoning",
+   "rank": 48,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Same paper as rank 47 (unversioned abstract page); on-topic mechanistic faithfulness evidence."
+  },
+  {
+   "url": "https://arxiv.org/html/2603.26410v1",
+   "title": "Thinking-token vs answer-text hint acknowledgment across 12 open-weight models (arXiv 2603.26410)",
+   "rank": 49,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Study of 12 open-weight models showing thinking tokens acknowledge hints that answers omit; direct data on CoT faithfulness."
+  },
+  {
+   "url": "https://arxiv.org/abs/2603.26410",
+   "title": "Thinking-token vs answer-text hint acknowledgment across 12 open-weight models (arXiv 2603.26410)",
+   "rank": 50,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Abstract page of the same thinking-answer divergence study; on-topic quantitative findings."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://www.alphaxiv.org/abs/2507.chain-of-thought-is-not-explainability.pdf",
+   "reason": "PDF not extracted by pagetext; WebFetch returned only undecoded binary PDF stream."
+  },
+  {
+   "url": "https://www-cdn.anthropic.com/827afa7dd36e4afbb1a49c735bfbb2c69749756e/measuring-faithfulness-in-chain-of-thought-reasoning.pdf",
+   "reason": "PDF not extracted by pagetext; WebFetch returned only undecoded binary PDF stream."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2503.08679",
+   "reason": "PDF not extracted by pagetext; WebFetch returned only raw binary with no readable text"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2510.27378v2",
+   "reason": "PDF not extracted by pagetext; WebFetch returned only raw binary with no readable text"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2512.18311",
+   "reason": "PDF not extracted by pagetext; WebFetch failed (exceeds 10MB max content length)"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2512.18311.pdf",
+   "reason": "PDF not extracted by pagetext; WebFetch failed (exceeds 10MB max content length)"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2407.11511",
+   "reason": "PDF not extracted by pagetext; WebFetch returned only metadata/no body text"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2508.19827v1",
+   "reason": "PDF not extracted by pagetext; WebFetch returned only metadata/no body text"
+  }
+ ]
+}

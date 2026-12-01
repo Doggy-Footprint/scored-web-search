@@ -1,0 +1,333 @@
+[
+ {
+  "url": "https://learn.microsoft.com/en-my/answers/questions/1281106/random-high-response-time-(30sec-)-on-azure-app-se",
+  "title": "random high response time (30sec ) on azure app se",
+  "rank": 1,
+  "round": 1
+ },
+ {
+  "url": "https://groups.google.com/g/keycloak-user/c/4t5sGTHhcKE",
+  "title": "Low CPU/RAM usage, but high latency under load?",
+  "rank": 2,
+  "round": 1
+ },
+ {
+  "url": "https://station.railway.com/questions/service-very-slow-3ed101ac",
+  "title": "Service very SLOW",
+  "rank": 3,
+  "round": 1
+ },
+ {
+  "url": "https://discuss.elastic.co/t/troubleshooting-high-load-avg-low-cpu-low-i-o-on-a-sizeable-production-cluster/40287.md",
+  "title": "Troubleshooting high load avg, low cpu, low I/O on a sizeable production cluster",
+  "rank": 4,
+  "round": 1
+ },
+ {
+  "url": "https://cloud.google.com/blog/products/serverless/troubleshooting-performance-of-a-cloud-run-go-app",
+  "title": "Jump to Content",
+  "rank": 5,
+  "round": 1
+ },
+ {
+  "url": "https://vexxhost.com/blog/cloud-performance-bottlenecks-beyond-cpu-ram/",
+  "title": "cloud performance bottlenecks beyond cpu ram",
+  "rank": 6,
+  "round": 1
+ },
+ {
+  "url": "https://medium.com/jamf-engineering/kubernetes-java-and-gc-walks-into-a-bar-6998dd080361",
+  "title": "Kubernetes, Java and GC walks into a bar",
+  "rank": 7,
+  "round": 1
+ },
+ {
+  "url": "https://medium.com/@ivaramme/it-s-always-i-o-5002c857731d",
+  "title": "It’s always I/O",
+  "rank": 8,
+  "round": 1
+ },
+ {
+  "url": "https://discuss.elastic.co/t/high-system-load-causing-performance-issues/118078.md",
+  "title": "High system load causing performance issues",
+  "rank": 9,
+  "round": 1
+ },
+ {
+  "url": "https://doc.lucidworks.com/docs/4/fusion-server/concepts/system/monitoring/troubleshooting-performance",
+  "title": "troubleshooting performance",
+  "rank": 10,
+  "round": 1
+ },
+ {
+  "url": "https://blog.openresty.com/en/p99-latency/",
+  "title": "P99 Latency: Why Averages Lie, and How to Diagnose the Slowest 1%",
+  "rank": 11,
+  "round": 1
+ },
+ {
+  "url": "https://last9.io/blog/how-to-track-down-the-real-cause-of-sudden-latency-spikes/",
+  "title": "How to Track Down the Real Cause of Sudden Latency Spikes",
+  "rank": 12,
+  "round": 1
+ },
+ {
+  "url": "https://engineering.linkedin.com/performance/who-moved-my-99th-percentile-latency",
+  "title": "Who moved my 99th percentile latency?",
+  "rank": 13,
+  "round": 1
+ },
+ {
+  "url": "https://www.datadoghq.com/blog/engineering/not-just-another-network-latency-issue.md",
+  "title": "not just another network latency issue",
+  "rank": 14,
+  "round": 1
+ },
+ {
+  "url": "https://cloud.google.com/blog/topics/developers-practitioners/how-investigate-high-tail-latency-when-using-cloud-spanner",
+  "title": "Jump to Content",
+  "rank": 15,
+  "round": 1
+ },
+ {
+  "url": "https://dev.to/sahan/when-no-healthy-upstream-isnt-about-the-upstream-you-think-1lf0",
+  "title": "DEV Community",
+  "rank": 16,
+  "round": 1
+ },
+ {
+  "url": "https://learn.microsoft.com/sr-latn-rs/dotnet/core/diagnostics/debug-threadpool-starvation",
+  "title": "Debug ThreadPool starvation",
+  "rank": 17,
+  "round": 1
+ },
+ {
+  "url": "https://devblogs.microsoft.com/oldnewthing/20190214-00/?p=101052",
+  "title": "February 14th, 2019",
+  "date": "2019-02-14",
+  "rank": 18,
+  "round": 1
+ },
+ {
+  "url": "https://arxiv.org/html/2407.11582",
+  "title": "Reducing Tail Latencies Through Environment-",
+  "rank": 19,
+  "round": 1
+ },
+ {
+  "url": "https://Www.wikipedia.org/wiki/Queuing_delay",
+  "title": "Queuing delay",
+  "rank": 20,
+  "round": 1
+ },
+ {
+  "url": "https://arxiv.org/pdf/2312.04054",
+  "title": "Queueing Delay Minimization in Overloaded Networks",
+  "rank": 21,
+  "round": 1
+ },
+ {
+  "url": "https://varshithr.github.io/learn_concepts/docs/01-foundations/queueing-tail-latency.html",
+  "title": "Queueing Theory & Tail Latency",
+  "rank": 22,
+  "round": 1
+ },
+ {
+  "url": "https://groups.google.com/d/msg/mechanical-sympathy/icNZJejUHfE/BfDekfBEs_sJ",
+  "title": "Coordinated Omission",
+  "rank": 23,
+  "round": 1
+ },
+ {
+  "url": "https://dev.to/speed_engineer/coordinated-omission-why-your-load-testing-tool-is-lying-about-your-p99-4p7k",
+  "title": "DEV Community",
+  "rank": 24,
+  "round": 1
+ },
+ {
+  "url": "https://www.scylladb.com/2021/04/22/on-coordinated-omission/",
+  "title": "See all blog posts",
+  "rank": 25,
+  "round": 1
+ },
+ {
+  "url": "https://grafana.com/blog/the-red-method-how-to-instrument-your-services/",
+  "title": "the red method how to instrument your services",
+  "rank": 26,
+  "round": 1
+ },
+ {
+  "url": "https://www.brendangregg.com/usemethod.html",
+  "title": "The USE Method",
+  "rank": 27,
+  "round": 1
+ },
+ {
+  "url": "https://www.infoworld.com/article/3638772/making-the-use-method-of-monitoring-useful.html",
+  "title": "making the use method of monitoring useful",
+  "rank": 28,
+  "round": 1
+ },
+ {
+  "url": "https://dev.to/manoir_yantai_f22f01340f0/why-your-connection-pool-is-starving-under-load-4k6n",
+  "title": "DEV Community",
+  "rank": 29,
+  "round": 1
+ },
+ {
+  "url": "https://builder.aws.com/content/3KJgaElEHQNfjNyolZ9ZDwr8XaR/the-database-was-healthy-the-application-ran-out-of-connections",
+  "title": "AWS Builder Center",
+  "rank": 30,
+  "round": 1
+ },
+ {
+  "url": "https://www.ibm.com/support/pages/node/7258480",
+  "title": "IBM Support",
+  "rank": 31,
+  "round": 1
+ },
+ {
+  "url": "https://dev.to/speed_engineer/why-your-p99-latency-explodes-long-before-your-servers-look-busy-1aob",
+  "title": "DEV Community",
+  "rank": 32,
+  "round": 1
+ },
+ {
+  "url": "https://redis.io/blog/tail-latency-why-slowest-requests-matter-most",
+  "title": "tail latency why slowest requests matter most",
+  "rank": 33,
+  "round": 1
+ },
+ {
+  "url": "https://aerospike.com/blog/systems-degrade-under-load",
+  "title": "systems degrade under load",
+  "rank": 34,
+  "round": 1
+ },
+ {
+  "url": "https://habr.com/en/articles/1085336/",
+  "title": "habr.com",
+  "rank": 35,
+  "round": 1
+ },
+ {
+  "url": "https://brendangregg.com/offcpuanalysis.html",
+  "title": "Off-CPU Analysis",
+  "rank": 36,
+  "round": 2
+ },
+ {
+  "url": "https://blog.openresty.com/en/openresty-xray-off-cpu-analysis",
+  "title": "openresty xray off cpu analysis",
+  "rank": 37,
+  "round": 2
+ },
+ {
+  "url": "https://www.usenix.org/conference/osdi24/presentation/ahn",
+  "title": "Identifying On-/Off-CPU Bottlenecks Together with Blocked Samples",
+  "rank": 38,
+  "round": 2
+ },
+ {
+  "url": "https://datadoghq.com/blog/request-latency-profiling",
+  "title": "request latency profiling",
+  "rank": 39,
+  "round": 2
+ },
+ {
+  "url": "https://cacm.acm.org/?p=49369",
+  "title": "Research and Advances",
+  "rank": 40,
+  "round": 2
+ },
+ {
+  "url": "https://learn.microsoft.com/en-gb/training/modules/cmu-build-apps-cloud/6-tail-latency",
+  "title": "How to deal with tail latency",
+  "rank": 41,
+  "round": 2
+ },
+ {
+  "url": "https://developer.mozilla.org/en-US/docs/Glossary/Head_of_line_blocking",
+  "title": "Head-of-line blocking",
+  "rank": 42,
+  "round": 2
+ },
+ {
+  "url": "https://arxiv.org/pdf/2610.04615",
+  "title": "PonyTail: Profiling and Improving Service Tail Latency",
+  "rank": 43,
+  "round": 2
+ },
+ {
+  "url": "https://arxiv.org/pdf/2606.00942",
+  "title": "Characterizing Metastable Faults and Failures",
+  "rank": 44,
+  "round": 2
+ },
+ {
+  "url": "https://builder.aws.com/content/3JWBPBGTJTylB7LHAOIgsNxjvM6/the-time-retries-turned-into-a-retry-storm",
+  "title": "The Time Retries Turned Into a Retry Storm",
+  "rank": 45,
+  "round": 2
+ },
+ {
+  "url": "https://dev.to/speed_engineer/your-retries-are-a-load-multiplier-how-a-5-second-blip-becomes-a-40-minute-outage-17p5",
+  "title": "DEV Community",
+  "rank": 46,
+  "round": 2
+ },
+ {
+  "url": "https://grpc.io/docs/guides/request-hedging",
+  "title": "Request Hedging",
+  "rank": 47,
+  "round": 2
+ },
+ {
+  "url": "https://aws.amazon.com/blogs/database/how-global-payments-inc-improved-their-tail-latency-using-request-hedging-with-amazon-dynamodb",
+  "title": "AWS Database Blog",
+  "rank": 48,
+  "round": 2
+ },
+ {
+  "url": "https://usenix.org/conference/nsdi21/presentation/primorac",
+  "title": "Mia Primorac, Oracle Labs; Katerina Argyraki and Edouard Bugnion, EPFL",
+  "rank": 49,
+  "round": 2
+ },
+ {
+  "url": "https://third-bit.com/2026/06/01/nonlinearity/",
+  "title": "Queue Nonlinearity",
+  "rank": 50,
+  "round": 2
+ },
+ {
+  "url": "https://nodesource.com/blog/node-js-performance-monitoring-part-3-debugging-the-event-loop/",
+  "title": "node js performance monitoring part 3 debugging the event loop",
+  "rank": 51,
+  "round": 2
+ },
+ {
+  "url": "https://www.uber.com/hk/en/blog/avoiding-cpu-throttling-in-a-containerized-environment/",
+  "title": "avoiding cpu throttling in a containerized environment",
+  "rank": 52,
+  "round": 2
+ },
+ {
+  "url": "https://danluu.com/cgroup-throttling/",
+  "title": "The container throttling problem | Patreon",
+  "rank": 53,
+  "round": 2
+ },
+ {
+  "url": "https://aws.amazon.com/builders-library/using-load-shedding-to-avoid-overload",
+  "title": "using load shedding to avoid overload",
+  "rank": 54,
+  "round": 2
+ },
+ {
+  "url": "https://www.uber.com/en-DK/blog/qalm-qos-load-management-framework",
+  "title": "qalm qos load management framework",
+  "rank": 55,
+  "round": 2
+ }
+]

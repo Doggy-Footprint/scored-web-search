@@ -1,0 +1,269 @@
+{
+ "id": "na10",
+ "judged_at": "2026-12-01",
+ "question": "Why does our service get slow under load when CPU and memory both look fine?",
+ "mode": "non-academic",
+ "field": "cs",
+ "judged": [
+  {
+   "url": "https://yougetsignal.com/library/use-method-sv42wsv",
+   "title": "The USE Method • Library • YouGetSignal",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Concise explainer of Brendan Gregg's USE method for finding bottlenecks via saturation, directly relevant to slow-under-load with idle CPU."
+  },
+  {
+   "url": "https://arxiv.org/html/2503.04252",
+   "title": "RCRank: Multimodal Ranking of Root Causes of Slow Queries in Cloud Database Systems",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Database slow-query root-cause ranking research paper; off-topic for service slowdown with healthy CPU/memory.",
+   "truncated": true
+  },
+  {
+   "url": "https://dev.to/nikz11/what-actually-happens-when-the-201st-user-hits-your-spring-boot-app-3mlk",
+   "title": "Your Spring Boot App Is Slow, But CPU Is at 20%. Here's Why. - DEV Community",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Explains thread pool exhaustion (200 Tomcat threads) causing queueing with idle CPU; concrete first-hand-style diagnosis."
+  },
+  {
+   "url": "https://arxiv.org/html/2406.05375",
+   "title": "LEMMA-RCA: A Large Multi-modal Multi-domain Dataset for Root Cause Analysis",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Multimodal RCA dataset paper; not about diagnosing this symptom.",
+   "truncated": true
+  },
+  {
+   "url": "https://martinuke0.github.io/posts/2026-05-31-mastering-the-use-method-investigating-system-bottlenecks-through-utilization-saturation-and-errors",
+   "title": "Mastering the USE Method: Investigating System Bottlenecks through Utilization, Saturation, and Errors",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic USE method walkthrough; on topic but second-hand and padded."
+  },
+  {
+   "url": "https://connected.app/library/use-method-sv42wsv",
+   "title": "The USE Method • Library • Connected",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Duplicate of the USE method library entry; same content, second-hand summary of Gregg."
+  },
+  {
+   "url": "https://arxiv.org/html/2510.10747",
+   "title": "www.arxiv.org",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Research paper showing CPU limits/throttling hurt latency; evidence of slowness not visible in CPU utilization.",
+   "truncated": true
+  },
+  {
+   "url": "https://allahabadi.dev/backend-system-design/scenarios/slow-server-production-debugging",
+   "title": "Slow Server in Production: How to Debug a Latency Spike Step by Step",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Step-by-step production latency-spike debugging with flat CPU, covering waiting, pools, dependencies."
+  },
+  {
+   "url": "https://dev.to/matrixtrak/requests-timing-out-but-cpu-normal-thread-pool-starvation-in-aspnet-2cmb",
+   "title": "Requests timing out but CPU normal: thread pool starvation in ASP.NET - DEV Community",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Explains thread pool starvation causing timeouts with calm CPU and how to prove queueing. Promotes publisher's .NET rescue services."
+  },
+  {
+   "url": "https://arxiv.org/html/2508.18576",
+   "title": "Brook-2PL: Tolerating High Contention Workloads with A Deadlock-Free Two-Phase Locking Protocol",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Academic DB concurrency-control paper on lock contention; on topic only for database high-contention case, not a general diagnosis."
+  },
+  {
+   "url": "https://alekseialeinikov.com/en/blog/topics/architecture/scalability-bottleneck-is-not-the-cpu-2026",
+   "title": "Scalability in Practice: Where the Real Bottlenecks Are",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Practitioner article with Little's Law, queueing knee, connection/FD/port ceilings and closed-loop load-test caveats explaining slowness at low CPU."
+  },
+  {
+   "url": "https://dev.to/benjohnson77/whats-actually-slowing-down-your-application-its-probably-not-what-you-think-3261",
+   "title": "What's Actually Slowing Down Your Application? (It's Probably Not What You Think) - DEV Community",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Explains contention, pools, GC pauses, USL and wait-time measurement as causes of slowness despite fine CPU/memory; generic but substantive."
+  },
+  {
+   "url": "https://github.com/NSTA1/Orleans.Lattice/issues/2623",
+   "title": "Container CPU quota without a matching cpuset causes continuous CFS throttling at low utilisation · Issue #2623 · NSTA1/Orleans.Lattice · GitHub",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "GitHub issue with controlled A/B measurements showing CFS quota throttling at low CPU utilisation, a concrete hidden cause."
+  },
+  {
+   "url": "https://brendangregg.com/Articles/The_USE_Method.pdf",
+   "title": "dt race.org http://dtrace.org/blogs/brendan/2012/02/29/the-use-method/",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Brendan Gregg's primary USE Method article: check utilization, saturation, errors per resource, directly addressing slowness despite normal CPU/memory."
+  },
+  {
+   "url": "https://arxiv.org/pdf/1206.0720",
+   "title": "A queueing model with independent arrivals, and its fluid and diffusion limits",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Abstract queueing-theory paper on fluid/diffusion limits of a single-server queue; not practical guidance for the question."
+  },
+  {
+   "url": "https://brendangregg.com/Slides/Velocity2015_LinuxPerfTools.pdf",
+   "title": "Linux Performance Tools Brendan Gregg Senior Performance Architect",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Gregg's Linux performance tools tutorial slides; relevant observability tooling but broad and slide-form, not specific to this symptom."
+  },
+  {
+   "url": "https://github.com/dotnet/runtime/issues/117877",
+   "title": ".NET 9 ThreadPool Starvation - High QueueSize with Many Idle Worker Threads · Issue #117877 · dotnet/runtime · GitHub",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "GitHub issue on .NET thread pool starvation with anecdotal comments; one concrete cause (lock contention) but unresolved and runtime-specific."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Brendan_Gregg",
+   "title": "Brendan Gregg",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Wikipedia biography of Brendan Gregg mentioning the USE method; only tangentially helpful."
+  },
+  {
+   "url": "https://arxiv.org/html/2404.17980",
+   "title": "ALock: Asymmetric Lock Primitive for RDMA Systems",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Academic paper on RDMA lock primitives; off-topic for the question."
+  },
+  {
+   "url": "https://koder.ai/blog/brendan-gregg-performance-methods-latency-profiling-bottlenecks",
+   "title": "Brendan Gregg’s Performance Methods for Latency and Profiling",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Blog summarizing Gregg's methods (USE, profiling) on a vendor site; second-hand and generic, promotes the publisher's platform."
+  },
+  {
+   "url": "https://antoinebuteau.com/lessons-from-brendan-gregg",
+   "title": "Lessons from Brendan Gregg",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Personal blog compiling quotes and lessons from Gregg; second-hand summary of USE method and related ideas."
+  },
+  {
+   "url": "https://linuxblog.io/linux-server-idle-but-slow",
+   "title": "Why Your Linux Server “Looks Idle” but \"Feels\" Slow",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Practitioner article explaining why low CPU can coexist with slowness (I/O wait, swap, single-thread, lock contention, steal time) with the metrics to check."
+  },
+  {
+   "url": "https://martinuke0.github.io/posts/2026-05-28-mastering-the-use-method-investigating-system-bottlenecks-through-utilization-saturation-and-errors",
+   "title": "Mastering the USE Method: Investigating System Bottlenecks through Utilization, Saturation, and Errors",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "On-topic USE method explainer, but second-hand, generic, monitoring-pipeline heavy, and with dubious alert expressions that look AI-generated."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8627317",
+   "reason": "PDF not extracted by pagetext; WebFetch returned scanned image with no text"
+  },
+  {
+   "url": "https://arxiv.org/pdf/1801.03314",
+   "reason": "PDF not extracted by pagetext; WebFetch returned only binary"
+  },
+  {
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6823515",
+   "reason": "Scanned patent PDF; no extractable text"
+  },
+  {
+   "url": "https://medium.com/@captain-uchiha/contention-in-system-design-why-systems-slow-down-under-load-54021712853d",
+   "reason": "Cloudflare block page; WebFetch 403"
+  },
+  {
+   "url": "https://andrew.cmu.edu/course/14-848-f19/applications/ln/14848-l9.pdf",
+   "reason": "PDF not extracted; WebFetch returned only binary"
+  },
+  {
+   "url": "https://cacm.acm.org/research/the-tail-at-scale",
+   "reason": "Cloudflare block; WebFetch 403"
+  },
+  {
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6427161",
+   "reason": "Scanned patent PDF; no extractable text"
+  },
+  {
+   "url": "https://blog.devops.dev/coldfusion-queue-processing-delayed-under-heavy-traffic-0804629fe391?gi=ce6be32bbb3b",
+   "reason": "Cloudflare challenge in raw fetch and HTTP 403 via WebFetch."
+  },
+  {
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7610377",
+   "reason": "Scanned patent PDF with no extractable text via either method."
+  },
+  {
+   "url": "https://github.com/mchittineni/ultimate-devops-guide/blob/main/performance-testing/what-is-coordinated-omission-in-load-testing-and-how-does-it-invalidate-benchmark-results.md",
+   "reason": "pagetext returned GitHub error page; WebFetch returned HTTP 503"
+  },
+  {
+   "url": "https://dspace.mit.edu/bitstream/handle/1721.1/152827/cho-inhocho-phd-eecs-2023-thesis.pdf?sequence=1&isAllowed=y",
+   "reason": "pagetext returned 429 firewall page; WebFetch returned HTTP 429"
+  }
+ ]
+}

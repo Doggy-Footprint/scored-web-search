@@ -1,0 +1,403 @@
+{
+ "id": "na1",
+ "judged_at": "2026-12-01",
+ "question": "How do teams handle database migrations with zero downtime in production?",
+ "mode": "non-academic",
+ "field": "cs",
+ "judged": [
+  {
+   "url": "https://blog.enkihost.com/rails/ruby/postgresql/devops/enkihost/2026/10/11/zero-downtime-rails-migrations-postgresql.html",
+   "title": "Zero-Downtime Rails Migrations on PostgreSQL: A Practical Playbook",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Detailed practitioner playbook on zero-downtime Rails/Postgres migrations (lock_timeout, expand-contract, concurrent indexes, backfills), though the host compares its own platform."
+  },
+  {
+   "url": "https://pkg.go.dev/github.com/xataio/pgroll",
+   "title": "pgroll command - github.com/xataio/pgroll - Go Packages",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Go package docs for pgroll, a tool that does zero-downtime Postgres migrations via multi-version schemas; primary tool documentation, publisher sells a hosted Postgres product."
+  },
+  {
+   "url": "https://cloud.google.com/blog/topics/retail/shopify-and-google-cloud-team-up-for-an-epic-bfcm-weekend",
+   "title": "Jump to Content",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Google Cloud marketing post about Shopify's BFCM weekend; only a passing mention of Ghostferry, nothing on zero-downtime migration practice."
+  },
+  {
+   "url": "https://bytebase.com/online-schema-migration",
+   "title": "Online Schema Migration for MySQL",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Vendor landing page for Bytebase's MySQL online schema migration with gh-ost; explains the problem briefly but is mostly product promotion."
+  },
+  {
+   "url": "https://github.com/openark/gh-ost",
+   "title": "GitHub - openark/gh-ost: GitHub's Online Schema Migrations for MySQL",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "gh-ost README: primary documentation of GitHub's triggerless online schema migration approach for MySQL."
+  },
+  {
+   "url": "https://dev.to/devanshu_patil/zero-downtime-database-migrations-the-expand-and-contract-pattern-in-production-akn",
+   "title": "Zero-Downtime Database Migrations: The Expand and Contract Pattern in Production - DEV Community",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "DEV.to expand-and-contract tutorial from a student developer; correct but generic and second-hand."
+  },
+  {
+   "url": "https://github.com/xataio/pgroll",
+   "title": "github.com",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "pgroll repository README with primary documentation of zero-downtime Postgres migrations; maintainer sells a Postgres platform."
+  },
+  {
+   "url": "https://github.com/github/gh-ost/tree/v1.0.40",
+   "title": "GitHub - github/gh-ost at v1.0.40",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Old tagged v1.0.40 snapshot of the gh-ost README; same content as the current README but outdated."
+  },
+  {
+   "url": "https://github.com/ankane/strong_migrations",
+   "title": "GitHub - ankane/strong_migrations: Catch unsafe migrations in development · GitHub",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "strong_migrations README listing unsafe operations and safe alternatives for Postgres/MySQL, battle-tested at Instacart."
+  },
+  {
+   "url": "https://stripe.com/blog/online-migrations",
+   "title": "Online migrations at scale",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Stripe engineering post on a large online Subscriptions migration (dual writes, backfill, cutover); first-hand production account."
+  },
+  {
+   "url": "https://mvpfactory.io/blog/zero-downtime-database-migrations-a-practical-guide-for-postgresql",
+   "title": "Zero Downtime Database Migrations: A Practical Guide for PostgreSQL — MVP Factory",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Practitioner guide with lock-type table and concrete PostgreSQL patterns (concurrent index, safe column adds, view renames)."
+  },
+  {
+   "url": "https://iotdigitaltwinplm.com/zero-downtime-database-schema-migrations-expand-contract-gh-ost-pgroll-online-ddl-2026",
+   "title": "Zero-Downtime Database Schema Migrations: Expand-Contract, g",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Thorough technical article on lock queues, expand-contract, gh-ost, pgroll, linting and rollback; no sales pitch."
+  },
+  {
+   "url": "https://github.com/doctolib/safe-pg-migrations",
+   "title": "GitHub - doctolib/safe-pg-migrations: Make your PostgreSQL migrations safe · GitHub",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Primary documentation of a production-derived Rails/Postgres tool that makes migrations lock-safe.",
+   "truncated": true
+  },
+  {
+   "url": "https://jamesrossjr.com/blog/database-migrations-guide",
+   "title": "Database Migrations in Production: Zero-Downtime Strategies",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Explains expand-contract and safe vs unsafe schema operations; solid but fairly generic individual blog."
+  },
+  {
+   "url": "https://red-gate.com/simple-talk/databases/mysql/how-to-make-database-schema-changes-without-downtime-in-mysql-complete-guide",
+   "title": "How to make database schema changes without downtime in MySQL: complete guide",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Detailed MySQL guide covering online DDL, Percona Toolkit and gh-ost; publisher sells Redgate tools it mentions."
+  },
+  {
+   "url": "https://codenicelystudio.com/blog/businesses/saas/migrate-live-mysql-schema-without-downtime",
+   "title": "Migrate a Live MySQL Schema Without Downtime",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Step-by-step gh-ost vs pt-osc playbook with failure modes; written by a product studio that mentions selling modernization services.",
+   "truncated": true
+  },
+  {
+   "url": "https://github.com/ChristianMurphy/pgroll",
+   "title": "GitHub - ChristianMurphy/pgroll: PostgreSQL zero-downtime migrations made easy · GitHub",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Fork README of pgroll with primary tool docs, but a personal fork rather than the canonical repo and only a README."
+  },
+  {
+   "url": "https://devopsness.com/blog/zero-downtime-postgres-migrations-expand-contract",
+   "title": "Zero-Downtime Postgres Migrations: Expand-Contract",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Detailed expand-contract Postgres guide with lock_timeout, NOT VALID, concurrent indexes, batched backfill, verified against PG docs."
+  },
+  {
+   "url": "https://ivanlabs.com/blog/zero-downtime-database-migrations-at-scale",
+   "title": "Zero-Downtime Database Migrations at Scale",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Substantive guide to expand-contract, batched backfills and online DDL at scale, though from a consultancy."
+  },
+  {
+   "url": "https://dev.to/ayushwing/zero-downtime-schema-and-data-migrations-with-expand-contract-5673",
+   "title": "Zero-downtime schema and data migrations with expand–contract - DEV Community",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Clear first-hand walkthrough of expand-contract phases with dual-write, backfill, verification and flagged read switch."
+  },
+  {
+   "url": "https://devopsaitoolkit.com/blog/online-schema-changes-with-gh-ost-and-ai",
+   "title": "Online Schema Changes With gh-ost and AI — DevOps AI ToolKit",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Covers gh-ost/online ALTER basics but framed around AI prompting and a promotional toolkit, with thin depth."
+  },
+  {
+   "url": "https://learnomate.org/zero-downtime-postgres-schema-migrations",
+   "title": "Zero-Downtime Postgres Schema Migrations: Lock Timeout & Retries",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Thorough explanation of Postgres lock queues, lock_timeout and retries for safe migrations, from a training provider.",
+   "truncated": true
+  },
+  {
+   "url": "https://github.com/xataio/pgroll/releases",
+   "title": "Releases · xataio/pgroll · GitHub",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "pgroll release changelog, mostly dependency bumps; tangentially relevant tool page with little evidence."
+  },
+  {
+   "url": "https://pkg.go.dev/github.com/github/gh-ost",
+   "title": "gh-ost module - github.com/github/gh-ost - Go Packages",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Primary documentation of gh-ost, GitHub's triggerless online schema migration tool, explaining its design and operation."
+  },
+  {
+   "url": "https://github.com/siddik7181/zdm",
+   "title": "GitHub - siddik7181/zdm: Zero-downtime MySQL schema changes: lint, preflight, plan, run (gh-ost / pt-osc), verify, rollback, backfill. MySQL 8.4 and 9.7. Pre-release. · GitHub",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Pre-release self-described learning project for MySQL schema change orchestration; relevant but immature and unproven."
+  },
+  {
+   "url": "https://gitplumbers.com/blog/zero-downtime-schema-changes-that-dont-page-you-at-2-am-the-expandcontract-playb",
+   "title": "Zero-Downtime Schema Changes That Don’t Page You at 2 a.m.: The Expand–Contract Playbook That Actually Works",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Practical expand-contract playbook with Postgres/MySQL checkpoints and rollbacks, from a consultancy."
+  },
+  {
+   "url": "https://dev.to/mango7777/zero-downtime-migrations-the-expandcontract-discipline-that-keeps-prod-alive-29ec",
+   "title": "Zero-Downtime Migrations: The Expand/Contract Discipline That Keeps prod Alive - DEV Community",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Engineer's detailed expand/contract guide with lock behaviour tables and Postgres DDL cheat sheet."
+  },
+  {
+   "url": "https://metasora.com/blog/zero-downtime-database-migrations",
+   "title": "Zero-Downtime Database Migrations: The Expand/Contract Pattern",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand blog on expand/contract column rename with Postgres lock pitfalls and phased steps."
+  },
+  {
+   "url": "https://aiwikiproject.com/articles/database-migration-strategies",
+   "title": "Database Migration Strategies — Zero-Downtime Schema Changes — AI Wiki Project",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic wiki-style overview of expand/contract with SQL examples; second-hand, somewhat templated."
+  },
+  {
+   "url": "https://dev.to/mubashirtaj/zero-downtime-database-migrations-the-expand-contract-pattern-236k",
+   "title": "Zero-Downtime Database Migrations: The Expand-Contract Pattern - DEV Community",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Practical walkthrough of expand-contract phases with Postgres specifics like CONCURRENTLY and dual writes."
+  },
+  {
+   "url": "https://github.com/Daursu/laravel-zero-downtime-migration",
+   "title": "GitHub - Daursu/laravel-zero-downtime-migration: Zero downtime migrations with Laravel and pt-online-schema-change · GitHub",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "README for a Laravel wrapper around gh-ost/pt-osc; MySQL/Laravel-specific tooling docs, narrow relevance."
+  },
+  {
+   "url": "https://pkg.go.dev/github.com/github/gh-ost/go/cmd/gh-ost",
+   "title": "gh-ost command - github.com/github/gh-ost/go/cmd/gh-ost - Go Packages",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "pkg.go.dev stub for gh-ost main package stating no documentation."
+  },
+  {
+   "url": "https://github.com/github/gh-ost",
+   "title": "GitHub - github/gh-ost: GitHub's Online Schema-migration Tool for MySQL · GitHub",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Primary README of gh-ost explaining the triggerless online schema migration approach for MySQL."
+  },
+  {
+   "url": "https://github.com/github/gh-ost/releases",
+   "title": "Releases · github/gh-ost · GitHub",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "gh-ost release notes listing features and fixes; tangential to how teams do zero-downtime migrations."
+  },
+  {
+   "url": "https://github.com/github/gh-ost/compare",
+   "title": "Compare · github/gh-ost · GitHub",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "GitHub compare page with no relevant content."
+  },
+  {
+   "url": "https://github.com/mjmirza/patterns/blob/main/patterns/20-release-deployment/expand-contract-migration.md",
+   "title": "patterns/patterns/20-release-deployment/expand-contract-migration.md at main · mjmirza/patterns · GitHub",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Detailed expand-contract pattern write-up with lineage (Fowler, Ambler/Sadalage) and phases."
+  },
+  {
+   "url": "https://jusdb.com/blog/schema-versioning-and-migration-strategies-for-scalable-databases",
+   "title": "Zero-Downtime Schema Migrations: Flyway,…",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Practical guide covering lock causes, expand-contract, gh-ost/pt-osc, Flyway/Liquibase and testing advice."
+  },
+  {
+   "url": "https://dev.to/veduis/zero-downtime-database-migrations-safe-schema-changes-in-production-fip",
+   "title": "Zero-Downtime Database Migrations: Safe Schema Changes in Production - DEV Community",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Explains expand-contract phases with a concrete column-rename walkthrough and SQL."
+  },
+  {
+   "url": "https://thedailydevs.com/blog/backend/zero-downtime-postgresql-migrations-expand-contract",
+   "title": "Zero-Downtime PostgreSQL Migrations in Production: The Expand and Contract Pattern",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "In-depth PostgreSQL lock-queue mechanics and expand-contract implementation with verified SQL."
+  },
+  {
+   "url": "https://codelit.io/blog/database-migration-zero-downtime",
+   "title": "Zero Downtime Database Migrations: Evolve Your Schema Without Breaking Production",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short overview of online schema change tools and expand-contract; thinner and more generic."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://github.com/github/gh-ost/blob/master/script/build",
+   "reason": "GitHub 503/unicorn error page"
+  },
+  {
+   "url": "https://pipecode.ai/blogs/zero-downtime-schema-changes-expand-contract-backfills-online-ddl",
+   "reason": "Only a title extracted; no body text"
+  },
+  {
+   "url": "https://github.com/github/gh-ost/activity",
+   "reason": "Activity feed did not load; only navigation boilerplate"
+  },
+  {
+   "url": "https://github.com/github/gh-ost/blob/master/build.sh",
+   "reason": "pagetext returned a GitHub 503 unicorn page and WebFetch returned HTTP 503."
+  },
+  {
+   "url": "https://blog.teliaz.com/2026/10/03/zero-downtime-postgresql-migrations-locks-rewrites-and-expand-and-contract",
+   "reason": "Page returns 404 Not Found via raw and WebFetch."
+  },
+  {
+   "url": "https://medium.com/@antoniodipinto/zero-downtime-schema-migrations-in-postgresql-c138017e7f90",
+   "reason": "pagetext returned Cloudflare 'Just a moment' page; WebFetch got HTTP 403"
+  }
+ ]
+}

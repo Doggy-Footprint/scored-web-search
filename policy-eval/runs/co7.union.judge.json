@@ -1,0 +1,250 @@
+{
+ "id": "co7",
+ "judged_at": "2026-12-01",
+ "question": "What do practitioners say about return-to-office mandates at tech companies?",
+ "mode": "community-opinion",
+ "field": "opinion",
+ "judged": [
+  {
+   "url": "https://news.ycombinator.com/item?id=39874490",
+   "title": "Return-to-Office Mandates: How to Lose Your Best Performers",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread with practitioner discussion on RTO mandates and talent loss."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=47402651",
+   "title": "The return-to-the-office trend backfires",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread with first-hand practitioner accounts of RTO mandates and resignations."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=31549791",
+   "title": "Workers quitting over return-to-office policies",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread with tech workers discussing quitting over RTO and remote collaboration."
+  },
+  {
+   "url": "https://pin.com/blog/geographic-talent-migration-rto",
+   "title": "Tech Talent Migration 2026: The RTO Exodus That Wasn't - Pin",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Data analysis of senior-engineer migration after RTO mandates; recruiting vendor but substantive data."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=32453156",
+   "title": "Tech’s Offshore Hiring Has Gone into Overdrive",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short HN thread on offshore hiring; only tangentially about RTO."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=35090739",
+   "title": "Nearly 40% of software engineers will only work remotely",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread on remote-only preferences; RTO opinions present but diffuse and 2023."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=40983717",
+   "title": "Return-to-Office Mandates Aren't Worth the Talent Risks",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread with practitioner views on RTO mandates and talent risk."
+  },
+  {
+   "url": "https://cio.com/article/4119562/work-from-office-mandate-expect-top-talent-turnover-culture-rot.html",
+   "title": "Work-from-office mandate? Expect top talent turnover, culture rot",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "CIO feature citing survey data and experts on RTO and IT talent turnover."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=41558554",
+   "title": "Amazon tells employees to return to office five days a week",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Large HN thread of engineers' first-hand opinions on Amazon's 5-day RTO."
+  },
+  {
+   "url": "https://jobsbyculture.com/blog/retention-playbook-engineering-teams-2026",
+   "title": "The Engineering Retention Playbook: Why Your Best Engineers Leave (and How to Keep Them)",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "General engineer retention guide from a job-board vendor; RTO only a minor factor.",
+   "truncated": true
+  },
+  {
+   "url": "https://jobsbyculture.com/blog/return-to-office-battle-2026",
+   "title": "The Return-to-Office Battle in 2026: Who's Winning, and What the Data Actually Shows",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Job-directory blog with aggregate RTO stats and company anecdotes, largely second-hand and promotional of its own site."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=37739376",
+   "title": "Return to Office Is Bullshit and Everyone Knows It",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread of practitioners describing first-hand experience with RTO mandates and employer broken promises."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=30533540",
+   "title": "Google mandates workers back to Silicon Valley, other offices from April 4",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread with many tech workers giving first-hand pros and cons of Google RTO and remote work."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=39191696",
+   "title": "CEOs Are Using Return to Office Mandates to Mask Poor Management",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread of practitioner debate on RTO and remote management, including critique of the underlying study."
+  },
+  {
+   "url": "https://alexcloudstar.com/blog/return-to-office-developer-productivity-2026",
+   "title": "RTO for Developers 2026: Why It Backfires",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Personal blog with an anecdote and second-hand statistics on RTO and developer productivity, unsourced in places."
+  },
+  {
+   "url": "https://spectrum.ieee.org/amp/techies-vaccine-mandate-2652903677",
+   "title": "techies vaccine mandate 2652903677",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short 2020 IEEE Spectrum item on a Blind survey about vaccine mandates and returning to office, dated and tangential."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=36956747",
+   "title": "Damaging results of mandated return to the office: it’s worse than we thought",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread of practitioner opinions on why RTO mandates happen and their effects."
+  },
+  {
+   "url": "https://arc.dev/employer-blog/the-return-to-office-debate-what-the-evidence-says-for-distributed-engineering-teams",
+   "title": "Return to Office in 2026: What the Data Means for Engineering Teams- Arc Employer Blog",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Long evidence review of RTO data for engineering teams citing KPMG, JLL and Stanford survey data, though published by a remote-hiring vendor."
+  },
+  {
+   "url": "https://readsignal.io/article/return-to-office-killed-your-best-engineers",
+   "title": "Your RTO Mandate Didn't Save Culture. It Killed Your Best Engineers.",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Article with precise but unverifiable statistics attributed to named sources and an apparent AI-generated style, misleading evidence."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=41734046",
+   "title": "Google won't be mandating a strict return-to-office plan",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread of practitioner reactions to Google not mandating strict RTO, with first-hand workday accounts."
+  },
+  {
+   "url": "https://hrleadershipweekly.com/return-to-office-mandate-18-months-productivity-retention-quiet-resignations",
+   "title": "The Return-to-Office Mandate at 18 Months: Data on Productivity, Retention, Quiet Resignations",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "HR trade blog citing Gartner/Gallup figures second-hand with no links or methodology and not tech-specific, so thin practitioner evidence."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=38983550",
+   "title": "RTO is disliked by everyone. I work in big tech and everyone including the VP of...",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "HN thread of first-hand big-tech employees debating RTO, directly the practitioner voice asked for, though anecdotal."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=40339852",
+   "title": "Ordered back to the office, top tech talent left instead, study finds",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "HN thread of tech practitioners sharing firsthand RTO experiences and reactions to a study on talent attrition."
+  },
+  {
+   "url": "https://brainsource.io/the-rto-reality-check-in-2026",
+   "title": "The RTO Reality Check in 2026",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Tech recruitment agency article arguing RTO pushes talent to remote-first employers, promotional and second-hand with little primary evidence."
+  },
+  {
+   "url": "https://jobsbyculture.com/blog/how-to-retain-senior-engineers-2026",
+   "title": "How to Retain Senior Engineers in 2026: 9 Strategies That Actually Work",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Job-board retention playbook that mentions RTO only in passing, so tangential to the question."
+  }
+ ],
+ "unreachable": []
+}

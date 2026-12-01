@@ -1,0 +1,287 @@
+[
+  {
+    "url": "https://clerk.com/blog/best-auth-nextjs-app-router",
+    "title": "best auth nextjs app router",
+    "rank": 1
+  },
+  {
+    "url": "https://developer.auth0.com/resources/guides/web-app/nextjs/basic-authentication",
+    "title": "Next.js Authentication By Example: Using App Router",
+    "rank": 2
+  },
+  {
+    "url": "https://clerk.com/blog/best-auth-nextjs-app-router.md",
+    "title": "What is the best way to handle authentication in Next.js App Router?",
+    "rank": 3
+  },
+  {
+    "url": "https://nextjs.org/docs/pages/building-your-application/routing/authenticating",
+    "title": "nextjs.org",
+    "rank": 4
+  },
+  {
+    "url": "https://clerk.com/articles/complete-authentication-guide-for-nextjs-app-router",
+    "title": "complete authentication guide for nextjs app router",
+    "rank": 5
+  },
+  {
+    "url": "https://nextjs.org/docs/pages/building-your-application/authentication",
+    "title": "nextjs.org",
+    "rank": 6
+  },
+  {
+    "url": "https://workos.com/blog/nextjs-app-router-authentication-guide-2026",
+    "title": "In this article",
+    "rank": 7
+  },
+  {
+    "url": "https://auth0.com/blog/handling-auth-nextjs16-with-server-actions-middleware/",
+    "title": "handling auth nextjs16 with server actions middleware",
+    "rank": 8
+  },
+  {
+    "url": "https://nextjs.org/docs/pages/guides/authentication",
+    "title": "nextjs.org",
+    "rank": 9
+  },
+  {
+    "url": "https://auth0.com/blog/handling-auth-nextjs16-with-server-actions-middleware.md",
+    "title": "handling auth nextjs16 with server actions middleware",
+    "rank": 10
+  },
+  {
+    "url": "https://clerk.com/solutions/nextjs-authentication",
+    "title": "nextjs authentication",
+    "rank": 11
+  },
+  {
+    "url": "https://clerk.com/articles/nextjs-authentication-guide-2026",
+    "title": "nextjs authentication guide 2026",
+    "rank": 12
+  },
+  {
+    "url": "https://clerk.com/articles/nextjs-authentication-guide-2026.md",
+    "title": "Next.js Authentication Guide 2026",
+    "rank": 13
+  },
+  {
+    "url": "https://community.auth0.com/t/initauth0-config-setup-in-app-router-next-js/151328.md",
+    "title": "initAuth0 config setup in App Router Next.js",
+    "rank": 14
+  },
+  {
+    "url": "https://arc.dev/employer-blog/nextjs-app-router-authentication/",
+    "title": "Authentication in the Next.js App Router: patterns that hold up in production",
+    "rank": 15
+  },
+  {
+    "url": "https://www.authgear.com/post/nextjs-authentication-guide/",
+    "title": "Next.js Authentication: Complete Guide for App Router (2026)",
+    "rank": 16
+  },
+  {
+    "url": "https://clerk.com/blog/nextjs-authentication",
+    "title": "nextjs authentication",
+    "rank": 17
+  },
+  {
+    "url": "https://medium.com/@kamilmatejuk/how-to-setup-nextauth-v5-on-the-next-js-frontend-with-app-router-and-custom-forms-2ac408ba973d",
+    "title": "How to setup NextAuth v5 on the Next.js frontend with App Router and custom forms",
+    "rank": 18
+  },
+  {
+    "url": "https://portal.thirdweb.com/connect/auth/server-frameworks/next",
+    "title": "portal.thirdweb.com",
+    "rank": 19
+  },
+  {
+    "url": "https://nextjs.org/docs/app/guides/authentication",
+    "title": "nextjs.org",
+    "rank": 20
+  },
+  {
+    "url": "https://nextjs.org/docs/15/pages/guides/authentication",
+    "title": "nextjs.org",
+    "rank": 21
+  },
+  {
+    "url": "https://nextjs.org/docs/14/app/building-your-application/authentication",
+    "title": "nextjs.org",
+    "rank": 22
+  },
+  {
+    "url": "https://nextjs.org/docs/15/app/guides/authentication",
+    "title": "How to implement authentication in Next.js",
+    "rank": 23
+  },
+  {
+    "url": "https://nextjs.org/docs/app/building-your-application/authentication",
+    "title": "nextjs.org",
+    "rank": 24
+  },
+  {
+    "url": "https://dev.to/monocloud/nextjs-authentication-the-complete-2026-guide-5bok",
+    "title": "DEV Community",
+    "rank": 25
+  },
+  {
+    "url": "https://docs.authgear.com/get-started/regular-web-app/nextjs",
+    "title": "docs.authgear.com",
+    "rank": 26
+  },
+  {
+    "url": "https://docs.scalekit.com/saaskit/sdks/nextjs.md",
+    "title": "docs.scalekit.com",
+    "rank": 27
+  },
+  {
+    "url": "https://www.twingate.com/docs/web-app-nextjs-authjs",
+    "title": "Next.js + Auth.js Integration",
+    "rank": 28
+  },
+  {
+    "url": "https://clerk.com/articles/nextjs-session-management-solving-nextauth-persistence-issues",
+    "title": "nextjs session management solving nextauth persistence issues",
+    "rank": 29
+  },
+  {
+    "url": "https://www.authgear.com/post/nextjs-middleware-authentication/",
+    "title": "Next.js Middleware Authentication: Protect Routes in App Router",
+    "rank": 30
+  },
+  {
+    "url": "https://docs.scalekit.com/saaskit/sdks/nextjs/",
+    "title": "docs.scalekit.com",
+    "rank": 31
+  },
+  {
+    "url": "https://webkul.com/blog/handling-sessions-and-cookies-in-next-js/amp/",
+    "title": "Handling Sessions and Cookies in Next.js",
+    "rank": 32
+  },
+  {
+    "url": "https://community.vercel.com/t/production-auth-issue-cookie-exists-but-middleware-redirects-next-js-app-router-better-auth/33608",
+    "title": "Production Auth Issue — Cookie Exists but Middleware Redirects (Next.js App Router + Better Auth)",
+    "rank": 33
+  },
+  {
+    "url": "https://socket.dev/npm/package/@auth0/nextjs-auth0/overview/4.0.0-beta.14",
+    "title": "4.0.0 beta.14",
+    "rank": 34
+  },
+  {
+    "url": "https://auth0.com/blog/auth0-stable-support-for-nextjs-app-router/",
+    "title": "auth0 stable support for nextjs app router",
+    "rank": 35
+  },
+  {
+    "url": "https://dev.to/shieldstring/nextjs-15-authentication-1al7",
+    "title": "DEV Community",
+    "rank": 36
+  },
+  {
+    "url": "https://dev.to/taufiqul7756/nextjs-15-authentication-with-app-router-and-middleware-4f94",
+    "title": "DEV Community",
+    "rank": 37
+  },
+  {
+    "url": "https://dev.to/oyetech3/full-stack-development-roadmap-from-zero-to-hero-35b9",
+    "title": "DEV Community",
+    "rank": 38
+  },
+  {
+    "url": "https://www.robinwieruch.de/next-authentication/",
+    "title": "The Road to Next — your interactive course for Next.js with React",
+    "rank": 39
+  },
+  {
+    "url": "https://www.authgear.com/zh-hant/post/nextjs-authentication-guide/",
+    "title": "Next.js 驗證:App Router 完整指南(2026)",
+    "rank": 40
+  },
+  {
+    "url": "https://dev.to/thekarlesi/google-oauth-email-auth-in-nextjs-the-complete-saas-authentication-guide-2026-1ja",
+    "title": "DEV Community",
+    "rank": 41
+  },
+  {
+    "url": "https://dev.to/sizan_mahmud0_e7c3fd0cb68/nextjs-jwt-authentication-complete-guide-to-secure-your-app-in-2026-15jc",
+    "title": "DEV Community",
+    "rank": 42
+  },
+  {
+    "url": "https://workos.com/blog/top-authentication-solutions-nextjs-2026.md",
+    "title": "top authentication solutions nextjs 2026",
+    "rank": 43
+  },
+  {
+    "url": "https://dev.to/huangyongshan46a11y/authjs-v5-with-nextjs-16-the-complete-authentication-guide-2026-2lg",
+    "title": "DEV Community",
+    "rank": 44
+  },
+  {
+    "url": "https://workos.com/blog/top-authentication-solutions-nextjs-2026",
+    "title": "Top 5 authentication solutions for secure Next.js apps in 2026",
+    "rank": 45
+  },
+  {
+    "url": "https://oneuptime.com/blog/post/2026-01-24-nextjs-authentication/markdown",
+    "title": "How to Handle Authentication in Next.js",
+    "rank": 46
+  },
+  {
+    "url": "https://oneuptime.com/blog/post/2026-01-24-nextjs-authentication/view",
+    "title": "oneuptime.com",
+    "rank": 47
+  },
+  {
+    "url": "https://github.com/petherEm/nextcredentials",
+    "title": "github.com",
+    "rank": 48
+  },
+  {
+    "url": "https://www.descope.com/blog/post/auth-nextjs-app-nextauth",
+    "title": "auth nextjs app nextauth",
+    "rank": 49
+  },
+  {
+    "url": "https://dev.to/nagatodev/how-to-integrate-next-auth-with-your-nextjs-application-4mn9",
+    "title": "how to integrate next auth with your nextjs application 4mn9",
+    "rank": 50
+  },
+  {
+    "url": "https://authjs.dev/guides/upgrade-to-v5",
+    "title": "upgrade to v5",
+    "rank": 51
+  },
+  {
+    "url": "https://dev.to/jamescroissant/user-authentication-with-authjs-in-nextjs-app-router-424k",
+    "title": "DEV Community",
+    "rank": 52
+  },
+  {
+    "url": "https://www.freecodecamp.org/news/how-to-authenticate-users-with-nextauth-in-nextjs-app-and-pages-router/",
+    "title": "By Njoku Samson Ebere",
+    "rank": 53
+  },
+  {
+    "url": "https://www.prisma.io/docs/guides/authjs-nextjs",
+    "title": "authjs nextjs",
+    "rank": 54
+  },
+  {
+    "url": "https://dev.to/rafaatxyz/next-auth-app-router-credentials-an-annotated-guide-4dmm",
+    "title": "DEV Community",
+    "rank": 55
+  },
+  {
+    "url": "https://docs.descope.com/getting-started/nextauth/app-router",
+    "title": "NextAuth with App Router",
+    "rank": 56
+  },
+  {
+    "url": "https://authjs.dev/getting-started/installation",
+    "title": "authjs.dev",
+    "rank": 57
+  }
+]

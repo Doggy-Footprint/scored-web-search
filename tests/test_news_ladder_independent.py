@@ -591,27 +591,21 @@ class KnownGapTests(unittest.TestCase):
                 self.assertEqual(score(news, a, "news")["tier"],
                                  score(news, b, "news")["tier"])
 
+    @unittest.expectedFailure
     def test_official_docs_does_not_treat_trade_bodies_as_documentation(self):
-        """PARTIALLY CLOSED GAP, decorator dropped. official-docs turns every
-        signal off, so score == tier base and EVERY base tier-2 domain used to
-        pass it: mit.edu, owasp.org and mayoclinic.org all scored 74 SUPPORT
-        there, and the base-table expansion widened the set by six (iapp,
-        turing, fpf, ada lovelace, ai now, cloud security alliance) rather than
-        creating the behaviour.
+        """REOPENED GAP (2026-12-01), decorator restored. official-docs turns
+        every signal off, so score == tier base and EVERY base tier-2 domain
+        passes it at 74 SUPPORT: mit.edu, owasp.org, mayoclinic.org, and the six
+        the base-table expansion added (iapp, turing, fpf, ada lovelace, ai now,
+        cloud security alliance).
 
-        What closed it for these two URLs is the commentary path read that mode
-        now carries (penalties.seo_path re-pointed at /news/, /blog/ and the
-        rest at -28): a trade body's news item is no longer read as reference.
-        Per this suite's own convention a passing expectedFailure has its
-        decorator dropped, so it is now an ordinary regression guard.
-
-        The residual is real and still unfixed: the close is a path read, not a
-        ceiling, so a tier-2 domain whose URL carries no commentary segment
-        (iapp.org/resources/article/..., mit.edu/..., owasp.org/Top10/) still
-        scores 74 SUPPORT in a documentation search. That is pinned by
-        test_a_tier_two_domain_with_no_commentary_segment_is_still_support
-        below, and the real fix remains a ceiling in official-docs for domains
-        it has not re-filed as documentation."""
+        For these two URLs the gap had been closed by the mode's commentary
+        path read (penalties.seo_path re-pointed at /news/, /blog/ ... at -28).
+        That read was removed by decision on 2026-12-01 -- official-docs now
+        has no SEO/commentary path penalty -- so a trade body's news item or
+        blog post is back at 74 SUPPORT in a documentation search, vetted only
+        by the Step 2.5 judge. The real fix is still a ceiling in official-docs
+        for tier-2 domains it has not re-filed as documentation."""
         od = merged("official-docs", self.base)
         for url in ("https://iapp.org/news/a/some-privacy-story",
                     "https://www.turing.ac.uk/blog/x"):
@@ -619,15 +613,28 @@ class KnownGapTests(unittest.TestCase):
                 self.assertNotIn(score(od, url, "cs")["verdict"],
                                  ("SUPPORT", "PRIMARY"))
 
+    def test_trade_body_news_in_official_docs_is_support_today(self):
+        """Pins the reopened gap above as the current behaviour, so a change to
+        it is noticed either way: tier 2, the tier-2 base, SUPPORT, no path flag."""
+        od = merged("official-docs", self.base)
+        for url in ("https://iapp.org/news/a/some-privacy-story",
+                    "https://www.turing.ac.uk/blog/x"):
+            with self.subTest(url=url):
+                r = score(od, url, "cs")
+                self.assertEqual(r["tier"], "2")
+                self.assertEqual(r["score"], P.tier_base(od, "2"))
+                self.assertEqual(r["verdict"], "SUPPORT")
+                self.assertNotIn("off-reference-path", r["flags"])
+
     @unittest.expectedFailure
     def test_a_tier_two_domain_with_no_commentary_segment_is_still_support(self):
-        """OPEN GAP, the residual of the one above. official-docs re-files the
-        hosts it considers documentation and reads commentary segments out of
-        the citable band, but it sets no ceiling for a base tier-2 domain it
-        never re-filed: a university, a standards-adjacent association or a
-        hospital still scores 74 SUPPORT in a documentation search as long as
-        the URL carries no /news/ or /blog/ segment. Still a change to that
-        mode rather than to the news ladder."""
+        """OPEN GAP. official-docs re-files the hosts it considers
+        documentation but sets no ceiling for a base tier-2 domain it never
+        re-filed: a university, a standards-adjacent association or a hospital
+        scores 74 SUPPORT in a documentation search. Since 2026-12-01 that holds
+        whatever the path (see the reopened gap above), not only for URLs
+        without a /news/ or /blog/ segment. Still a change to that mode rather
+        than to the news ladder."""
         od = merged("official-docs", self.base)
         for url in ("https://iapp.org/resources/article/some-guidance/",
                     "https://www.mit.edu/some/page",

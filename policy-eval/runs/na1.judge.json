@@ -1,0 +1,586 @@
+{
+ "id": "na1",
+ "judged_at": "2026-12-01",
+ "question": "How do teams handle database migrations with zero downtime in production?",
+ "mode": "non-academic",
+ "field": "cs",
+ "judged": [
+  {
+   "url": "https://dev.to/matthiasbruns/database-migrations-in-production-zero-downtime-strategies-that-actually-work-3e4l",
+   "title": "DEV Community",
+   "rank": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic dev.to overview of migration risk types and strategies; reasonable but broad."
+  },
+  {
+   "url": "https://dev.to/stacknotice/zero-downtime-database-migrations-in-production-2026-51kl",
+   "title": "DEV Community",
+   "rank": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Concise, accurate list of safe vs dangerous operations and expand-contract steps with SQL."
+  },
+  {
+   "url": "https://dev.to/stebunovd/migrating-a-production-database-without-any-downtime-2p2d",
+   "title": "DEV Community",
+   "rank": 3,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Explains deployment ordering and backward-compatible recipes for common schema changes in depth."
+  },
+  {
+   "url": "https://launchdarkly.com/blog/3-best-practices-for-zero-downtime-database-migrations/",
+   "title": "3 best practices for zero downtime database migrations",
+   "rank": 4,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "LaunchDarkly first-hand migration practices, but centered on feature flags the vendor sells and on a non-schema data migration."
+  },
+  {
+   "url": "https://dev.to/software_mvp-factory/zero-downtime-database-migrations-a-practical-guide-for-postgresql-11af",
+   "title": "DEV Community",
+   "rank": 6,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Practical PostgreSQL guide on lock behavior, CONCURRENTLY, safe renames and tooling config."
+  },
+  {
+   "url": "https://dev.to/digitalunicon/zero-downtime-migrations-a-step-by-step-playbook-5e9e",
+   "title": "DEV Community",
+   "rank": 8,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand team playbook covering locks and expand/contract with concrete SQL."
+  },
+  {
+   "url": "https://www.cloudbees.com/blog/rails-migrations-zero-downtime",
+   "title": "rails migrations zero downtime",
+   "rank": 9,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Heroku engineer's detailed Rails case on why migrations break and safe patterns; dated (2011) but substantive."
+  },
+  {
+   "url": "https://dev.to/deployhq/database-migration-strategies-for-zero-downtime-deployments-a-step-by-step-guide-2kpj",
+   "title": "DEV Community",
+   "rank": 10,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Decent backward-compatibility guidance but published by DeployHQ and promotes its deployment product."
+  },
+  {
+   "url": "https://dev.to/binadit/how-zero-downtime-database-migrations-work-4k1e",
+   "title": "DEV Community",
+   "rank": 11,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic DEV overview of lock contention and stepwise migrations; on topic but shallow."
+  },
+  {
+   "url": "https://dev.to/software_mvp-factory/zero-downtime-schema-migrations-in-production-postgresql-b29",
+   "title": "DEV Community",
+   "rank": 12,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Hands-on PostgreSQL guide with lock/rewrite table, ghost-table swaps, pgroll/pg_osc and batched backfills."
+  },
+  {
+   "url": "https://dev.to/the_beyond_horizon/database-migration-best-practices-for-production-systems-1bpe",
+   "title": "DEV Community",
+   "rank": 13,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Best-practice overview of expand/contract and backfills with Drizzle/Prisma; fairly generic."
+  },
+  {
+   "url": "https://dev.to/whoffagents/drizzle-orm-migrations-in-production-zero-downtime-schema-changes-e71",
+   "title": "DEV Community",
+   "rank": 16,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Drizzle-specific additive-migration patterns; narrow but practical."
+  },
+  {
+   "url": "https://dev.to/alexcloudstar/zero-downtime-postgres-migrations-the-mistakes-that-locked-my-production-database-1id3",
+   "title": "DEV Community",
+   "rank": 17,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "First-hand account of lock-causing Postgres operations and expand-and-contract with concrete failure details."
+  },
+  {
+   "url": "https://dev.to/zny10289/database-migration-strategies-that-actually-work-in-production-240e",
+   "title": "DEV Community",
+   "rank": 18,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic expand/contract and batched backfill tips with some garbled text; thin."
+  },
+  {
+   "url": "https://xata.io/blog/zero-downtime-schema-migrations-postgresql",
+   "title": "How to perform Postgres schema changes in production with zero downtime",
+   "rank": 19,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Xata workshop write-up on Postgres zero-downtime schema changes and tooling (pgroll, its own product); substantive despite vendor interest."
+  },
+  {
+   "url": "https://www.harness.io/blog/zero-downtime-database-migrations-safe-schema-changes",
+   "title": "zero downtime database migrations safe schema changes",
+   "rank": 20,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Harness explainer on backward-compatible changes, expand-and-contract, dual writes; substantive but promotes its own database DevOps product."
+  },
+  {
+   "url": "https://dev.to/software_mvp-factory/building-a-zero-downtime-schema-migration-pipeline-for-high-traffic-mobile-backends-5fkh",
+   "title": "DEV Community",
+   "rank": 21,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Step-by-step expand-contract pipeline tutorial with PostgreSQL advisory locks and code."
+  },
+  {
+   "url": "https://blog.simonwillison.net/2023/Oct/1/database-migrations/",
+   "title": "database migrations",
+   "rank": 22,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short link-blog summary of another author's migrations article; second-hand."
+  },
+  {
+   "url": "https://simonwillison.net/tags/zero-downtime/",
+   "title": "Simon Willison's Weblog",
+   "rank": 23,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Tag index of short blurbs, only partly about schema migrations."
+  },
+  {
+   "url": "https://www.bytebase.com/blog/zero-downtime-database-schema-migration/",
+   "title": "zero downtime database schema migration",
+   "rank": 24,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Detailed strategy overview (native online DDL, expand-contract, online schema tools); publisher sells Bytebase."
+  },
+  {
+   "url": "https://feeds.simonwillison.net/tags/zero-downtime/",
+   "title": "Simon Willison's Weblog",
+   "rank": 25,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Tag index of short blurbs (feed mirror), only partly about schema migrations."
+  },
+  {
+   "url": "https://thebackenddevelopers.substack.com/p/zero-downtime-database-migrations",
+   "title": "zero downtime database migrations",
+   "rank": 26,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Newsletter post explaining expand/contract, trigger sync and shadow reads for zero-downtime migrations."
+  },
+  {
+   "url": "https://dev.to/leena_malhotra/lessons-from-migrating-a-live-postgres-schema-without-downtime-338c",
+   "title": "DEV Community",
+   "rank": 27,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand account of migrating a live 280M-row Postgres schema without downtime with lessons."
+  },
+  {
+   "url": "https://www.datadoghq.com/ja/videos/migrating-data-quickly-and-safely/",
+   "title": "Migrating Data Quickly and Safely (Nextdoor) | Datadog",
+   "rank": 28,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Nextdoor engineer talk transcript on safe Django migrations at scale with safety checks and lessons."
+  },
+  {
+   "url": "https://simonwillison.net/tags/zerodowntime",
+   "title": "Simon Willison's Weblog",
+   "rank": 29,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Tag index of short blurbs (duplicate), only partly about schema migrations."
+  },
+  {
+   "url": "https://simonwillison.net/2023/Oct/1/database-migrations",
+   "title": "1st October 2023 - Link Blog",
+   "rank": 30,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short link-blog summary of another author's migrations article; second-hand."
+  },
+  {
+   "url": "https://www.sqlservercentral.com/author/biver",
+   "title": "Zero-Downtime Database Migrations: How to Change Schemas Without Breaking Production",
+   "rank": 32,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic, partly padded article on expand/contract and lock risks with PR-spam link insertions; some valid advice but thin and low-credibility."
+  },
+  {
+   "url": "https://www.prisma.io/docs/orm/prisma-migrate/workflows/expand-and-contract",
+   "title": "expand and contract",
+   "rank": 33,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Prisma data guide explaining the expand-and-contract pattern in depth for live schema changes; vendor promotes Prisma Postgres."
+  },
+  {
+   "url": "https://www.prisma.io/dataguide/types/relational/expand-and-contract-pattern",
+   "title": "Database types / Relational Databases",
+   "rank": 34,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Same Prisma expand-and-contract data guide (duplicate); substantive pattern explanation, vendor-published."
+  },
+  {
+   "url": "https://www.prisma.io/docs/guides/data-migration",
+   "title": "data migration",
+   "rank": 35,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Prisma tutorial with worked expand/contract backfill migration; concrete but tool-specific."
+  },
+  {
+   "url": "https://www.prisma.io/docs/guides/v7/database/data-migration",
+   "title": "Expand-and-contract migrations (Prisma ORM v7)",
+   "rank": 36,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Prisma ORM v7 version of the expand/contract guide; tool-specific and superseded by v8 docs."
+  },
+  {
+   "url": "https://prisma.io/docs/guides/data-migration-with-expand-and-contract",
+   "title": "Expand-and-contract migrations",
+   "rank": 37,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Prisma tutorial of expand/contract migration with backfill; concrete but tool-specific (duplicate of 35)."
+  },
+  {
+   "url": "https://www.prisma.io/docs/guides/database/data-migration",
+   "title": "Prisma ORM 8 is here. Read the docs",
+   "rank": 38,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Prisma tutorial of expand/contract migration with backfill; duplicate of 35."
+  },
+  {
+   "url": "https://docs.openstack.org/keystone/train/contributor/database-migrations.html",
+   "title": "Database Migrations",
+   "rank": 39,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "OpenStack Keystone primary docs on expand/contract branches enabling rolling upgrades without downtime."
+  },
+  {
+   "url": "https://docs.openstack.org/keystone/pike/contributor/database-migrations.html",
+   "title": "Database Migrations",
+   "rank": 40,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "OpenStack Keystone primary docs on expand/contract branches (duplicate version of same page)."
+  },
+  {
+   "url": "https://docs.openstack.org/keystone/rocky/contributor/database-migrations.html",
+   "title": "Database Migrations",
+   "rank": 41,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Keystone Rocky-labelled URL serving current keystone docs on expand/contract migrations; first-hand primary documentation but project-specific (OpenStack)."
+  },
+  {
+   "url": "https://docs.openstack.org/keystone/yoga/contributor/database-migrations.html",
+   "title": "Database Migrations",
+   "rank": 42,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Keystone Yoga-labelled URL with same expand/contract migration contributor doc; primary but OpenStack-specific and duplicate of rank 41."
+  },
+  {
+   "url": "https://www.liquibase.com/technical-glossary/expand-contract-pattern",
+   "title": "expand contract pattern",
+   "rank": 43,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Liquibase glossary entry defining expand-contract; generic definition from a vendor selling migration tooling."
+  },
+  {
+   "url": "https://keystone.openstack.org/contributor/database-migrations.html",
+   "title": "Database Migrations",
+   "rank": 44,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Keystone contributor doc on expand/contract migrations; duplicate content of ranks 41-42, OpenStack-specific."
+  },
+  {
+   "url": "https://docs.openstack.org/glance/latest/contributor/database_migrations.html",
+   "title": "Writing Database Migrations for Zero-Downtime Upgrades",
+   "rank": 45,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Glance contributor guide detailing expand/migrate/contract phases for zero-downtime upgrades; primary, detailed practice."
+  },
+  {
+   "url": "https://specs.openstack.org/openstack/neutron-specs/specs/liberty/online-schema-migrations.html",
+   "title": "Online Schema Migrations",
+   "rank": 46,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Neutron spec by Mike Bayer on separating expansive from contract migrations for online upgrades; substantive design rationale."
+  },
+  {
+   "url": "https://docs.openstack.org/developer/glance/database_migrations.html",
+   "title": "Writing Database Migrations for Zero-Downtime Upgrades",
+   "rank": 47,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Older URL of the Glance zero-downtime migration guide; same substantive primary content as rank 45."
+  },
+  {
+   "url": "https://xata.io/glossary/expand-contract",
+   "title": "expand contract",
+   "rank": 48,
+   "judgment": "junk",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Xata glossary stub of two sentences defining expand/contract, pointing to its pgroll product; no substance."
+  },
+  {
+   "url": "https://dev.to/mickelsamuel/the-5-postgresql-migration-mistakes-that-cause-production-outages-ngg",
+   "title": "DEV Community",
+   "rank": 49,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Practitioner article on five Postgres migration mistakes with locks and safe patterns (CONCURRENTLY, NOT VALID, lock_timeout); concrete, though it plugs the author's MigrationPilot linter."
+  },
+  {
+   "url": "https://dev.to/rohit_gavali_0c2ad84fe4e0/lessons-from-zero-downtime-postgres-migrations-that-nearly-took-prod-down-5fdp",
+   "title": "DEV Community",
+   "rank": 50,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Anecdotal post-incident narrative on a Postgres migration lock; mostly generic lessons, ends with a promo for Crompt AI."
+  },
+  {
+   "url": "https://dev.to/retool/running-a-safe-postgres-migration-1hln",
+   "title": "DEV Community",
+   "rank": 51,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Retool engineer's first-hand postmortem on unsafe Postgres migrations and transaction pitfalls."
+  },
+  {
+   "url": "https://raw.githubusercontent.com/timescale/pg-aiguide/main/skills/postgres-database-migration/SKILL.md",
+   "title": "raw.githubusercontent.com",
+   "rank": 52,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Detailed lock-level reference and safe patterns for Postgres DDL, with zero-downtime column changes."
+  },
+  {
+   "url": "https://dev.to/mickelsamuel/postgresql-migration-best-practices-for-zero-downtime-deployments-1c4",
+   "title": "DEV Community",
+   "rank": 53,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Practical playbook covering lock_timeout, retries, backfills and CI enforcement for zero-downtime Postgres migrations."
+  },
+  {
+   "url": "https://raw.githubusercontent.com/doctolib/safe-pg-migrations/master/README.md",
+   "title": "raw.githubusercontent.com",
+   "rank": 54,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Documentation of a Rails gem implementing lock/statement timeouts and safe DDL, with rationale."
+  },
+  {
+   "url": "https://dev.to/young_gao/zero-downtime-database-migrations-patterns-for-production-postgresql-in-2026-2a3i",
+   "title": "DEV Community",
+   "rank": 55,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic expand-contract patterns for Postgres with sound but common advice and little first-hand evidence."
+  },
+  {
+   "url": "https://www.percona.com/blog/2017/07/12/gh-ost-benchmark-against-pt-online-schema-change-performance/",
+   "title": "gh ost benchmark against pt online schema change performance",
+   "rank": 56,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Percona benchmark comparing gh-ost and pt-osc for online schema changes, though MySQL-specific and dated."
+  },
+  {
+   "url": "https://www.bytebase.com/blog/gh-ost-vs-pt-online-schema-change/",
+   "title": "gh ost vs pt online schema change",
+   "rank": 57,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Comparison of gh-ost and pt-osc by a vendor whose product runs gh-ost; MySQL-specific."
+  },
+  {
+   "url": "https://github.blog/engineering/architecture-optimization/gh-ost-github-s-online-migration-tool-for-mysql/",
+   "title": "gh-ost: GitHub's online schema migration tool for MySQL",
+   "rank": 58,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "GitHub engineering's primary announcement explaining design of the gh-ost online migration tool."
+  },
+  {
+   "url": "https://vitess.io/docs/archive/17.0/user-guides/schema-changes/ddl-strategies",
+   "title": "Online DDL strategies",
+   "rank": 59,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Archived Vitess v17 docs on Online DDL strategies; primary but outdated and tool-specific."
+  },
+  {
+   "url": "https://github.com/slackhq/gh-ost",
+   "title": "gh ost",
+   "rank": 60,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "gh-ost repository README describing the triggerless online migration approach and tooling."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://dev.to/instadevops/database-migration-strategies-for-zero-downtime-4a2k",
+   "reason": "Page returned 404 via pagetext and WebFetch."
+  },
+  {
+   "url": "https://dev.to/instadevops/database-migration-strategies-for-zero-downtime-1eo",
+   "reason": "Page returned 404 via pagetext and WebFetch."
+  },
+  {
+   "url": "https://medium.com/@pooranimuthusamy/zero-downtime-database-migrations-909da8361ab3",
+   "reason": "Cloudflare challenge page; WebFetch returned 403."
+  },
+  {
+   "url": "https://dev.to/samson_tanimawo/zero-downtime-database-migrations-2nmi",
+   "reason": "404 page not found (raw and WebFetch)."
+  },
+  {
+   "url": "https://medium.com/lendinghome-tech/zero-downtime-migrations-with-activerecord-and-postgresql-b3aca53ffbe6",
+   "reason": "Cloudflare block page via pagetext; WebFetch returned HTTP 403."
+  }
+ ]
+}

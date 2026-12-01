@@ -1,0 +1,613 @@
+{
+ "id": "na10",
+ "judged_at": "2026-12-01",
+ "question": "Why does our service get slow under load when CPU and memory both look fine?",
+ "mode": "non-academic",
+ "field": "cs",
+ "expansion_keywords": [
+  {
+   "keyword": "off-CPU analysis",
+   "source_url": "https://blog.openresty.com/en/p99-latency/"
+  },
+  {
+   "keyword": "head-of-line blocking",
+   "source_url": "https://redis.io/blog/tail-latency-why-slowest-requests-matter-most"
+  },
+  {
+   "keyword": "M/M/1 approximation",
+   "source_url": "https://dev.to/speed_engineer/why-your-p99-latency-explodes-long-before-your-servers-look-busy-1aob"
+  },
+  {
+   "keyword": "retry storms",
+   "source_url": "https://dev.to/speed_engineer/why-your-p99-latency-explodes-long-before-your-servers-look-busy-1aob"
+  },
+  {
+   "keyword": "hedged (backup) requests",
+   "source_url": "https://dev.to/speed_engineer/why-your-p99-latency-explodes-long-before-your-servers-look-busy-1aob"
+  }
+ ],
+ "judged": [
+  {
+   "url": "https://learn.microsoft.com/en-my/answers/questions/1281106/random-high-response-time-(30sec-)-on-azure-app-se",
+   "title": "random high response time (30sec ) on azure app se",
+   "rank": 1,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Q&A thread on random 30s latency with normal memory; only vague pointers to slow TCP dependency calls and single instance, no resolution."
+  },
+  {
+   "url": "https://groups.google.com/g/keycloak-user/c/4t5sGTHhcKE",
+   "title": "Low CPU/RAM usage, but high latency under load?",
+   "rank": 2,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Mailing-list thread with first-hand diagnosis of high p99 latency at low CPU/RAM, traced to container heap cap causing constant GC and defeating CPU-based autoscaling."
+  },
+  {
+   "url": "https://station.railway.com/questions/service-very-slow-3ed101ac",
+   "title": "Service very SLOW",
+   "rank": 3,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Support thread where staff attribute p99 spikes at near-zero CPU to cross-region service/database latency; real but case-specific and thin."
+  },
+  {
+   "url": "https://discuss.elastic.co/t/troubleshooting-high-load-avg-low-cpu-low-i-o-on-a-sizeable-production-cluster/40287.md",
+   "title": "Troubleshooting high load avg, low cpu, low I/O on a sizeable production cluster",
+   "rank": 4,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Forum thread on high load average with low CPU/IO; resolved by user as inefficient delete searches, little generalizable diagnosis."
+  },
+  {
+   "url": "https://cloud.google.com/blog/products/serverless/troubleshooting-performance-of-a-cloud-run-go-app",
+   "title": "Jump to Content",
+   "rank": 5,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Google engineer's first-hand postmortem of slow Cloud Run app under load, root cause lock contention and TOCTOU on connection creation with fix."
+  },
+  {
+   "url": "https://vexxhost.com/blog/cloud-performance-bottlenecks-beyond-cpu-ram/",
+   "title": "cloud performance bottlenecks beyond cpu ram",
+   "rank": 6,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Cloud vendor blog listing storage, network and load-balancer bottlenecks beyond CPU/RAM; reasonable but generic, and promotes its own cloud."
+  },
+  {
+   "url": "https://discuss.elastic.co/t/high-system-load-causing-performance-issues/118078.md",
+   "title": "High system load causing performance issues",
+   "rank": 9,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Forum thread on latency spikes with high system interrupts and low CPU; speculative NUMA hypothesis, unresolved."
+  },
+  {
+   "url": "https://doc.lucidworks.com/docs/4/fusion-server/concepts/system/monitoring/troubleshooting-performance",
+   "title": "troubleshooting performance",
+   "rank": 10,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Vendor product troubleshooting docs covering GC pauses and connection pool limits; mostly product-specific with brief relevant tips."
+  },
+  {
+   "url": "https://blog.openresty.com/en/p99-latency/",
+   "title": "P99 Latency: Why Averages Lie, and How to Diagnose the Slowest 1%",
+   "rank": 11,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Tail-latency diagnosis walkthrough with real cases where CPU is low, though it promotes the publisher's tooling."
+  },
+  {
+   "url": "https://last9.io/blog/how-to-track-down-the-real-cause-of-sudden-latency-spikes/",
+   "title": "How to Track Down the Real Cause of Sudden Latency Spikes",
+   "rank": 12,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Covers pool exhaustion, GC and lock contention as causes of spikes with normal CPU, with observability-vendor slant."
+  },
+  {
+   "url": "https://www.datadoghq.com/blog/engineering/not-just-another-network-latency-issue.md",
+   "title": "not just another network latency issue",
+   "rank": 14,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Datadog first-hand postmortem of layered network and kernel bottlenecks; on topic but mostly network-specific."
+  },
+  {
+   "url": "https://cloud.google.com/blog/topics/developers-practitioners/how-investigate-high-tail-latency-when-using-cloud-spanner",
+   "title": "Jump to Content",
+   "rank": 15,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Cloud Spanner-specific tail latency checklist, only partly generalizable."
+  },
+  {
+   "url": "https://dev.to/sahan/when-no-healthy-upstream-isnt-about-the-upstream-you-think-1lf0",
+   "title": "DEV Community",
+   "rank": 16,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand RCA of worker-pool saturation with low CPU and p99 plateau at timeout."
+  },
+  {
+   "url": "https://learn.microsoft.com/sr-latn-rs/dotnet/core/diagnostics/debug-threadpool-starvation",
+   "title": "Debug ThreadPool starvation",
+   "rank": 17,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official walkthrough diagnosing ThreadPool starvation, a classic slow-under-load with idle CPU cause."
+  },
+  {
+   "url": "https://devblogs.microsoft.com/oldnewthing/20190214-00/?p=101052",
+   "title": "February 14th, 2019",
+   "rank": 18,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Raymond Chen on a lock serializing work handoff; relevant mechanism but old and narrow."
+  },
+  {
+   "url": "https://arxiv.org/html/2407.11582",
+   "title": "Reducing Tail Latencies Through Environment-",
+   "rank": 19,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Research paper showing CPU overcommitment by threads under quota causes tail latency under load."
+  },
+  {
+   "url": "https://Www.wikipedia.org/wiki/Queuing_delay",
+   "title": "Queuing delay",
+   "rank": 20,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic Wikipedia queuing delay entry, mostly networking basics."
+  },
+  {
+   "url": "https://varshithr.github.io/learn_concepts/docs/01-foundations/queueing-tail-latency.html",
+   "title": "Queueing Theory & Tail Latency",
+   "rank": 22,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Tutorial notes on queueing theory and tail latency; on topic but generic and thin on diagnosis."
+  },
+  {
+   "url": "https://groups.google.com/d/msg/mechanical-sympathy/icNZJejUHfE/BfDekfBEs_sJ",
+   "title": "Coordinated Omission",
+   "rank": 23,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Gil Tene's primary post defining coordinated omission and its distortion of percentile data; relevant to measuring slowness under load."
+  },
+  {
+   "url": "https://dev.to/speed_engineer/coordinated-omission-why-your-load-testing-tool-is-lying-about-your-p99-4p7k",
+   "title": "DEV Community",
+   "rank": 24,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short blog explaining coordinated omission in load testing; correct but second-hand and about measurement rather than diagnosing slowness."
+  },
+  {
+   "url": "https://www.scylladb.com/2021/04/22/on-coordinated-omission/",
+   "title": "See all blog posts",
+   "rank": 25,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "ScyllaDB engineer's detailed explanation of coordinated omission with mitigation; informed, though the vendor promotes its own tooling lightly."
+  },
+  {
+   "url": "https://grafana.com/blog/the-red-method-how-to-instrument-your-services/",
+   "title": "the red method how to instrument your services",
+   "rank": 26,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short Grafana recap of the RED/USE methods; relevant monitoring frameworks but brief and second-hand."
+  },
+  {
+   "url": "https://www.brendangregg.com/usemethod.html",
+   "title": "The USE Method",
+   "rank": 27,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Brendan Gregg's primary documentation of the USE method for finding resource bottlenecks, including saturation, which explains slowness with CPU/memory looking fine."
+  },
+  {
+   "url": "https://www.infoworld.com/article/3638772/making-the-use-method-of-monitoring-useful.html",
+   "title": "making the use method of monitoring useful",
+   "rank": 28,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short InfoWorld feature on applying the USE method; on topic but thin and derivative."
+  },
+  {
+   "url": "https://dev.to/manoir_yantai_f22f01340f0/why-your-connection-pool-is-starving-under-load-4k6n",
+   "title": "DEV Community",
+   "rank": 29,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Blog on connection pool starvation under load; a plausible cause but generic with little evidence."
+  },
+  {
+   "url": "https://builder.aws.com/content/3KJgaElEHQNfjNyolZ9ZDwr8XaR/the-database-was-healthy-the-application-ran-out-of-connections",
+   "title": "AWS Builder Center",
+   "rank": 30,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Detailed deep dive on connection pool exhaustion with healthy DB and normal CPU, with metrics and tuning; directly matches the symptom."
+  },
+  {
+   "url": "https://www.ibm.com/support/pages/node/7258480",
+   "title": "IBM Support",
+   "rank": 31,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Support note on p99 unreliability at low traffic; tangential to slowdown under load."
+  },
+  {
+   "url": "https://dev.to/speed_engineer/why-your-p99-latency-explodes-long-before-your-servers-look-busy-1aob",
+   "title": "DEV Community",
+   "rank": 32,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Explains queueing (utilization curve) and fan-out as causes of p99 blowup with healthy CPU, with mitigations."
+  },
+  {
+   "url": "https://redis.io/blog/tail-latency-why-slowest-requests-matter-most",
+   "title": "tail latency why slowest requests matter most",
+   "rank": 33,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Vendor blog on tail latency basics and causes, generic and promoting in-memory architecture."
+  },
+  {
+   "url": "https://aerospike.com/blog/systems-degrade-under-load",
+   "title": "systems degrade under load",
+   "rank": 34,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Vendor blog on degradation under load with green dashboards; on topic but conceptual and product-leaning."
+  },
+  {
+   "url": "https://habr.com/en/articles/1085336/",
+   "title": "habr.com",
+   "rank": 35,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Case analysis of connection-pool wait inflating p99 while DB CPU and throughput look fine."
+  },
+  {
+   "url": "https://brendangregg.com/offcpuanalysis.html",
+   "title": "Off-CPU Analysis",
+   "rank": 36,
+   "round": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Brendan Gregg's off-CPU analysis methodology page, primary expertise on latency with low CPU."
+  },
+  {
+   "url": "https://blog.openresty.com/en/openresty-xray-off-cpu-analysis",
+   "title": "openresty xray off cpu analysis",
+   "rank": 37,
+   "round": 2,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Explains four off-CPU root causes of low CPU yet high latency with a real case, though it promotes its own product."
+  },
+  {
+   "url": "https://www.usenix.org/conference/osdi24/presentation/ahn",
+   "title": "Identifying On-/Off-CPU Bottlenecks Together with Blocked Samples",
+   "rank": 38,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Abstract-only page for an OSDI paper on on/off-CPU profiling; relevant but no body text."
+  },
+  {
+   "url": "https://datadoghq.com/blog/request-latency-profiling",
+   "title": "request latency profiling",
+   "rank": 39,
+   "round": 2,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Worked example diagnosing request latency via wallclock profiling (GC stalls, CPU throttling), from a vendor promoting its profiler."
+  },
+  {
+   "url": "https://learn.microsoft.com/en-gb/training/modules/cmu-build-apps-cloud/6-tail-latency",
+   "title": "How to deal with tail latency",
+   "rank": 41,
+   "round": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Microsoft Learn module explaining tail latency, fan-out, sources of variability and mitigations."
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Glossary/Head_of_line_blocking",
+   "title": "Head-of-line blocking",
+   "rank": 42,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "MDN glossary on HOL blocking; accurate but short and generic."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2610.04615",
+   "title": "PonyTail: Profiling and Improving Service Tail Latency",
+   "rank": 43,
+   "round": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "arXiv abstract for PonyTail, a methodology for profiling tail service time; on topic, abstract only."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2606.00942",
+   "title": "Characterizing Metastable Faults and Failures",
+   "rank": 44,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Metastable failures paper abstract; relevant to load collapse but only tangential to the diagnostic symptom."
+  },
+  {
+   "url": "https://builder.aws.com/content/3JWBPBGTJTylB7LHAOIgsNxjvM6/the-time-retries-turned-into-a-retry-storm",
+   "title": "The Time Retries Turned Into a Retry Storm",
+   "rank": 45,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Personal retry-storm incident write-up; first-hand but focused on retries, not CPU/memory-fine slowdown."
+  },
+  {
+   "url": "https://dev.to/speed_engineer/your-retries-are-a-load-multiplier-how-a-5-second-blip-becomes-a-40-minute-outage-17p5",
+   "title": "DEV Community",
+   "rank": 46,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "DEV post on retry amplification and metastable failure; on load collapse but tangential and somewhat generic."
+  },
+  {
+   "url": "https://grpc.io/docs/guides/request-hedging",
+   "title": "Request Hedging",
+   "rank": 47,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "gRPC hedging doc; primary documentation but about a mitigation, not diagnosis."
+  },
+  {
+   "url": "https://aws.amazon.com/blogs/database/how-global-payments-inc-improved-their-tail-latency-using-request-hedging-with-amazon-dynamodb",
+   "title": "AWS Database Blog",
+   "rank": 48,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "AWS vendor case study of request hedging with DynamoDB; promotes the product, tail-latency mitigation only."
+  },
+  {
+   "url": "https://usenix.org/conference/nsdi21/presentation/primorac",
+   "title": "Mia Primorac, Oracle Labs; Katerina Argyraki and Edouard Bugnion, EPFL",
+   "rank": 49,
+   "round": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "NSDI paper abstract on hedging and congestion effects on tail latency; primary research, partly tangential."
+  },
+  {
+   "url": "https://third-bit.com/2026/06/01/nonlinearity/",
+   "title": "Queue Nonlinearity",
+   "rank": 50,
+   "round": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Queueing theory explanation showing latency blowing up near high utilization; directly explains slowness under load."
+  },
+  {
+   "url": "https://nodesource.com/blog/node-js-performance-monitoring-part-3-debugging-the-event-loop/",
+   "title": "node js performance monitoring part 3 debugging the event loop",
+   "rank": 51,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Vendor (N|Solid) blog on diagnosing Node event-loop lag; relevant to slow-under-load but Node-specific, 2017, and promotes its product."
+  },
+  {
+   "url": "https://www.uber.com/hk/en/blog/avoiding-cpu-throttling-in-a-containerized-environment/",
+   "title": "avoiding cpu throttling in a containerized environment",
+   "rank": 52,
+   "round": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Uber engineering post showing CFS quota throttling hurts P99 while CPU looks fine, with production before/after results."
+  },
+  {
+   "url": "https://danluu.com/cgroup-throttling/",
+   "title": "The container throttling problem | Patreon",
+   "rank": 53,
+   "round": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Twitter engineers explain CFS bandwidth throttling causing tail-latency collapse at ~50% CPU, with case studies."
+  },
+  {
+   "url": "https://aws.amazon.com/builders-library/using-load-shedding-to-avoid-overload",
+   "title": "using load shedding to avoid overload",
+   "rank": 54,
+   "round": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "AWS Builders' Library first-hand analysis of overload, queueing and load shedding, explaining why servers get slow under load."
+  },
+  {
+   "url": "https://www.uber.com/en-DK/blog/qalm-qos-load-management-framework",
+   "title": "qalm qos load management framework",
+   "rank": 55,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Uber QALM load-shedding post using queue latency for overload detection; relevant but focused on mitigation and self-reported 2018 tests."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://medium.com/jamf-engineering/kubernetes-java-and-gc-walks-into-a-bar-6998dd080361",
+   "reason": "Cloudflare block page from pagetext; WebFetch returned 403"
+  },
+  {
+   "url": "https://medium.com/@ivaramme/it-s-always-i-o-5002c857731d",
+   "reason": "Cloudflare block page from pagetext; WebFetch returned 403"
+  },
+  {
+   "url": "https://engineering.linkedin.com/performance/who-moved-my-99th-percentile-latency",
+   "reason": "HTTP 404 on both pagetext and WebFetch"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2312.04054",
+   "reason": "PDF text not extracted by pagetext or WebFetch"
+  },
+  {
+   "url": "https://cacm.acm.org/?p=49369",
+   "reason": "Cloudflare block page from pagetext and HTTP 403 from WebFetch"
+  }
+ ]
+}

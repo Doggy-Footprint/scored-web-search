@@ -38,38 +38,39 @@ ln -s "$(realpath scored-web-search)/skills/scored-web-search" ~/.claude/skills/
 ```
 
 - **claude.ai / mobile**: [scored-web-search.zip](https://github.com/Doggy-Footprint/scored-web-search/releases/latest/download/scored-web-search.zip)을 Settings > Customize > Skills에 업로드합니다. cloud 환경처럼 network가 제한된 곳에서는 scorer가 조회하는 `api.openalex.org`, `api.semanticscholar.org`, `api.github.com`, `hn.algolia.com`, `doi.org`를 허용해야 합니다. 막혀 있으면 skill은 점수를 매기지 않고 멈춥니다.
+- **GitHub 조회 한도**: 비인증 `api.github.com`은 시간당 60회라 GitHub repo가 많은 검색에서는 star 신호가 빠질 수 있습니다. 환경 변수 `GITHUB_TOKEN`을 설정하면 scorer가 GitHub 조회에만 그 토큰을 붙입니다(시간당 5000회). 권한 없는 토큰으로 충분합니다.
 - **호출**: "scored web search로 ~ 조사해줘"처럼 요청하고, 필요하면 mode를 함께 적습니다. 보고서의 각 주장에는 `(Nature 2025, PRIMARY 91)` 형식의 태그가 붙습니다.
 - **커스터마이징**: `policy.json`과 `modes/*.json`을 고친 뒤 `python3 scripts/check_policy.py`로 검증합니다. 한 mode의 질문에만 의미가 있는 도메인은 그 mode의 overlay(`modes/*.json`)에 등록합니다.
 
 # 평가
 
-자세한 방법론은 [`policy-eval/METHODOLOGY.md`](policy-eval/METHODOLOGY.md)에 있습니다. pilot은 mode당 4문항, 20문항입니다. 2026-10-24에 main Opus로 처음 돌렸고, 2026-10-27에 od9를 더한 21문항을 현재 skill 구성과 main Sonnet으로 다시 돌렸습니다.
+자세한 방법론은 [`policy-eval/METHODOLOGY.md`](policy-eval/METHODOLOGY.md)에 있습니다. 2026-12-01에 33문항(mode당 4문항씩 20문항, od9, non-academic·community-opinion의 out-of-sample 12문항)을 main Sonnet으로 돌렸습니다.
 
-- **방법**: policy를 모르는 blind judge가 직접 검색한 URL에 `useful` / `marginal` / `junk` 라벨을 붙이고, 이를 policy의 verdict와 비교합니다. plugin을 켠 실행과 끈 실행도 같은 질문으로 비교합니다. 보고서 자체의 정확도는 측정하지 않았습니다.
-- **Policy (2026-10-24, Opus judge 라벨)**: 통과분의 useful 비율이 전체 풀의 20%에서 51%로 올랐습니다. 대신 useful 자료의 67%가 SUPPORT 미만으로 떨어졌습니다. 이 라벨은 2026-10-27에 버렸습니다. 이후의 도메인 보강과 Sonnet 라벨 기준 재측정은 아직 하지 않았습니다.
+- **방법**: policy를 모르는 blind judge가 직접 검색한 URL마다 페이지 본문을 읽고 `useful` / `marginal` / `junk` 라벨을 붙입니다. 이 라벨을 policy의 verdict와 비교합니다. plugin을 켠 실행과 끈 실행도 같은 질문으로 비교하고, 두 실행에서 main context에 들어간 URL에도 같은 방식으로 라벨을 붙입니다. 보고서 자체의 정확도는 측정하지 않았습니다.
+- **Policy (2026-12-01, Sonnet 라벨, 라벨 1425건)**: baseline은 필터를 거치기 전, blind judge가 라벨을 붙인 전체 풀의 비율입니다. 2026-10-24 표와는 라벨 방식이 달라(그때는 40%를 검색 요약만 보고 판정) 직접 비교할 수 없습니다.
 
-  baseline은 필터를 거치기 전, blind judge가 라벨을 붙인 전체 풀의 비율입니다.
-
-  | Mode | useful: baseline → 통과분 (precision) | junk: baseline → 통과분 (filter problem) | useful 중 통과 (recall) | 판단 |
+  | Mode | useful: baseline → 통과분 (precision) | junk: baseline → 통과분 | useful 중 통과 (recall) | 판단 |
   |---|---|---|---|---|
-  | `academic` | 28% → 68% | 13% → 0% | 63% | 권장 |
-  | `news` | 21% → 52% | 16% → 5% | 42% | 작동하지만 academic보다 약함 |
-  | `official-docs` | 11% → 33% | 29% → 13% | 50% | 작동하지만 academic보다 약함 |
-  | `community-opinion` | 19% → 40% | 33% → 30% | 9% | 개선 필요 |
-  | `non-academic` | 22% → 0% | 23% → 100% (3개) | 0% | 개선 필요 |
+  | `academic` | 67% → 73% | 3% → 4% (3개) | 68% | 권장 |
+  | `official-docs` | 38% → 63% | 3% → 1% (1개) | 56% | 작동하지만 academic보다 약함 |
+  | `news` | 49% → 62% | 2% → 2% (1개) | 39% | 작동하지만 academic보다 약함 |
+  | `community-opinion` | 37% → 87% | 8% → 0% | 16% | 개선 필요: 통과분은 정확하지만 useful 대부분을 버림 |
+  | `non-academic` | 40% → 41% | 5% → 7% (2개) | 7% | 개선 필요 |
 
-- **plugin 켬 vs 끔 (2026-10-27, main Sonnet, 21문항)**: 라벨이 아직 없어 저품질 자료 유입은 재지 못했습니다. 아래는 문항당 평균입니다.
+  non-academic·community-opinion은 out-of-sample 12문항에서도 recall이 그대로 낮았습니다(useful 중 WEAK 이하로 떨어진 비율 0.92, 0.82). 2026-10-25의 도메인 등록으로는 이 손실이 줄지 않았습니다. 유용한 자료 대부분이 도메인당 한 건씩인 미등록 도메인에 있습니다.
+
+- **plugin 켬 vs 끔 (2026-12-01, main Sonnet, 33문항)**: 아래는 문항당 평균입니다(peak context는 중앙값).
 
   | | plugin 켬 | plugin 끔 |
   |---|---|---|
-  | 비용 (list price) | $0.31 | $0.20 |
-  | 턴 수 | 7.9 | 4.7 |
-  | main이 원문을 읽은 페이지 | 4.6 | 0.4 |
-  | main peak context (토큰) | 35.5k | 25.4k |
+  | 비용 (list price) | $0.32 | $0.20 |
+  | 턴 수 | 8.5 | 4.7 |
+  | main이 원문을 읽은 페이지 | 4.0 | 0.3 |
+  | main peak context (토큰) | 35.1k | 22.6k |
 
-  - plugin을 켜면 skill이 21문항 모두에서 실행됐습니다. main이 읽은 97페이지 중 94페이지가 PRIMARY 또는 judge가 USE로 판정한 SUPPORT였습니다.
-  - judge는 SUPPORT를 USE 38, SKIP 47, 판정 불가 21로 갈랐습니다.
-  - 점수 표와 subagent 답이 main context에 넣은 글자는 문항당 3.5k자입니다. 2026-10-24에는 약 20k자였습니다.
-  - scorer가 외부 조회 host에 닿지 못하면 skill은 점수 없이 읽지 않고 멈춥니다. 허용할 host를 안내하는 것도 확인했습니다.
-  - 지키지 않은 단계도 있습니다. 3문항에서 Step 2.5 judge를 건너뛰었고, academic 4문항 모두 Step 5 Verify를 subagent로 돌리지 않았습니다.
-- **한계**: 질문당 judge 1명, 실행 1회라 benchmark가 아니라 case study입니다. 2026-10-24와 2026-10-27은 main 모델과 skill 구성이 달라 직접 비교할 수 없습니다. 2026-10-24에는 Step 2.5 judge가 plugin 코드로 페이지를 받는 방식이었고, eval 환경이 그 요청을 막아 한 번도 판정하지 못했습니다.
+  - plugin을 끄면 main은 거의 페이지를 열지 않고 검색 결과 요약으로 답했습니다. 그 검색 결과로 main context에 들어온 URL은 useful 262, marginal 245, junk 27이었습니다.
+  - plugin을 켜면 skill이 33문항 모두에서 실행됐습니다. main이 읽은 132페이지는 useful 91, marginal 31, junk 0이었고(라벨 없음 10), 123페이지가 PRIMARY 또는 judge가 USE로 판정한 SUPPORT였습니다.
+  - judge는 SUPPORT를 USE 63, SKIP 43, 판정 불가 24로 갈랐습니다. USE의 useful 비율은 40/61, SKIP은 8/41입니다.
+  - 점수 표와 subagent 답이 main context에 넣은 글자는 문항당 3.2k자입니다.
+  - 지키지 않은 단계도 있습니다. 3문항에서 SUPPORT 13개가 judge 판정 없이 남았고 그중 6개를 main이 읽었습니다. academic 4문항 중 3문항은 Step 5 Verify를 돌리지 않았습니다(보고서에는 `verify-skipped`로 적었습니다).
+- **한계**: 질문당 judge 1명, 실행 1회라 benchmark가 아니라 case study입니다. 라벨러는 PDF 본문을 읽지 못해 arXiv PDF 49건을 판정하지 못했습니다.

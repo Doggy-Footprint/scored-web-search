@@ -120,12 +120,24 @@ class OfficialDomainCliTests(unittest.TestCase):
             self.assertEqual(claimed[u]["score"], base[u]["score"], u)
             self.assertNotIn("official-claimed", tags(claimed[u]), u)
 
-    def test_path_penalty_still_applies(self):
+    def test_claimed_blog_path_is_not_penalised(self):
+        """official-docs has no commentary path read since 2026-12-01: a
+        claimed host's blog scores the claimed tier's base like its docs."""
         u = "https://biomejs.dev/blog/some-post/"
         r = score_urls([u], domains=["biomejs.dev"])[u]
         self.assertEqual(r["tier"], "2")
         self.assertIn("official-claimed", tags(r))
-        self.assertIn("off-reference-path", tags(r))
+        self.assertNotIn("off-reference-path", tags(r))
+        self.assertNotIn("seo-path", tags(r))
+        self.assertEqual(r["score"], 74.0)
+        self.assertEqual(r["verdict"], "SUPPORT")
+
+    def test_stale_version_path_penalty_still_applies(self):
+        u = "https://biomejs.dev/docs/1/guides/"
+        r = score_urls([u], domains=["biomejs.dev"])[u]
+        self.assertEqual(r["tier"], "2")
+        self.assertIn("official-claimed", tags(r))
+        self.assertIn("stale-version", tags(r))
         self.assertEqual(r["score"], 74.0 - 28.0)
 
     def test_without_flag_unchanged(self):

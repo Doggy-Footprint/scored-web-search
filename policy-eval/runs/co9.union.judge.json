@@ -1,0 +1,261 @@
+{
+ "id": "co9",
+ "judged_at": "2026-12-01",
+ "question": "What is the practitioner verdict on Rust in Linux kernel development?",
+ "mode": "community-opinion",
+ "field": "opinion",
+ "judged": [
+  {
+   "url": "https://mycalcu.com/blog/is-rust-worth-learning",
+   "title": "Is Rust Worth Learning? A Programming Language Review · Cloudzy Blog",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Hosting-vendor blog review of whether Rust is worth learning; kernel mention is only a brief supporting point, not a practitioner verdict on kernel Rust."
+  },
+  {
+   "url": "https://soylentnews.org/comments.pl?noupdate=1&sid=63582&page=1&cid=1394559",
+   "title": "SoylentNews Comments",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Single SoylentNews comment page under a story excerpting Ars Technica, with Kroah-Hartman and Torvalds quotes second-hand and one lone comment."
+  },
+  {
+   "url": "https://iotdigitaltwinplm.com/rust-in-the-linux-kernel-mainstream-embedded-iot-drivers-implications-2026",
+   "title": "Rust in the Linux Kernel Goes Mainstream: What It Means for",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Referenced analysis of the Dec 2025 Rust-in-kernel decision citing LWN/LKML with maintainer quotes (Rostedt, Kroah-Hartman, Pinchart) and caveats."
+  },
+  {
+   "url": "https://refontelearning.com/blog/rust-adoption-linux-kernel-memory-safety",
+   "title": "Rust’s 2026 Adoption Surge: What It Means for Engineers",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Training-company blog on Rust adoption with kernel decision as one milestone; second-hand and career-oriented rather than practitioner verdict."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=24334731",
+   "title": "Supporting Linux kernel development in Rust",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "2020 HN thread on the initial Rust-for-Linux proposal; real practitioner comments but heavily outdated for the current verdict."
+  },
+  {
+   "url": "https://byteiota.com/linux-kernel-rust-experiment-over",
+   "title": "Linux Kernel Rust Experiment Over: Real Fight Begins",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Editorial piece on the end of the Rust experiment citing maintainer events, but with uncited stats, speculation and self-contradiction."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=37477205",
+   "title": "Ask HN: How is Rust used in the Linux kernel today?",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "2023 Ask HN with first-hand comments on how Rust is used in the kernel and maintainer resistance; dated but practitioner-informed."
+  },
+  {
+   "url": "https://lwn.net/Articles/1049831",
+   "title": "The (successful) end of the kernel Rust experiment [LWN.net]",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Brief LWN editor note that the Rust experiment is over; on topic but a one-paragraph announcement plus banter comments."
+  },
+  {
+   "url": "https://arxiv.org/html/2407.18431v2",
+   "title": "arxiv.org",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Academic literature survey of Rust in the kernel; on topic but second-hand and from 2024, not practitioner voices."
+  },
+  {
+   "url": "https://pbxscience.com/rust-is-now-a-permanent-part-of-the-linux-kernel-what-c-developers-should-know",
+   "title": "Rust Is Now a Permanent Part of the Linux Kernel: What C Developers Should Know?",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Secondary news explainer relaying the Maintainers Summit outcome and maintainer quotes; informative but second-hand."
+  },
+  {
+   "url": "https://blog.desdelinux.net/en/linux-kernel-rust-oficial-android-16-drivers-drm-debate",
+   "title": "Rust is here to stay: the experimental phase in the Linux Kernel has ended",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Secondary blog summary of the Maintainers Summit consensus with quotes from Ojeda, Airlie and Kroah-Hartman; second-hand."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=42998375",
+   "title": "Rust kernel policy",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Hacker News thread with many practitioner comments on the Rust kernel policy, giving first-hand opinion and links to the debate."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=43042022",
+   "title": "> He saw this one patch as a Trojan horse (in the original Greek sense, not in t...",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Single HN comment sub-thread on the Hellwig DMA patch dispute; on topic opinion but narrow and partisan."
+  },
+  {
+   "url": "https://dev.to/kent-tokyo/rust-in-2025-2026-from-most-loved-language-to-core-infrastructure-4l5k",
+   "title": "Rust in 2025-2026: From 'Most Loved Language' to Core Infrastructure - DEV Community",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Community blog post recapping the experimental-status removal, citing LWN; second-hand and only partly about practitioner verdict."
+  },
+  {
+   "url": "https://machaddr.substack.com/p/rust-in-the-linux-kernel-controversy",
+   "title": "Rust in the Linux Kernel: Controversy and a Safer Future",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "General personal-blog overview of the Rust kernel controversy; generic and second-hand with little new evidence."
+  },
+  {
+   "url": "https://theregister.com/software/2025/02/21/linux-royalty-backs-adoption-of-rust-for-kernel-code/1359453?td=rt-3a",
+   "title": "Linux royalty backs adoption of Rust for kernel code",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "The Register report quoting Kroah-Hartman and other maintainers directly from the LKML thread on Rust adoption."
+  },
+  {
+   "url": "https://theregister.com/software/2025/02/05/mixing-rust-and-c-in-linux-likened-to-cancer-by-maintainer/410756",
+   "title": "Mixing Rust and C in Linux likened to cancer by maintainer",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "The Register report on the Hellwig DMA dispute with direct maintainer quotes from the mailing list, showing opposing practitioner views."
+  },
+  {
+   "url": "https://itsfoss.com/news/linux-vme-user-driver-removal",
+   "title": "GKH Deleted a Driver from Linux Kernel Because AI Kept on Finding \"Bugs\" in it",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "News piece about an AI bug-report-driven driver removal; nothing on Rust practitioner verdict."
+  },
+  {
+   "url": "https://pbxscience.com/why-did-the-linux-kernel-make-rust-a-permanent-language",
+   "title": "Why Did the Linux Kernel Make Rust a Permanent Language?",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Balanced but second-hand summary of the Rust-permanent decision with unlinked sources."
+  },
+  {
+   "url": "https://lkml.iu.edu/hypermail/linux/kernel/2512.1/06411.html",
+   "title": "[PATCH] rust: conclude the Rust experiment",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Primary patch by Miguel Ojeda stating the experiment concluded at the Maintainers Summit and Rust is here to stay."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Greg_Kroah-Hartman",
+   "title": "Greg Kroah-Hartman",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Dated biography page with essentially no content on Rust in the kernel."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=43101204",
+   "title": "Greg K-H: \"Writing new code in Rust is a win for all of us\"",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Large HN thread with practitioner debate on Rust bindings policy and maintainer burden."
+  },
+  {
+   "url": "https://linux.slashdot.org/story/25/02/18/227222/linus-torvalds-would-reportedly-merge-rust-kernel-code-over-maintainer-objections",
+   "title": "Linus Torvalds Would Reportedly Merge Rust Kernel Code Over Maintainer Objections - Slashdot",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Slashdot post quoting Hellwig's dissent plus comments; useful dissent view but second-hand and superseded by Torvalds' reply."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=46213585",
+   "title": "Rust in the kernel is no longer experimental",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Large HN thread with practitioner reactions to Rust leaving experimental status."
+  },
+  {
+   "url": "https://gigazine.net/gsc_news/en/20251211-linux-kernel-rust",
+   "title": "Rust in the Linux kernel is now considered a permanent fixture, and the 'experimental' tag has been removed. - GIGAZINE",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Second-hand news summary of LWN with quotes from Hellwig and the summit outcome."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://thenewstack.io/rust-goes-mainstream-in-the-linux-kernel",
+   "reason": "Cloudflare challenge/403 on raw and WebFetch"
+  },
+  {
+   "url": "https://windowsnews.ai/article/rust-becomes-mandatory-for-some-new-linux-kernel-drivers-as-experiment-ends.438908",
+   "reason": "Managed challenge page raw; WebFetch redirected to windowsforum.com which returned 403"
+  },
+  {
+   "url": "https://canartuc.medium.com/rust-officially-mainstream-in-linux-kernel-tokyo-summit-ends-years-of-controversy-9dbabe17638f",
+   "reason": "Cloudflare challenge raw; WebFetch 403"
+  },
+  {
+   "url": "https://medium.com/@trivajay259/rust-is-now-a-first-class-language-in-the-linux-kernel-f4cb8d06624d",
+   "reason": "Cloudflare challenge in pagetext; WebFetch returned 403"
+  }
+ ]
+}

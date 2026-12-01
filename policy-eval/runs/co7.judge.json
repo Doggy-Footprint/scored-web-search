@@ -1,0 +1,551 @@
+{
+ "id": "co7",
+ "judged_at": "2026-12-01",
+ "question": "What do practitioners say about return-to-office mandates at tech companies?",
+ "mode": "community-opinion",
+ "field": "opinion",
+ "judged": [
+  {
+   "url": "https://knowledge.wharton.upenn.edu/articles/the-limits-to-hybrid-and-remote-work/",
+   "title": "the limits to hybrid and remote work",
+   "rank": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Wharton excerpt from Cappelli and Nehmeh's book analysing Silicon Valley/Google hybrid work and the case for the office; informed expert analysis though pro-office."
+  },
+  {
+   "url": "https://knowledge.wharton.upenn.edu/article/the-limits-to-hybrid-and-remote-work",
+   "title": "the limits to hybrid and remote work",
+   "rank": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Duplicate URL of the Wharton Cappelli/Nehmeh excerpt on limits of hybrid work at tech firms; expert analysis."
+  },
+  {
+   "url": "https://knowledge.wharton.upenn.edu/?p=37952",
+   "title": "knowledge.wharton.upenn.edu",
+   "rank": 3,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Same Wharton Cappelli/Nehmeh excerpt via ?p= URL; expert analysis."
+  },
+  {
+   "url": "https://www.shrm.org/resourcesandtools/hr-topics/employee-relations/pages/return-to-the-workplace-gets-mixed-reviews.aspx",
+   "title": "Return to the Workplace Gets Mixed Reviews",
+   "rank": 4,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2022 SHRM news piece with vendor-executive quotes on Tesla/Apple RTO; dated and second-hand."
+  },
+  {
+   "url": "https://www.itpro.com/business/business-strategy/the-great-rto-mandate-pushback",
+   "title": "The great RTO mandate pushback",
+   "rank": 5,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "ITPro article aggregating RTO attrition data (Pitt study, Dell, Amazon) and practitioner quotes from Stack Overflow and Twilio."
+  },
+  {
+   "url": "https://www.shrm.org/ResourcesAndTools/hr-topics/employee-relations/Pages/Return-to-the-Workplace-Gets-Mixed-Reviews.aspx",
+   "title": "Return to the Workplace Gets Mixed Reviews",
+   "rank": 6,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Duplicate of the 2022 SHRM piece on mixed reviews of return to workplace; dated and second-hand."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2505.15743v1",
+   "title": "arxiv.org",
+   "rank": 7,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Peer-reviewed-style empirical study (Smite et al.) interviewing 68 firms employing software engineers on post-pandemic work-location regulation and RTO mandates."
+  },
+  {
+   "url": "https://fortune.com/2023/03/09/return-to-office-seemed-inevitable-new-study-shows-companies-already-reversing-course-careers-remote-work-gleb-tsipursky/",
+   "title": "return to office seemed inevitable new study shows companies already reversing course careers remote work gleb tsipursky",
+   "rank": 9,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2023 Fortune commentary by a hybrid-work consultant citing surveys on companies reversing RTO; promotes his consultancy and is dated."
+  },
+  {
+   "url": "https://www.networkworld.com/article/4120692/work-from-office-mandate-expect-top-talent-turnover-culture-rot-3.html",
+   "title": "Grant Gross",
+   "rank": 11,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Network World feature quoting IT-industry practitioners and a survey on RTO effects on tech talent and collaboration."
+  },
+  {
+   "url": "https://time.com/charter/7024554/how-people-leaders-can-respond-to-amazons-return-to-office-memo",
+   "title": "Illustration by Charter · Photo by iStock Rawpixel",
+   "rank": 12,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Sponsored Charter piece by a consultancy CEO citing Gallup, PwC, Upwork data and advice on responding to Amazon's RTO; author sells related services."
+  },
+  {
+   "url": "https://executiveeducation.wharton.upenn.edu/thought-leadership/wharton-at-work/2025/03/the-high-stakes-game-of-rto-mandates/",
+   "title": "March 2025 |",
+   "rank": 13,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Wharton professors (Cameron, Bidwell, Cappelli) discuss RTO trade-offs with expert analysis, though not tech-specific."
+  },
+  {
+   "url": "https://executiveeducation.wharton.upenn.edu/thought-leadership/wharton-at-work/2025/04/high-stakes-game-of-rto-mandates-2/",
+   "title": "April 2025 |",
+   "rank": 14,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Part 2 of the Wharton expert discussion giving the case for RTO and trade-offs; informed analysis, general not tech-specific."
+  },
+  {
+   "url": "https://www.shrm.org/topics-tools/news/employee-relations/return-to-workplace-gets-mixed-reviews",
+   "title": "return to workplace gets mixed reviews",
+   "rank": 15,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2022 SHRM news piece on mixed reactions to RTO with anecdotes about Tesla and Apple; dated and thin."
+  },
+  {
+   "url": "https://www.businesstoday.in/amp/latest/trends/story/moving-back-would-destroy-my-savings-bengaluru-software-engineers-rant-amid-mandatory-return-to-office-sparks-debate-533892-2026-05-30",
+   "title": "'Moving back would destroy my savings': Bengaluru software engineer's rant amid mandatory return-to-office sparks debate",
+   "rank": 16,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "News write-up of one viral Reddit rant by a Bengaluru engineer; single anecdote."
+  },
+  {
+   "url": "https://www.businesstoday.in/latest/trends/story/moving-back-would-destroy-my-savings-bengaluru-software-engineers-rant-amid-mandatory-return-to-office-sparks-debate-533892-2026-05-30",
+   "title": "moving back would destroy my savings bengaluru software engineers rant amid mandatory return to office sparks debate 533892 2026 05 30",
+   "rank": 17,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Non-AMP duplicate of the same Business Today viral-rant story; single anecdote."
+  },
+  {
+   "url": "https://analyticsindiamag.com/global-tech/the-death-of-work-from-home-in-big-tech",
+   "title": "Article Complete",
+   "rank": 18,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Analytics India Magazine overview of Big Tech RTO mandates with a few employee comments, mostly second-hand reporting."
+  },
+  {
+   "url": "https://www.good.is/return-to-office-backfires-ex1",
+   "title": "return to office backfires ex1",
+   "rank": 20,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Good.is retelling of an anonymous Reddit story of an RTO backfiring; anecdotal, second-hand, with unrelated filler."
+  },
+  {
+   "url": "https://fortune.com/2025/09/10/bosses-using-return-to-office-mandates-to-trim-down-teams-without-needing-to-announce-layoffs/",
+   "title": "bosses using return to office mandates to trim down teams without needing to announce layoffs",
+   "rank": 21,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Fortune news piece citing Beige Book and surveys on RTO as stealth layoffs; second-hand, general not tech-specific."
+  },
+  {
+   "url": "https://www.buzzfeed.com/lily_grossinger/return-to-office-stories",
+   "title": "return to office stories",
+   "rank": 23,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "BuzzFeed roundup of community and Reddit comments on RTO; first-hand anecdotes but general, anecdotal, not tech-specific."
+  },
+  {
+   "url": "https://leaddev.com/management/how-managers-got-caught-up-in-the-rto-clash",
+   "title": "how managers got caught up in the rto clash",
+   "rank": 24,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "LeadDev article with manager and recruiter quotes on enforcing RTO at tech firms."
+  },
+  {
+   "url": "https://leaddev.com/team/why-resisting-return-office-mandates-futile",
+   "title": "why resisting return office mandates futile",
+   "rank": 25,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "LeadDev reporting with anonymous engineering managers and developers on RTO mandates in tech."
+  },
+  {
+   "url": "https://it.slashdot.org/story/25/09/09/177221/microsoft-forces-workers-back-to-the-office",
+   "title": "Forgot your password?",
+   "rank": 26,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Slashdot thread on Microsoft RTO; practitioner opinions but mostly low-substance comments."
+  },
+  {
+   "url": "https://dc.fortune.com/article/asking-employees-to-return-to-office-like-jamming-toothpaste-back-in-tube/",
+   "title": "asking employees to return to office like jamming toothpaste back in tube",
+   "rank": 28,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Fortune/HR Brew piece quoting a workplace strategist on RTO obstacles at Amazon, JPMorgan, AT&T; second-hand."
+  },
+  {
+   "url": "https://www.raconteur.net/talent-culture/software-tech-chiefs-buck-full-time-rto-mandates",
+   "title": "software tech chiefs buck full time rto mandates",
+   "rank": 29,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Raconteur article with tech hiring leaders and research on RTO brain drain among tech teams."
+  },
+  {
+   "url": "https://hn.svelte.dev/item/45184432",
+   "title": "hn.svelte.dev",
+   "rank": 30,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Hacker News thread on Microsoft RTO with developer opinions; on topic but noisy and speculative."
+  },
+  {
+   "url": "https://brianlovin.com/hn/45184432",
+   "title": "Brian Lovin",
+   "rank": 31,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread on Microsoft's RTO order with practitioner comments (backdoor layoffs, door-log enforcement) but buried in a front-page dump and unstructured."
+  },
+  {
+   "url": "https://brianlovin.com/hn/37739376",
+   "title": "Brian Lovin",
+   "rank": 32,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread on 'Return to Office Is Bullshit' with many first-hand tech practitioner comments on RTO motives and experiences."
+  },
+  {
+   "url": "https://www.aha.io/blog/the-secret-exec-battle-behind-rto-mandates",
+   "title": "The secret exec battle behind RTO mandates",
+   "rank": 34,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Opinion blog by CEO of Aha!, a fully remote company that sells software, arguing RTO is exec politics; one-sided with thin evidence."
+  },
+  {
+   "url": "https://leaddev.com/management/why-resisting-return-office-mandates-futile",
+   "title": "why resisting return office mandates futile",
+   "rank": 35,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "LeadDev article with anonymous engineering managers' first-hand accounts of enforcing RTO mandates at tech companies."
+  },
+  {
+   "url": "https://tech.slashdot.org/story/26/01/24/2146216/",
+   "title": "Forgot your password?",
+   "rank": 36,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Slashdot summary of a CIO magazine piece with expert quotes on RTO turnover; second-hand, one source (Metaintro stat from a vendor)."
+  },
+  {
+   "url": "https://www.teamblind.com/post/rto-mandate-silent-layoffs-maybe-hasqkgck",
+   "title": "rto mandate silent layoffs maybe hasqkgck",
+   "rank": 37,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Anonymous Blind thread on an RTO mandate as silent layoffs; genuine practitioner opinion but a non-tech agency and anecdotal speculation."
+  },
+  {
+   "url": "https://tech.slashdot.org/story/24/10/27/2317213",
+   "title": "There's a Big Problem with Return-to-Office Mandates: Enforcing Them (yahoo.com) 185",
+   "rank": 38,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Slashdot summary of LA Times/CBRE enforcement data plus comments; data is general not tech-specific, comments mixed."
+  },
+  {
+   "url": "https://ca.news.yahoo.com/forced-return-office-definition-insanity-130000517.html",
+   "title": "The forced return to the office is the definition of insanity. Why are employers still requiring it? | Opinion",
+   "rank": 41,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Second-hand opinion column by a consultant citing productivity stats, not tech practitioner voices; one-sided."
+  },
+  {
+   "url": "https://fortune.com/2023/06/26/forced-return-to-office-is-the-definition-of-insanity-remote-hybrid-work-careers-gleb-tsipursky/amp/",
+   "title": "fortune.com",
+   "rank": 42,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Same Tsipursky opinion piece on Fortune; secondhand statistics, no tech-practitioner testimony."
+  },
+  {
+   "url": "https://www.shrm.org/mena/executive-network/insights/ceos-want-employees-back-office",
+   "title": "ceos want employees back office",
+   "rank": 43,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "SHRM article on executives' reasons for RTO with some HR/CEO quotes; relevant but not tech-practitioner and dated 2023."
+  },
+  {
+   "url": "https://www.shrm.org/in/executive-network/insights/ceos-want-employees-back-office",
+   "title": "ceos want employees back office",
+   "rank": 44,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Regional mirror of the same SHRM article on CEOs' RTO complaints; duplicate content."
+  },
+  {
+   "url": "https://www.shrm.org/executive-network/insights/ceos-want-employees-back-office",
+   "title": "ceos want employees back office",
+   "rank": 45,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Same SHRM article on CEOs' RTO motives; duplicate content."
+  },
+  {
+   "url": "https://www.shrm.org/mena/topics-tools/news/employee-relations/ask-johnny-if-hybrid-work-works-why-return-to-office",
+   "title": "ask johnny if hybrid work works why return to office",
+   "rank": 46,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "SHRM CEO advice-column answer about RTO motives; short, generic management viewpoint."
+  },
+  {
+   "url": "https://www.aol.com/articles/opinion-return-office-trend-backfires-130000002.html",
+   "title": "Opinion - The return-to-the-office trend backfires",
+   "rank": 47,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Opinion column citing BLS and Flex Index data against RTO; secondhand aggregation by an advocate."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2510.05878v1",
+   "title": "arxiv.org",
+   "rank": 49,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Empirical Ericsson HR-data study of resignations and remote onboarding with exit-survey evidence bearing on RTO mandates in a tech firm."
+  },
+  {
+   "url": "https://time.com/charter/6979671/the-unexpected-impact-of-rto-mandates-on-senior-workers",
+   "title": "Art: Charter",
+   "rank": 51,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "TIME summary of the Chicago/Michigan study on senior attrition after RTO mandates; research-based but second-hand, not practitioner voices."
+  },
+  {
+   "url": "https://it.slashdot.org/story/24/05/14/0313258/ordered-back-to-the-office-top-tech-talent-left-instead-study-finds",
+   "title": "Follow Slashdot blog updates by subscribing to our blog RSS feed",
+   "rank": 52,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Slashdot post quoting a WaPo report on the same study, with a reader comment thread; some practitioner opinion but mostly second-hand and noisy.",
+   "truncated": true
+  },
+  {
+   "url": "https://www.theregister.com/2024/05/16/hr_say_biz_leaders_scared_rto",
+   "title": "hr say biz leaders scared rto",
+   "rank": 53,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Register report on Gartner surveys of RTO attrition intent; survey data second-hand, little direct practitioner testimony."
+  },
+  {
+   "url": "https://www.dice.com/career-advice/blind-survey-amazon-employees-arent-happy-about-return-to-office",
+   "title": "Main image of article Blind Survey: Amazon Employees Aren't Happy About Return to Office",
+   "rank": 55,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short Dice write-up of a Blind poll of 2,585 Amazon employees with a few anonymous quotes; relevant but thin and second-hand."
+  },
+  {
+   "url": "https://www.hrdive.com/news/amazon-employees-return-to-office/728402/",
+   "title": "www.hrdive.com",
+   "rank": 56,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "HR Dive news piece on Amazon employee reaction to the 5-day mandate, citing Blind survey; second-hand news summary."
+  },
+  {
+   "url": "https://www.hrdive.com/news/amazon-return-to-office/728402/",
+   "title": "www.hrdive.com",
+   "rank": 57,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Duplicate URL of the same HR Dive article on Amazon employees' reaction to RTO; thin news summary."
+  },
+  {
+   "url": "https://www.teamblind.com/search/rto",
+   "title": "www.teamblind.com",
+   "rank": 58,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Blind search-results page listing RTO post snippets; on topic anonymous sentiment but only teasers and a mix of jokes and news, with ads."
+  },
+  {
+   "url": "https://www.teamblind.com/post/meta-rto-0g66vtyj",
+   "title": "meta rto 0g66vtyj",
+   "rank": 59,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Blind thread (2023) with substantial practitioner comments on Meta's RTO mandate, covering motives, productivity and remote pay; informal and anonymous but first-hand."
+  },
+  {
+   "url": "https://www.teamblind.com/post/Apple-RTO-Q0dEc7Us",
+   "title": "Apple RTO Q0dEc7Us",
+   "rank": 60,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Blind thread (2022) on Apple RTO with first-hand but mostly speculative, low-substance comments and ads."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://www.mckinsey.com/mx/our-insights/returning-to-the-office-focus-more-on-practices-and-less-on-the-policy",
+   "reason": "pagetext returned empty and WebFetch timed out (McKinsey)"
+  },
+  {
+   "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/returning-to-the-office-focus-more-on-practices-and-less-on-the-policy",
+   "reason": "pagetext returned empty and WebFetch timed out (McKinsey)"
+  },
+  {
+   "url": "https://www.fastcompany.com/91418980/rto-mandates-backfire?leadId=10182423",
+   "reason": "pagetext returned only a JS/ad-blocker wall and WebFetch returned HTTP 403."
+  },
+  {
+   "url": "https://www.fastcompany.com/91418980/rto-mandates-backfire",
+   "reason": "Page text blocked (JS/ad-blocker wall); WebFetch returned 403."
+  },
+  {
+   "url": "https://askamanager.org/2023/01/are-more-companies-bringing-people-back-to-the-office.html",
+   "reason": "Cloudflare challenge page; WebFetch returned 403."
+  },
+  {
+   "url": "https://dev.to/johalputt/hot-take-remote-work-is-dying-use-rto-with-google-and-meta-instead-3oeo",
+   "reason": "dev.to returns 404 on both pagetext and WebFetch"
+  },
+  {
+   "url": "https://hachyderm.io/tags/RTO",
+   "reason": "hachyderm tag page empty via pagetext; WebFetch socket hang up"
+  },
+  {
+   "url": "https://metafilter.com/202598",
+   "reason": "metafilter Cloudflare block via pagetext; WebFetch 403"
+  },
+  {
+   "url": "https://psychologytoday.com/gb/blog/intentional-insights/202307/the-insanity-of-forcing-employees-back-to-the-office",
+   "reason": "Psychology Today returned maintenance/Anubis bot-check page via both pagetext and WebFetch."
+  },
+  {
+   "url": "https://www.computerworld.com/article/2099785/strict-return-to-work-policies-may-be-driving-tech-workers-away.html/amp/",
+   "reason": "Computerworld URL returns 404 page not found."
+  },
+  {
+   "url": "https://www.inc.com/bruce-crumley/amazon-employees-fume-at-five-day-rto-rule-anonymously.html",
+   "reason": "pagetext returned only an ad-blocker/JS wall and WebFetch got HTTP 403"
+  }
+ ]
+}

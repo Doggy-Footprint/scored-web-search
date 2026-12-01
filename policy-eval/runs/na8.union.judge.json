@@ -1,0 +1,207 @@
+{
+ "id": "na8",
+ "judged_at": "2026-12-01",
+ "question": "How do teams evaluate and monitor LLM agents once they are running in production?",
+ "mode": "non-academic",
+ "field": "ai",
+ "judged": [
+  {
+   "url": "https://app-lab.ai/blog/ai-agent-observability",
+   "title": "AI Agent Observability in 2026: Tracing, Evaluation, and Production Monitoring",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Vendor-adjacent blog summarizing agent observability concepts and tools with second-hand stats."
+  },
+  {
+   "url": "https://kovrr.com/blog-post/monitoring-ai-agent-behavior-in-production",
+   "title": "Monitoring AI Agent Behavior in Production",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Security-vendor blog on agent monitoring and governance; reasonable framing but promotional and thin on evidence."
+  },
+  {
+   "url": "https://arxiv.org/html/2411.15594",
+   "title": "A Survey on LLM-as-a-Judge",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Academic survey of LLM-as-a-judge; relevant to eval methods but not about production agent monitoring."
+  },
+  {
+   "url": "https://langchain.com/langsmith/observability",
+   "title": "LangSmith: Agent & LLM Observability Platform",
+   "judgment": "junk",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "LangSmith product marketing page with little substantive evidence."
+  },
+  {
+   "url": "https://langchain.com/resources/agent-evals",
+   "title": "Evaluating AI Agents at the Run, Trace, and Thread Level",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "LangChain article on run/trace/thread-level agent evaluation citing a survey on observability and eval adoption; vendor but substantive."
+  },
+  {
+   "url": "https://arxiv.org/html/2601.14691",
+   "title": "Gaming the Judge: Unfaithful Chain-of-Thought Can Undermine Agent Evaluation",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Paper showing LLM judges for agents can be gamed via CoT manipulation; relevant caveat for evaluation but not production monitoring."
+  },
+  {
+   "url": "https://arxiv.org/html/2611.23293",
+   "title": "Monitoring Machine Learning Systems in Production: A Multivocal Literature Review",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Multivocal literature review of 94 sources on production ML monitoring; broad but directly relevant evidence."
+  },
+  {
+   "url": "https://openobserve.ai/llm-observability",
+   "title": "LLM Observability Platform",
+   "judgment": "junk",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "OpenObserve product landing page with definitions and demo UI, mostly marketing."
+  },
+  {
+   "url": "https://langchain.com/resources/agent-observability",
+   "title": "AI Agent Observability: Tracing, Testing, and Improving Agents",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "LangChain explainer on agent observability workflows; on topic practical guidance but vendor-promotional."
+  },
+  {
+   "url": "https://arxiv.org/html/2605.01604",
+   "title": "Evaluating Agentic AI in the Wild: Failure Modes, Drift Patterns, and a Production Evaluation Framework",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Paper on production agentic failure modes, drift, and a production evaluation framework with reference implementation."
+  },
+  {
+   "url": "https://openobserve.ai/blog/llm-monitoring-best-practices",
+   "title": "LLM Monitoring in 2026: Best Practices and Tools",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Vendor blog with generic LLM monitoring best-practice list promoting OpenObserve."
+  },
+  {
+   "url": "https://arthur.ai/column/evaluating-ai-agents-in-production",
+   "title": "Evaluating AI Agents in Production: Best Practices",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Vendor guide but gives concrete production agent evaluation practices from deployments (trajectory evals, guardrails, human review)."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2308.11432",
+   "title": "A Survey on Large Language Model based Autonomous Agents",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "General survey of LLM-based agents; evaluation section is academic, not about production monitoring."
+  },
+  {
+   "url": "https://humaineeti.ai/resources/agent-eval-drift-hallucination",
+   "title": "AI Agent Evaluation: Drift & Hallucination Guide (2026)",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Consultancy article on drift and continuous evaluation; sensible but generic and promotional."
+  },
+  {
+   "url": "https://dev.to/shubhampalriwala/ai-agent-monitoring-how-to-catch-bad-answers-in-production-34gk",
+   "title": "AI Agent Monitoring: How to Catch Bad Answers in Production - DEV Community",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Listicle that pushes Agnost AI; some sound monitoring advice but vendor-driven."
+  },
+  {
+   "url": "https://toloka.ai/blog/ai-agent-evaluation-benchmarks-frameworks",
+   "title": "AI agent evaluation: Frameworks, metrics, and benchmarks for production deployment",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Long vendor blog on agent evaluation frameworks and metrics, with data-product promotion."
+  },
+  {
+   "url": "https://arxiv.org/html/2609.33955",
+   "title": "Designing Reliable LLM-as-a-Judge Measurement Systems for Multi-Turn Business Agents",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Meta-authored paper on maintained LLM-judge measurement systems for production multi-turn agents."
+  },
+  {
+   "url": "https://dev.to/aiarch_wibo/llm-observability-tracing-monitoring-and-debugging-agents-in-production-3jn8",
+   "title": "LLM observability: tracing, monitoring, and debugging agents in production - DEV Community",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Explainer on LLM observability and tracing; helpful basics but generic and tied to an AI quality stack pitch."
+  },
+  {
+   "url": "https://langchain.com/resources/llm-observability-tools",
+   "title": "9 Best LLM Observability Tools for Production AI Agents",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "LangChain's comparison of observability tools that favours its own LangSmith."
+  },
+  {
+   "url": "https://arxiv.org/html/2606.14589",
+   "title": "When Errors Become Narratives: A Longitudinal Taxonomy of Silent Failures in a Production LLM Agent Runtime",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Empirical paper with 22 postmortems from a production agent runtime, covering how failures were (not) detected by tests, health checks and governance audits, directly relevant to production monitoring."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://arxiv.org/html/2511.19933",
+   "reason": "pagetext returned 'No HTML' page and WebFetch returned HTTP 404."
+  }
+ ]
+}

@@ -1,0 +1,344 @@
+{
+ "id": "na5",
+ "judged_at": "2026-12-01",
+ "question": "What techniques reduce LLM inference cost in production serving?",
+ "mode": "non-academic",
+ "field": "ai",
+ "judged": [
+  {
+   "url": "https://chanholee.com/en/blog/pagedattention",
+   "title": "[Paper Review] Efficient Memory Management for Large Language Model Serving with PagedAttention",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Detailed review of the PagedAttention/vLLM paper with reported 2-4x throughput gains from KV-cache memory management."
+  },
+  {
+   "url": "https://shashbhaskar.substack.com/p/what-is-paged-attention-virtual-memory",
+   "title": "What is paged attention? Virtual memory for the KV cache",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Clear technical explanation of paged attention and measured KV cache waste, a key serving-cost technique."
+  },
+  {
+   "url": "https://runpod.io/blog/llm-inference-optimization-techniques-reduce-latency-cost",
+   "title": "How to Cut LLM Inference Latency and Cost",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Practical guide on quantization, vLLM/SGLang and speculative decoding for cost, from a GPU cloud vendor promoting its platform."
+  },
+  {
+   "url": "https://arxiv.org/html/2509.08867",
+   "title": "Benchmarking Energy Efficiency of Large Language Models Using vLLM",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Paper on energy-efficiency benchmarking with vLLM; related to serving cost but not about cost-reduction techniques."
+  },
+  {
+   "url": "https://arxiv.org/html/2503.08311",
+   "title": "Mind the Memory Gap: Unveiling GPU Bottlenecks in Large-Batch LLM Inference",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Research paper showing large-batch inference is memory-bound and proposing batch config advisor and replication to improve GPU utilization."
+  },
+  {
+   "url": "https://myengineeringpath.dev/genai-engineer/inference-optimization",
+   "title": "LLM Inference Optimization — Quantization, Distillation & Speed (2026)",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Guide ranking quantization, KV cache, speculative decoding, batching and distillation with benchmarks and savings estimates."
+  },
+  {
+   "url": "https://coddykit.com/pages/blog-detail?id=512858&slug=speculative-decoding-accelerating-llm-inference-by-2-3x-without-quality-loss",
+   "title": "Speculative Decoding: Accelerating LLM Inference by 2-3x Without Quality Loss",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short tutorial on speculative decoding; covers only one technique, thin and with promo banners."
+  },
+  {
+   "url": "https://cs.princeton.edu/~ravian/COS597_F24/papers/vllm.pdf",
+   "title": "www.cs.princeton.edu",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "The vLLM PagedAttention paper itself, giving primary evidence on KV-cache memory management and 2-4x throughput."
+  },
+  {
+   "url": "https://yotec.net/llm-inference-optimization-enterprise",
+   "title": "LLM Inference Optimization: Cut Enterprise AI Costs in 2026",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Consultancy blog with generic list of inference cost levers, ending in a sales pitch; thin and no data."
+  },
+  {
+   "url": "https://vibeengines.com/paper/vllm-pagedattention",
+   "title": "PagedAttention (vLLM), Explained — Paging the KV Cache",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Detailed interactive explainer of PagedAttention with mechanism and trade-offs, second-hand but substantive."
+  },
+  {
+   "url": "https://arxiv.org/html/2507.06608",
+   "title": "Nexus:Proactive Intra-GPU Disaggregation of Prefill and Decode in LLM Serving",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "arXiv paper on intra-GPU prefill/decode disaggregation with evaluation, relevant to serving efficiency."
+  },
+  {
+   "url": "https://usenix.org/system/files/osdi24-zhong-yinmin.pdf",
+   "title": "This paper is included in the Proceedings of the 18th USENIX Symposium on",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "The DistServe OSDI paper, primary evidence on prefill/decode disaggregation for goodput-per-cost."
+  },
+  {
+   "url": "https://arxiv.org/html/2410.04466",
+   "title": "Large Language Model Inference Acceleration: A Comprehensive Hardware Perspective",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Comprehensive survey of LLM inference acceleration from a hardware perspective, with cost-relevant analysis."
+  },
+  {
+   "url": "https://awesome.papernotes.org/en/era5_genai_explosion/2023_vllm",
+   "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention - Awesome AI Papers",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Second-hand commentary and summary of the vLLM paper; informative but derivative."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/PagedAttention",
+   "title": "PagedAttention",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Wikipedia Transformer article (redirect from PagedAttention) with only a brief mention of PagedAttention; tangential."
+  },
+  {
+   "url": "https://dev.to/vsbd_vlad/llm-inference-optimization-the-line-item-that-decides-if-your-ai-ships-57b5",
+   "title": "\"LLM Inference Optimization: The Line Item That Decides If Your AI Ships\" - DEV Community",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short blog listing common levers (KV cache, batching, quantization) with unsourced figures; thin."
+  },
+  {
+   "url": "https://arxiv.org/html/2508.08192",
+   "title": "Efficient Speculative Decoding for Llama at Scale: Challenges and Solutions",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Meta's paper on production-scale speculative decoding for Llama with measured speedups."
+  },
+  {
+   "url": "https://mosthumble.github.io/posts/Speculative-Decoding-Making-Language-Models-Generate-Faster-Without-Losing-Their-Minds",
+   "title": "Speculative Decoding - Making Language Models Generate Faster Without Losing Their Minds",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Personal blog explainer of speculative decoding; correct but second-hand and covers one technique."
+  },
+  {
+   "url": "https://arxiv.org/html/2411.05276",
+   "title": "GPT Semantic Cache: Reducing LLM Costs and Latency via Semantic Embedding Caching",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Paper with experiments on semantic caching reducing API calls up to 68.8%; direct cost-reduction evidence.",
+   "truncated": true
+  },
+  {
+   "url": "https://arxiv.org/html/2506.02634",
+   "title": "KVCache Cache in the Wild: Characterizing and Optimizing KVCache Cache at a Large Cloud Provider",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Paper characterizing KV cache workloads at Alibaba cloud with eviction-policy optimizations; production serving evidence.",
+   "truncated": true
+  },
+  {
+   "url": "https://arxiv.org/html/2406.14066",
+   "title": "TurboSpec: Closed-loop Speculation Control System for Optimizing LLM Serving Goodput",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Paper from Berkeley et al. on adaptive speculative decoding for serving goodput; primary research.",
+   "truncated": true
+  },
+  {
+   "url": "https://introl.com/blog/speculative-decoding-llm-inference-speedup-guide-2025",
+   "title": "Speculative Decoding: Achieving 2-3x LLM Inference Speedup",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "GPU infrastructure vendor blog summarizing speculative decoding with citations; useful overview but second-hand and promotional site.",
+   "truncated": true
+  },
+  {
+   "url": "https://arxiv.org/html/2401.09670",
+   "title": "DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "DistServe paper on prefill/decode disaggregation improving goodput; primary evidence for serving cost.",
+   "truncated": true
+  },
+  {
+   "url": "https://gingerlabs.ai/blog/pagedattention-vllm-throughput",
+   "title": "PagedAttention in vLLM: 14× Throughput with KV Caching",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Explainer on PagedAttention/vLLM from an AI agency blog with demo CTAs; second-hand figures, single technique.",
+   "truncated": true
+  },
+  {
+   "url": "https://arxiv.org/html/2405.04437v2",
+   "title": "vAttention: Dynamic Memory Management",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Microsoft Research paper on vAttention KV-cache memory management improving throughput; primary research.",
+   "truncated": true
+  },
+  {
+   "url": "https://llm-academy.dev/speculative-decoding",
+   "title": "Speculative Decoding - Draft & Verify for 2-3× Faster Inference",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Educational explainer of speculative decoding with mechanism detail; second-hand, one technique."
+  },
+  {
+   "url": "https://machinelearningatscale.com/blog/llm-inference-cost-optimization",
+   "title": "LLM Inference Optimization: A Playbook for Cutting Cost and Latency",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Practitioner playbook by a Google ML engineer ranking serving levers (batching, right-sizing, quantization) with rationale."
+  },
+  {
+   "url": "https://arxiv.org/html/2408.01050",
+   "title": "The Impact of Hyperparameters on Large Language Model Inference Performance: An Evaluation of vLLM and HuggingFace Pipelines",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Empirical vLLM vs HF hyperparameter throughput study; real data but narrow, about tuning rather than cost techniques."
+  },
+  {
+   "url": "https://arxiv.org/html/2603.12465",
+   "title": "TaxBreak: Unmasking the Hidden Costs of LLM Inference Through Overhead Decomposition",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "CMU paper on host-side overhead decomposition in inference; tangential to cost-reduction techniques."
+  },
+  {
+   "url": "https://aitechconnect.in/tips/speculative-decoding-faster-llm-inference-2026",
+   "title": "Speculative Decoding: Faster LLM Inference Without Quality Loss",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Detailed guide to speculative decoding with batch-size tradeoffs and engine support; on topic, though promotes the site's builder profiles."
+  },
+  {
+   "url": "https://arxiv.org/html/2607.02525",
+   "title": "PEEK: Predictive Queue-Informed KV Cache Management for LLM Serving",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Research paper with measured gains for queue-aware KV cache scheduling on vLLM/SGLang; relevant serving technique."
+  },
+  {
+   "url": "https://emergentmind.com/papers/2309.06180",
+   "title": "Efficient Memory Management for LLM Serving",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Aggregator summary of the PagedAttention/vLLM paper with abstract; second-hand but conveys a key technique."
+  },
+  {
+   "url": "https://belsoftsolutions.com/blog/llm-inference-optimization-production-2026",
+   "title": "How Do You Optimize LLM Inference Costs in Production?",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Consultancy blog covering quantization, batching, speculative decoding with broad claims; ends in a sales pitch."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://medium.com/ai-science/speculative-decoding-make-llm-inference-faster-c004501af120",
+   "reason": "Cloudflare challenge in pagetext and HTTP 403 from WebFetch"
+  },
+  {
+   "url": "https://medium.com/@rjekstein/speculative-decoding-accelerating-llm-inference-without-quality-degradation-0233510794e1",
+   "reason": "Cloudflare challenge in pagetext and HTTP 403 from WebFetch"
+  },
+  {
+   "url": "https://machinelearningmastery.com/the-machine-learning-practitioners-guide-to-speculative-decoding",
+   "reason": "Cloudflare challenge in pagetext and HTTP 403 from WebFetch"
+  },
+  {
+   "url": "https://medium.com/@izzetcansorna/pagedattention-and-vllm-virtual-memory-for-the-kv-cache-d834632f9dc9",
+   "reason": "Cloudflare challenge page in pagetext; WebFetch returned HTTP 403"
+  }
+ ]
+}

@@ -2,7 +2,7 @@
 
 Written from the spec, not from file contents. Covered:
 
-1. policy-eval/make_cases.py generates 21 arms cases, each with execution model claude-sonnet-5-5 and
+1. policy-eval/make_cases.py generates 33 arms cases (20 pilot + od9 + 12 out-of-sample na/co), each with execution model claude-sonnet-5-5 and
    no mention of claude-opus-5-5; the checked-in policy-eval/arms/*/case.yaml are byte-identical to a
    fresh generation (made in a temp mirror, never in the repo).
 2. Every policy-eval/probe/*/case.yaml has execution model claude-sonnet-5-5 (prompts may still name
@@ -26,6 +26,9 @@ import _pathsetup  # noqa: F401
 ROOT = _pathsetup.ROOT
 PE = os.path.join(ROOT, "policy-eval")
 NEW, OLD = "claude-sonnet-5-5", "claude-opus-5-5"
+PILOT_IDS = ["%s%d" % (m, n) for m in ("ac", "na", "co", "nw", "od") for n in (1, 2, 3, 6)]
+EXTRA_IDS = ["od9"] + ["%s%d" % (m, n) for m in ("na", "co") for n in (4, 5, 7, 8, 9, 10)]
+CASE_IDS = PILOT_IDS + EXTRA_IDS
 
 
 def read(path):
@@ -56,9 +59,9 @@ class TestArmsCases(unittest.TestCase):
     def tearDownClass(cls):
         shutil.rmtree(cls.tmp, ignore_errors=True)
 
-    def test_generation_ok_and_21_cases(self):
+    def test_generation_ok_and_33_cases(self):
         self.assertEqual(self.proc.returncode, 0, self.proc.stderr)
-        self.assertEqual(len(os.listdir(self.gen)), 21)
+        self.assertEqual(sorted(os.listdir(self.gen)), sorted(CASE_IDS))
 
     def test_generated_model_is_sonnet_only(self):
         for cid in sorted(os.listdir(self.gen)):

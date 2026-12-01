@@ -2,10 +2,12 @@
 
 from __future__ import annotations
 
+import functools
+import re
 import urllib.parse
 from datetime import datetime, timezone
 
-__all__ = ["now_year_frac", "age_years", "date_age_years", "norm_host", "host_path", "host_matches", "human"]
+__all__ = ["now_year_frac", "age_years", "date_age_years", "norm_host", "host_path", "host_matches", "wildcard_regex", "human"]
 
 
 def now_year_frac() -> float:
@@ -65,6 +67,21 @@ def host_path(url: str) -> str:
 def host_matches(host: str, pattern: str) -> bool:
     """A pattern matches a host itself or any of its subdomains."""
     return host == pattern or host.endswith("." + pattern)
+
+
+@functools.lru_cache(maxsize=None)
+def wildcard_regex(pattern: str):
+    """Compile a tier pattern holding `*`, where each `*` stands for one or more
+    whole host labels or path segments. Anchoring mirrors the literal rules in
+    match_tier, so a pattern without `*` would match exactly the same URLs."""
+    host, sep, path = pattern.partition("/")
+    host_rx = r"\.".join(r"[^./]+(?:\.[^./]+)*" if lb == "*" else re.escape(lb)
+                         for lb in host.split("."))
+    if not sep:
+        return re.compile(r"(?:.+\.)?" + host_rx + r"\Z")
+    path_rx = "/".join(r"[^/]+(?:/[^/]+)*" if seg == "*" else re.escape(seg)
+                       for seg in path.split("/"))
+    return re.compile(r"(?:^|/)" + host_rx + "/" + path_rx)
 
 
 def human(n) -> str:

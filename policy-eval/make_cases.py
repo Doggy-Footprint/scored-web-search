@@ -10,8 +10,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 PILOT_ORDINALS = (1, 2, 3, 6)
-# Run beside the pilot set: od9 tests an unregistered official docs host (pending evals E1).
-EXTRA_IDS = ("od9",)
+# Run beside the pilot set: od9 tests an unregistered official docs host (pending evals E1); the na/co questions
+# outside the pilot measure the 2026-10-25 domain registrations out of sample (pending evals E2).
+EXTRA_IDS = ("od9",) + tuple(f"{m}{n}" for m in ("na", "co") for n in (4, 5, 7, 8, 9, 10))
 
 CASE = """schema_version: "1.1"
 name: {id}

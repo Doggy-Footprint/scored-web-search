@@ -1,0 +1,539 @@
+{
+ "id": "na9",
+ "judged_at": "2026-12-01",
+ "question": "How well does server-side WebAssembly hold up for teams that actually shipped it?",
+ "mode": "non-academic",
+ "field": "cs",
+ "judged": [
+  {
+   "url": "https://blog.arcjet.com/lessons-from-running-webassembly-in-production-with-go-wazero/",
+   "title": "lessons from running webassembly in production with go wazero",
+   "rank": 1,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Arcjet engineers' first-hand production lessons running Wasm under Go/Wazero (startup, Wizer, profiling difficulty); vendor sells a product built on it."
+  },
+  {
+   "url": "https://dev.to/pyhelp__5e8fe4425516/why-our-webassembly-powered-nodejs-api-was-faster-but-still-failed-in-production-5go5",
+   "title": "DEV Community",
+   "rank": 4,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-person-style post on Wasm Node API issues (memory leaks, observability, cold starts) but generic with toy code and few concrete numbers."
+  },
+  {
+   "url": "https://www.manning.com/preview/server-side-webassembly/chapter-1",
+   "title": "chapter 1",
+   "rank": 5,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Publisher book chapter page, mostly table of contents and promo with little evidence on shipped experience."
+  },
+  {
+   "url": "https://dev.to/fermyon/you-are-already-using-wasm-in-production-92k",
+   "title": "DEV Community",
+   "rank": 7,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Fermyon CEO's advocacy post claiming Wasm is in production, with vendor adoption anecdotes but no hard data."
+  },
+  {
+   "url": "https://www.cncf.io/online-programs/cloud-native-live-from-inner-loop-development-to-kubernetes-with-spinkube/",
+   "title": "cloud native live from inner loop development to kubernetes with spinkube",
+   "rank": 9,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short CNCF webinar abstract by Fermyon on SpinKube; no substantive evidence."
+  },
+  {
+   "url": "https://livebook.manning.com/book/server-side-webassembly/preface",
+   "title": "livebook.manning.com",
+   "rank": 10,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Book preface by author with Wasm background; context only, no production evidence."
+  },
+  {
+   "url": "https://www.amplifypartners.com/blog-posts/how-webassembly-gets-used-the-18-most-exciting-startups-building-with-wasm",
+   "title": "how webassembly gets used the 18 most exciting startups building with wasm",
+   "rank": 11,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Survey of 18 startups on how and why they use Wasm in production, first-hand answers plus challenges, though 2022 and mixed client/server."
+  },
+  {
+   "url": "https://www.manning.com/preview/server-side-webassembly/chapter-6",
+   "title": "chapter 6",
+   "rank": 12,
+   "judgment": "junk",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Manning book catalog page with table of contents and subscription marketing, no substantive evidence."
+  },
+  {
+   "url": "https://f5.com/company/blog/is-webassembly-viable-outside-the-browser",
+   "title": "BLOG | OFFICE OF THE CTO",
+   "rank": 13,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "F5 blog arguing Wasm is viable outside browser; explanatory and opinionated, no shipped-team experience."
+  },
+  {
+   "url": "https://app.daily.dev/posts/you-are-already-using-wasm-in-production-nrt2cg5xk",
+   "title": "you are already using wasm in production nrt2cg5xk",
+   "rank": 14,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "daily.dev stub summarizing a Fermyon post that cites platforms as production proof, with no data; Fermyon sells Wasm platform."
+  },
+  {
+   "url": "https://www.infoq.com/articles/server-side-wasm-second-state",
+   "title": "server side wasm second state",
+   "rank": 15,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2020 InfoQ Q&A with Second State CEO about their runtime; dated and vendor perspective."
+  },
+  {
+   "url": "https://www.techtarget.com/news/Server-side-WebAssembly-prepares-for-takeoff-in-2023/860658/",
+   "title": "www.techtarget.com",
+   "rank": 16,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2022 TechTarget news with Adobe and BMW engineers on early server-side Wasm adoption; paywall tail but body present, somewhat dated."
+  },
+  {
+   "url": "https://dev.to/shubham_shaw_63d2b4bec156/exploring-webassembly-on-the-server-beyond-the-browser-sandbox-382i",
+   "title": "DEV Community",
+   "rank": 17,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Personal dev.to post on experiments with server-side Wasm, notes debugging and ecosystem gaps but not a shipped team."
+  },
+  {
+   "url": "https://www.techtarget.com/news/Server-side-Wasm-to-do-list-lengthens-for-2024/859400/",
+   "title": "www.techtarget.com",
+   "rank": 18,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Dec 2023 TechTarget news with maintainers on unmet production hurdles of server-side Wasm."
+  },
+  {
+   "url": "https://www.techtarget.com/it-infrastructure/news/366551352/Server-side-WebAssembly-takes-shape-but-faces-challenges",
+   "title": "Getty Images",
+   "rank": 19,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Sept 2023 TechTarget news on WASI roadmap and challenges for production readiness, includes early adopters."
+  },
+  {
+   "url": "https://techtarget.com/searchitoperations/news/366551352/Server-side-WebAssembly-takes-shape-but-faces-challenges",
+   "title": "Server-side WebAssembly takes shape, but faces challenges",
+   "rank": 20,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Duplicate-content TechTarget article on server-side Wasm challenges and early adopters."
+  },
+  {
+   "url": "https://www.techtarget.com/searchITOperations/news/366551352/Server-side-WebAssembly-takes-shape-but-faces-challenges",
+   "title": "Getty Images",
+   "rank": 21,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Sept 2023 news piece on WASI roadmap and challenges; dated and mostly roadmap talk, little on shipped teams."
+  },
+  {
+   "url": "https://www.usenix.org/system/files/nsdi26-baqershahi.pdf",
+   "title": "nsdi26 baqershahi",
+   "rank": 22,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "NSDI 2026 research paper on Wasm in serverless (Wasabi); rigorous but about a prototype's density, not teams' shipping experience."
+  },
+  {
+   "url": "https://s3.amazonaws.com/samples.leanpub.com/webassemblysysteminterfacewasi-sample.pdf",
+   "title": "webassemblysysteminterfacewasi sample",
+   "rank": 23,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Image-only sample of a self-published WASI book; tutorial material, little evidence on production outcomes."
+  },
+  {
+   "url": "https://leanpub.com/webassemblysysteminterfacewasi",
+   "title": "Leanpub Header",
+   "rank": 24,
+   "judgment": "junk",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Leanpub sales page for a WASI book; marketing with no substantive evidence."
+  },
+  {
+   "url": "https://www.techtarget.com/it-infrastructure/news/366616278/WasmCloud-makes-strides-with-Wasm-component-model",
+   "title": "Getty Images/iStockphoto",
+   "rank": 25,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Nov 2024 reporting on WASI Preview 2 adoption (e.g. American Express, wasmCloud) with analyst view that it remains bleeding-edge."
+  },
+  {
+   "url": "https://www.manning.com/preview/server-side-webassembly/chapter-5",
+   "title": "chapter 5",
+   "rank": 26,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Manning book chapter summary on wasi-nn and databases; promotional, little on shipped-team experience.",
+   "truncated": true
+  },
+  {
+   "url": "https://techtarget.com/searchitoperations/news/366616278/WasmCloud-makes-strides-with-Wasm-component-model",
+   "title": "WasmCloud makes strides with Wasm component model",
+   "rank": 28,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Same Nov 2024 TechTarget article on wasmCloud and enterprise adoption of server-side Wasm, with caveats."
+  },
+  {
+   "url": "https://techtarget.com/searchitoperations/news/252513043/WebAssembly-tech-infiltrates-the-cloud-via-edge-computing",
+   "title": "WebAssembly tech infiltrates the cloud via edge computing",
+   "rank": 29,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Feb 2022 article on Wasm at the edge; early-days overview, outdated for assessing shipped experience."
+  },
+  {
+   "url": "https://dev.to/shubham_shaw_63d2b4bec156/exploring-webassembly-on-the-backend-a-cloud-architects-first-impressions-1hdk",
+   "title": "DEV Community",
+   "rank": 31,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-impressions blog by an architect exploring server-side Wasm, no shipped experience."
+  },
+  {
+   "url": "https://dev.to/vincentkumaar/i-tried-deploying-a-wasm-app-on-osc-my-apps-with-codex-heres-what-worked-and-what-didnt-15g1",
+   "title": "DEV Community",
+   "rank": 33,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Small first-hand deployment experiment with real compatibility problems, but a toy app on a niche platform."
+  },
+  {
+   "url": "https://www.theregister.com/software/2023/09/01/wasm-big-deal-or-little-deal/391741?td=keepreading",
+   "title": "www.theregister.com",
+   "rank": 34,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2023 opinion piece quoting analysts, second-hand and shallow."
+  },
+  {
+   "url": "https://wasmer.io/posts/wasm-on-amazon-lambda-lessons-learned",
+   "title": "wasm on amazon lambda lessons learned",
+   "rank": 35,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2022 Wasmer hackathon notes on Wasm on Lambda; first-hand but a toy project from a runtime vendor."
+  },
+  {
+   "url": "https://www.infoq.com/articles/web-assembly-sentry-armin-ronacher",
+   "title": "web assembly sentry armin ronacher",
+   "rank": 36,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Q&A with Sentry's Armin Ronacher on actually using Wasm in production ingestion and its debugging limits."
+  },
+  {
+   "url": "https://reintech.io/blog/webassembly-backend-development-server-side-wasm-guide",
+   "title": "← All posts",
+   "rank": 37,
+   "judgment": "junk",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Generic SEO-style guide with unsourced figures and a developer-hiring pitch."
+  },
+  {
+   "url": "https://hashnode.com/posts/webassembly-in-production-beyond-javascript-performance/698e21475d025081fb9267a6",
+   "title": "WebAssembly in Production: Beyond JavaScript Performance",
+   "rank": 39,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Hashnode discussion stub for a generic article with unsourced numbers and no named production teams."
+  },
+  {
+   "url": "https://bytecodealliance.org/articles/wasmtime-1-0-fast-safe-and-production-ready",
+   "title": "wasmtime 1 0 fast safe and production ready",
+   "rank": 40,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Bytecode Alliance post with named production reports (Shopify, Fastly, others) and measured gains, though promotional for Wasmtime."
+  },
+  {
+   "url": "https://docs.rs/crate/wasmtime-cli/41.0.3/source/ADOPTERS.md",
+   "title": "wasmtime-cli 41.0.3",
+   "rank": 41,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Wasmtime ADOPTERS.md listing organizations running it in production with use descriptions; primary first-hand evidence of shipped server-side Wasm."
+  },
+  {
+   "url": "https://docs.rs/crate/wasmtime-cli/39.0.2/source/ADOPTERS.md",
+   "title": "wasmtime-cli 39.0.2",
+   "rank": 42,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Older-version copy of the Wasmtime ADOPTERS.md production adopters list; same primary evidence, duplicate."
+  },
+  {
+   "url": "https://cdn.jsdelivr.net/npm/@candlecorp/browser_wasi_shim@0.2.16/wasmtime/ADOPTERS.md",
+   "title": "# Wasmtime adopters",
+   "rank": 43,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Mirror of Wasmtime ADOPTERS.md naming Fastly, Shopify, Microsoft, Fermyon and others with production status; older snapshot."
+  },
+  {
+   "url": "https://devclass.com/?p=4958",
+   "title": "devclass.com",
+   "rank": 44,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Resolves to the DevClass homepage with unrelated headlines, nothing on server-side Wasm."
+  },
+  {
+   "url": "https://simonwillison.net/2022/Sep/20/wasmtime/",
+   "title": "20th September 2022 - Link Blog",
+   "rank": 46,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short link-blog post noting Wasmtime 1.0 and server-side use cases; thin and second-hand."
+  },
+  {
+   "url": "https://dev.to/0012303/wasmtime-has-a-free-api-the-production-ready-webassembly-runtime-from-the-bytecode-alliance-2i83",
+   "title": "DEV Community",
+   "rank": 47,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic AI-style DEV post on Wasmtime with install and embed snippets; no evidence from teams that shipped."
+  },
+  {
+   "url": "https://infoq.com/presentations/wasm-enterprise/",
+   "title": "wasm enterprise",
+   "rank": 49,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "InfoQ talk transcript by a Chicory maintainer with case studies (JRuby, Trino, Debezium, SQLite) including real problems and speedups."
+  },
+  {
+   "url": "https://devclass.com/2022/09/21/wasmtime-1-0-released-webassembly-outside-the-browser-but-is-it-really-production-ready/",
+   "title": "wasmtime 1 0 released webassembly outside the browser but is it really production ready",
+   "rank": 50,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2022 news analysis of Wasmtime 1.0 listing adopters and maturity gaps; useful skepticism but dated and second-hand."
+  },
+  {
+   "url": "https://bytecodealliance.github.io/zulip-archive/stream/225357-git-wasmtime/topic/wasmtime.20.2F.20issue.20.232867.20.5BQuestion.5D.20Is.20wasmtime.20suitable.20to.2E.2E.2E.html",
+   "title": "Stream: git-wasmtime",
+   "rank": 51,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Zulip archive of a closed issue where a maintainer answers 'yes' to wasmtime production-readiness, with no supporting evidence."
+  },
+  {
+   "url": "https://bytecodealliance.github.io/zulip-archive/stream/225357-git-wasmtime/topic/wasmtime.20.2F.20Issue.20.232867.20Is.20wasmtime.20production-ready.3F.html",
+   "title": "Stream: git-wasmtime",
+   "rank": 52,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Zulip archive of the original question on wasmtime production-readiness, with no answer or evidence on the page."
+  },
+  {
+   "url": "https://www.infoq.com:443/news/2023/04/first-version-spin-wasm/",
+   "title": "first version spin wasm",
+   "rank": 54,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "InfoQ news item on the Spin 1.0 release; second-hand feature summary with no shipped-in-production evidence."
+  },
+  {
+   "url": "https://www.akamai.com/blog/developers/building-serverless-apps-with-spin-and-htmx",
+   "title": "building serverless apps with spin and htmx",
+   "rank": 57,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Akamai/Fermyon hands-on Spin and htmx tutorial; shows deployment workflow but no production data, and promotes the vendor's platform."
+  },
+  {
+   "url": "https://dev.to/feed/matei_radu",
+   "title": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>",
+   "rank": 58,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "DEV feed of the Fermyon CTO's posts, mainly the Spin 1.0 announcement; vendor announcement material with little shipped-experience evidence."
+  },
+  {
+   "url": "https://www.akamai.com/blog/cloud/2025/nov/building-distributed-apps-akamai-fermyon-changing-game",
+   "title": "building distributed apps akamai fermyon changing game",
+   "rank": 59,
+   "judgment": "junk",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Akamai product-marketing post with unsubstantiated latency and scale claims and no case studies."
+  },
+  {
+   "url": "https://www.akamai.com/blog/developers/2025/jul/spinkube-k3s",
+   "title": "spinkube k3s",
+   "rank": 60,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Akamai post on SpinKube on k3s with an unmethodologised cold-start claim; vendor tutorial, thin evidence."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://thenewstack.io/webassembly/case-study-a-webassembly-failure-and-lessons-learned/",
+   "reason": "Cloudflare challenge page; WebFetch 403"
+  },
+  {
+   "url": "https://thenewstack.io/case-study-a-webassembly-failure-and-lessons-learned/",
+   "reason": "Cloudflare challenge page; WebFetch 403"
+  },
+  {
+   "url": "https://michaeleakins.pages.dev/insights/webassembly-production-journey",
+   "reason": "Page not found (article retired)"
+  },
+  {
+   "url": "https://cacm.acm.org/?p=772649",
+   "reason": "Cloudflare block page; WebFetch 403"
+  },
+  {
+   "url": "https://grokdatum.github.io/grokdevops-wiki/library/topics/wasm-infrastructure/footguns",
+   "reason": "Page text is a GitHub Pages 404; WebFetch also 404."
+  },
+  {
+   "url": "https://thenewstack.io/why-wasi-preview-2-makes-webassembly-production-ready/",
+   "reason": "Cloudflare challenge page; WebFetch returned 403."
+  },
+  {
+   "url": "https://queue.acm.org/detail.cfm?id=3746171",
+   "reason": "Cloudflare block on pagetext and 403 on WebFetch"
+  },
+  {
+   "url": "https://medium.com/@connect.hashblock/wasm-backends-tiny-binaries-big-throughput-2f4077a6e011",
+   "reason": "Cloudflare challenge on pagetext and 403 on WebFetch"
+  },
+  {
+   "url": "https://sources.debian.org/src/rust-wasmtime/27.0.0%2Bdfsg-2/ADOPTERS.md",
+   "reason": "Empty pagetext (only a title), WebFetch returned 404."
+  },
+  {
+   "url": "https://thenewstack.io/webassemblys-wasmtime-1-0-revamps-security-performance/",
+   "reason": "Cloudflare block page from pagetext, WebFetch returned 403."
+  },
+  {
+   "url": "https://docs.wasmtime.dev/examples.html",
+   "reason": "Page returns 404 on both pagetext and WebFetch."
+  },
+  {
+   "url": "https://www.fermyon.com/blog/you-are-already-using-wasm",
+   "reason": "Access denied; redirects to the Akamai developer blog index, original article unavailable."
+  },
+  {
+   "url": "https://dzone.com/articles/transforming-web-development-and-cloud-computing-w",
+   "reason": "Cloudflare block on pagetext and 403 on WebFetch."
+  }
+ ]
+}

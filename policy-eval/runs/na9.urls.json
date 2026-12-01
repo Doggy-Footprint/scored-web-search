@@ -1,0 +1,303 @@
+[
+ {
+  "url": "https://blog.arcjet.com/lessons-from-running-webassembly-in-production-with-go-wazero/",
+  "title": "lessons from running webassembly in production with go wazero",
+  "rank": 1
+ },
+ {
+  "url": "https://thenewstack.io/webassembly/case-study-a-webassembly-failure-and-lessons-learned/",
+  "title": "case study a webassembly failure and lessons learned",
+  "rank": 2
+ },
+ {
+  "url": "https://thenewstack.io/case-study-a-webassembly-failure-and-lessons-learned/",
+  "title": "case study a webassembly failure and lessons learned",
+  "rank": 3
+ },
+ {
+  "url": "https://dev.to/pyhelp__5e8fe4425516/why-our-webassembly-powered-nodejs-api-was-faster-but-still-failed-in-production-5go5",
+  "title": "DEV Community",
+  "rank": 4
+ },
+ {
+  "url": "https://www.manning.com/preview/server-side-webassembly/chapter-1",
+  "title": "chapter 1",
+  "rank": 5
+ },
+ {
+  "url": "https://michaeleakins.pages.dev/insights/webassembly-production-journey",
+  "title": "WebAssembly in Production: Our Journey from Prototype to 10M Requests/Day",
+  "rank": 6
+ },
+ {
+  "url": "https://dev.to/fermyon/you-are-already-using-wasm-in-production-92k",
+  "title": "DEV Community",
+  "rank": 7
+ },
+ {
+  "url": "https://cacm.acm.org/?p=772649",
+  "title": "cacm.acm.org",
+  "rank": 8
+ },
+ {
+  "url": "https://www.cncf.io/online-programs/cloud-native-live-from-inner-loop-development-to-kubernetes-with-spinkube/",
+  "title": "cloud native live from inner loop development to kubernetes with spinkube",
+  "rank": 9
+ },
+ {
+  "url": "https://livebook.manning.com/book/server-side-webassembly/preface",
+  "title": "livebook.manning.com",
+  "rank": 10
+ },
+ {
+  "url": "https://www.amplifypartners.com/blog-posts/how-webassembly-gets-used-the-18-most-exciting-startups-building-with-wasm",
+  "title": "how webassembly gets used the 18 most exciting startups building with wasm",
+  "rank": 11
+ },
+ {
+  "url": "https://www.manning.com/preview/server-side-webassembly/chapter-6",
+  "title": "chapter 6",
+  "rank": 12
+ },
+ {
+  "url": "https://f5.com/company/blog/is-webassembly-viable-outside-the-browser",
+  "title": "BLOG | OFFICE OF THE CTO",
+  "rank": 13
+ },
+ {
+  "url": "https://app.daily.dev/posts/you-are-already-using-wasm-in-production-nrt2cg5xk",
+  "title": "you are already using wasm in production nrt2cg5xk",
+  "rank": 14
+ },
+ {
+  "url": "https://www.infoq.com/articles/server-side-wasm-second-state",
+  "title": "server side wasm second state",
+  "rank": 15
+ },
+ {
+  "url": "https://www.techtarget.com/news/Server-side-WebAssembly-prepares-for-takeoff-in-2023/860658/",
+  "title": "www.techtarget.com",
+  "rank": 16
+ },
+ {
+  "url": "https://dev.to/shubham_shaw_63d2b4bec156/exploring-webassembly-on-the-server-beyond-the-browser-sandbox-382i",
+  "title": "DEV Community",
+  "rank": 17
+ },
+ {
+  "url": "https://www.techtarget.com/news/Server-side-Wasm-to-do-list-lengthens-for-2024/859400/",
+  "title": "www.techtarget.com",
+  "rank": 18
+ },
+ {
+  "url": "https://www.techtarget.com/it-infrastructure/news/366551352/Server-side-WebAssembly-takes-shape-but-faces-challenges",
+  "title": "Getty Images",
+  "rank": 19
+ },
+ {
+  "url": "https://techtarget.com/searchitoperations/news/366551352/Server-side-WebAssembly-takes-shape-but-faces-challenges",
+  "title": "Server-side WebAssembly takes shape, but faces challenges",
+  "rank": 20
+ },
+ {
+  "url": "https://www.techtarget.com/searchITOperations/news/366551352/Server-side-WebAssembly-takes-shape-but-faces-challenges",
+  "title": "Getty Images",
+  "rank": 21
+ },
+ {
+  "url": "https://www.usenix.org/system/files/nsdi26-baqershahi.pdf",
+  "title": "nsdi26 baqershahi",
+  "rank": 22
+ },
+ {
+  "url": "https://s3.amazonaws.com/samples.leanpub.com/webassemblysysteminterfacewasi-sample.pdf",
+  "title": "webassemblysysteminterfacewasi sample",
+  "rank": 23
+ },
+ {
+  "url": "https://leanpub.com/webassemblysysteminterfacewasi",
+  "title": "Leanpub Header",
+  "rank": 24
+ },
+ {
+  "url": "https://www.techtarget.com/it-infrastructure/news/366616278/WasmCloud-makes-strides-with-Wasm-component-model",
+  "title": "Getty Images/iStockphoto",
+  "rank": 25
+ },
+ {
+  "url": "https://www.manning.com/preview/server-side-webassembly/chapter-5",
+  "title": "chapter 5",
+  "rank": 26
+ },
+ {
+  "url": "https://grokdatum.github.io/grokdevops-wiki/library/topics/wasm-infrastructure/footguns",
+  "title": "grokdatum.github.io",
+  "rank": 27
+ },
+ {
+  "url": "https://techtarget.com/searchitoperations/news/366616278/WasmCloud-makes-strides-with-Wasm-component-model",
+  "title": "WasmCloud makes strides with Wasm component model",
+  "rank": 28
+ },
+ {
+  "url": "https://techtarget.com/searchitoperations/news/252513043/WebAssembly-tech-infiltrates-the-cloud-via-edge-computing",
+  "title": "WebAssembly tech infiltrates the cloud via edge computing",
+  "rank": 29
+ },
+ {
+  "url": "https://thenewstack.io/why-wasi-preview-2-makes-webassembly-production-ready/",
+  "title": "why wasi preview 2 makes webassembly production ready",
+  "rank": 30
+ },
+ {
+  "url": "https://dev.to/shubham_shaw_63d2b4bec156/exploring-webassembly-on-the-backend-a-cloud-architects-first-impressions-1hdk",
+  "title": "DEV Community",
+  "rank": 31
+ },
+ {
+  "url": "https://queue.acm.org/detail.cfm?id=3746171",
+  "title": "Download PDF version of this article PDF",
+  "rank": 32
+ },
+ {
+  "url": "https://dev.to/vincentkumaar/i-tried-deploying-a-wasm-app-on-osc-my-apps-with-codex-heres-what-worked-and-what-didnt-15g1",
+  "title": "DEV Community",
+  "rank": 33
+ },
+ {
+  "url": "https://www.theregister.com/software/2023/09/01/wasm-big-deal-or-little-deal/391741?td=keepreading",
+  "title": "www.theregister.com",
+  "rank": 34
+ },
+ {
+  "url": "https://wasmer.io/posts/wasm-on-amazon-lambda-lessons-learned",
+  "title": "wasm on amazon lambda lessons learned",
+  "rank": 35
+ },
+ {
+  "url": "https://www.infoq.com/articles/web-assembly-sentry-armin-ronacher",
+  "title": "web assembly sentry armin ronacher",
+  "rank": 36
+ },
+ {
+  "url": "https://reintech.io/blog/webassembly-backend-development-server-side-wasm-guide",
+  "title": "← All posts",
+  "rank": 37
+ },
+ {
+  "url": "https://medium.com/@connect.hashblock/wasm-backends-tiny-binaries-big-throughput-2f4077a6e011",
+  "title": "wasm backends tiny binaries big throughput 2f4077a6e011",
+  "rank": 38
+ },
+ {
+  "url": "https://hashnode.com/posts/webassembly-in-production-beyond-javascript-performance/698e21475d025081fb9267a6",
+  "title": "WebAssembly in Production: Beyond JavaScript Performance",
+  "rank": 39
+ },
+ {
+  "url": "https://bytecodealliance.org/articles/wasmtime-1-0-fast-safe-and-production-ready",
+  "title": "wasmtime 1 0 fast safe and production ready",
+  "rank": 40
+ },
+ {
+  "url": "https://docs.rs/crate/wasmtime-cli/41.0.3/source/ADOPTERS.md",
+  "title": "wasmtime-cli 41.0.3",
+  "rank": 41
+ },
+ {
+  "url": "https://docs.rs/crate/wasmtime-cli/39.0.2/source/ADOPTERS.md",
+  "title": "wasmtime-cli 39.0.2",
+  "rank": 42
+ },
+ {
+  "url": "https://cdn.jsdelivr.net/npm/@candlecorp/browser_wasi_shim@0.2.16/wasmtime/ADOPTERS.md",
+  "title": "# Wasmtime adopters",
+  "rank": 43
+ },
+ {
+  "url": "https://devclass.com/?p=4958",
+  "title": "devclass.com",
+  "rank": 44
+ },
+ {
+  "url": "https://sources.debian.org/src/rust-wasmtime/27.0.0%2Bdfsg-2/ADOPTERS.md",
+  "title": "File: ADOPTERS.md",
+  "rank": 45
+ },
+ {
+  "url": "https://simonwillison.net/2022/Sep/20/wasmtime/",
+  "title": "20th September 2022 - Link Blog",
+  "rank": 46
+ },
+ {
+  "url": "https://dev.to/0012303/wasmtime-has-a-free-api-the-production-ready-webassembly-runtime-from-the-bytecode-alliance-2i83",
+  "title": "DEV Community",
+  "rank": 47
+ },
+ {
+  "url": "https://thenewstack.io/webassemblys-wasmtime-1-0-revamps-security-performance/",
+  "title": "webassemblys wasmtime 1 0 revamps security performance",
+  "rank": 48
+ },
+ {
+  "url": "https://infoq.com/presentations/wasm-enterprise/",
+  "title": "wasm enterprise",
+  "rank": 49
+ },
+ {
+  "url": "https://devclass.com/2022/09/21/wasmtime-1-0-released-webassembly-outside-the-browser-but-is-it-really-production-ready/",
+  "title": "wasmtime 1 0 released webassembly outside the browser but is it really production ready",
+  "rank": 50
+ },
+ {
+  "url": "https://bytecodealliance.github.io/zulip-archive/stream/225357-git-wasmtime/topic/wasmtime.20.2F.20issue.20.232867.20.5BQuestion.5D.20Is.20wasmtime.20suitable.20to.2E.2E.2E.html",
+  "title": "Stream: git-wasmtime",
+  "rank": 51
+ },
+ {
+  "url": "https://bytecodealliance.github.io/zulip-archive/stream/225357-git-wasmtime/topic/wasmtime.20.2F.20Issue.20.232867.20Is.20wasmtime.20production-ready.3F.html",
+  "title": "Stream: git-wasmtime",
+  "rank": 52
+ },
+ {
+  "url": "https://docs.wasmtime.dev/examples.html",
+  "title": "docs.wasmtime.dev",
+  "rank": 53
+ },
+ {
+  "url": "https://www.infoq.com:443/news/2023/04/first-version-spin-wasm/",
+  "title": "first version spin wasm",
+  "rank": 54
+ },
+ {
+  "url": "https://www.fermyon.com/blog/you-are-already-using-wasm",
+  "title": "December 09, 2024",
+  "date": "2024-12-09",
+  "rank": 55
+ },
+ {
+  "url": "https://dzone.com/articles/transforming-web-development-and-cloud-computing-w",
+  "title": "Transforming Web Development and Cloud Computing With WebAssembly",
+  "rank": 56
+ },
+ {
+  "url": "https://www.akamai.com/blog/developers/building-serverless-apps-with-spin-and-htmx",
+  "title": "building serverless apps with spin and htmx",
+  "rank": 57
+ },
+ {
+  "url": "https://dev.to/feed/matei_radu",
+  "title": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>",
+  "rank": 58
+ },
+ {
+  "url": "https://www.akamai.com/blog/cloud/2025/nov/building-distributed-apps-akamai-fermyon-changing-game",
+  "title": "building distributed apps akamai fermyon changing game",
+  "rank": 59
+ },
+ {
+  "url": "https://www.akamai.com/blog/developers/2025/jul/spinkube-k3s",
+  "title": "spinkube k3s",
+  "rank": 60
+ }
+]

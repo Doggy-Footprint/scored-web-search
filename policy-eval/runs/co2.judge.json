@@ -1,0 +1,516 @@
+{
+ "id": "co2",
+ "judged_at": "2026-12-01",
+ "question": "How do developers feel about the shift from REST to GraphQL after several years in production?",
+ "mode": "community-opinion",
+ "field": "opinion",
+ "judged": [
+  {
+   "url": "https://ca.linkedin.com/in/zscregan",
+   "title": "I was wrong about GraphQL",
+   "rank": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "LinkedIn profile page; only a liked second-hand post summarizing one developer's disappointment with GraphQL and move to tRPC."
+  },
+  {
+   "url": "https://dev.to/amaster507_59/when-the-graph-snaps-a-hard-look-at-graphqls-pain-points-4ko1",
+   "title": "DEV Community",
+   "rank": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Detailed first-hand critique of GraphQL production pain points (versioning, N+1, pagination, federation).",
+   "truncated": true
+  },
+  {
+   "url": "https://www.apollographql.com/blog/9-lessons-from-a-year-of-apollo-federation",
+   "title": "November 6, 2020",
+   "rank": 3,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "StockX engineer's lessons from a year of federated GraphQL in production, generally positive; Apollo publishes the blog and sells the tooling."
+  },
+  {
+   "url": "https://hackernoon.com/graphql-3-years-in-and-lessons-learned-34e8cd3fcfdd",
+   "title": "graphql 3 years in and lessons learned 34e8cd3fcfdd",
+   "rank": 4,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Developer's three-year retrospective on GraphQL in production with concrete lessons and mistakes."
+  },
+  {
+   "url": "https://gist.github.com/tannerlinsley/b182c734e01e52c0a69e8c2a16e022a2",
+   "title": "github.com",
+   "rank": 5,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Tanner Linsley's opinionated gist on why he still avoids GraphQL, comparing with REST and typed alternatives."
+  },
+  {
+   "url": "https://sia.hackernoon.com/graphql-tips-after-a-year-in-production-419341db52e3",
+   "title": "graphql tips after a year in production 419341db52e3",
+   "rank": 7,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Tips after one year of GraphQL in production; mostly implementation how-to, with little about sentiment on moving from REST."
+  },
+  {
+   "url": "https://hackernoon.com/graphql-tips-after-a-year-in-production-419341db52e3",
+   "title": "graphql tips after a year in production 419341db52e3",
+   "rank": 8,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Duplicate mirror of the same hackernoon tips article; mostly implementation how-to, with little about sentiment on moving from REST."
+  },
+  {
+   "url": "https://wundergraph.com/blog/six-year-graphql-recap",
+   "title": "I was wrong about GraphQL",
+   "rank": 10,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Six-year retrospective by a GraphQL tooling founder reassessing GraphQL vs REST/tRPC/gRPC; substantive, but WunderGraph sells federation products.",
+   "truncated": true
+  },
+  {
+   "url": "https://hygraph.com/blog/graphql-pain-points",
+   "title": "What are the main pain points of using GraphQL in production?",
+   "rank": 11,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Vendor (Hygraph) blog listing generic GraphQL pain points with solutions; on topic but generic and promotional."
+  },
+  {
+   "url": "https://jacobian.org/bookmarks/793420615/",
+   "title": "Why, after 6 years, I’m over GraphQL",
+   "rank": 12,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Bookmark page with only a short excerpt of a 6-year GraphQL retrospective; the substance is not on the page."
+  },
+  {
+   "url": "https://readmedium.com/2-years-of-graphql-in-production-a1a6dbaddbda",
+   "title": "avatarStein Janssen",
+   "rank": 14,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand two-year production write-up covering stitching, access control and pagination with concrete lessons."
+  },
+  {
+   "url": "https://dev.to/bias/comment/186of",
+   "title": "dev.to",
+   "rank": 15,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short reader comment with a few experience-based remarks on overfetching and caching; thin."
+  },
+  {
+   "url": "https://dev.to/peternycander/a-year-of-large-scale-graphql-the-biggest-takeaways-3d5n",
+   "title": "a year of large scale graphql the biggest takeaways 3d5n",
+   "rank": 16,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand year of large-scale GraphQL at a streaming service with concrete takeaways."
+  },
+  {
+   "url": "https://jam.dev/blog/graphql-trade-offs-weve-encountered/",
+   "title": "Our journey with GraphQL and the trade-offs we've encountered along the way",
+   "rank": 18,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Company engineering post on real GraphQL vs REST tradeoffs in maintainability, debugging and monitoring."
+  },
+  {
+   "url": "https://dev.to/dealeron/the-graphql-monolith-1-year-later-4i7b",
+   "title": "DEV Community",
+   "rank": 20,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand one-year retrospective on a GraphQL monolith, with design decisions and outcomes."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=17565508",
+   "title": "Hacker Newsnew | past | comments | ask | show | jobs | submitlogin",
+   "rank": 21,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "2018 Ask HN thread with 175 comments of developers sharing first-hand experience for and against GraphQL migration."
+  },
+  {
+   "url": "https://buttondown.com/mhasansagor/archive/migrating-from-rest-to-graphql-what-id-do/",
+   "title": "The Hasan Dispatch logo",
+   "rank": 22,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Detailed 2021 first-person retrospective on migrating REST to GraphQL covering what worked and what to do differently."
+  },
+  {
+   "url": "https://dev.to/neil_brown/why-i-switched-from-rest-to-graphql-and-what-broke-145k",
+   "title": "DEV Community",
+   "rank": 24,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Personal blog post listing generic benefits and breakages (caching, auth, N+1); plausible but thin and generic."
+  },
+  {
+   "url": "https://dev.to/andrewjames/i-replaced-my-rest-api-with-graphql-heres-what-broke-4n38",
+   "title": "DEV Community",
+   "rank": 26,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic first-person list of what broke (N+1, caching, errors) with little concrete production detail; reads templated."
+  },
+  {
+   "url": "https://dev.to/zny10289/i-migrated-our-api-from-rest-to-graphql-heres-what-nobody-warned-me-about-1g47",
+   "title": "DEV Community",
+   "rank": 27,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Very short post with brief week-by-week summary and generic pitfalls; thin evidence."
+  },
+  {
+   "url": "https://github.blog/news-insights/the-library/the-github-graphql-api/",
+   "title": "The GitHub GraphQL API",
+   "rank": 29,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "GitHub's 2016 launch announcement of its GraphQL API; primary rationale but promotional and predates years of production experience."
+  },
+  {
+   "url": "https://docs.github.com/en/enterprise-server@3.20/graphql/guides/migrating-from-rest-to-graphql",
+   "title": "migrating from rest to graphql",
+   "rank": 30,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "GitHub docs on migrating REST calls to GraphQL; technical how-to, not developer sentiment."
+  },
+  {
+   "url": "https://dev.to/letanure/moving-from-rest-to-graphql-a-case-study-5egc",
+   "title": "DEV Community",
+   "rank": 32,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Mostly a setup tutorial for Apollo Client with a brief rationale; little on developer feelings after years in production."
+  },
+  {
+   "url": "https://www.apollographql.com/blog/courseras-journey-to-graphql-a5ad3b77f39a",
+   "title": "August 24, 2017",
+   "rank": 34,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Coursera engineer's first-hand 2017 retrospective on adopting GraphQL, including successes and failures, though published by Apollo and early-stage."
+  },
+  {
+   "url": "https://wundergraph.com/blog/exploring_reasons_people_embrace_graphql_in_2024_and_the_caveats_behind_its_non_adoption",
+   "title": "Why Teams Still Choose GraphQL, and Why Others Move Away",
+   "rank": 35,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Practitioner analysis of why teams keep or abandon GraphQL, drawing on Reddit and customer observations; publisher sells GraphQL federation products.",
+   "truncated": true
+  },
+  {
+   "url": "https://dev.to/tomekbuszewski/comment/ldo7",
+   "title": "DEV Community",
+   "rank": 36,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Single dev.to comment from 2020 giving a developer's balanced opinion on REST vs GraphQL; brief."
+  },
+  {
+   "url": "https://dev.to/tomekbuszewski/comment/ldad",
+   "title": "dev.to",
+   "rank": 37,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "dev.to comment thread from 2020 with a few developers' opinions on REST vs GraphQL trade-offs; short and anecdotal."
+  },
+  {
+   "url": "https://dev.to/rhymes/comment/lnod",
+   "title": "dev.to",
+   "rank": 38,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Detailed dev.to comment from an experienced developer critiquing pro-GraphQL claims with concrete trade-offs on cost, security and complexity."
+  },
+  {
+   "url": "https://hasgeek.com/jsfoo/2020-pune/proposals/revert-back-to-rest-or-resume-graphql-GYjEMJHgcPkkgAbjiPDmcp",
+   "title": "revert back to rest or resume graphql GYjEMJHgcPkkgAbjiPDmcp",
+   "rank": 41,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short 2020 conference open-space proposal asking whether to revert to REST; on topic but little substance."
+  },
+  {
+   "url": "https://dev.to/andyrewlee/why-i-no-longer-use-graphql-for-new-projects-1oig/comments",
+   "title": "DEV Community",
+   "rank": 42,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Developer comment thread debating dropping GraphQL, giving varied first-hand opinions."
+  },
+  {
+   "url": "https://dev.to/andyrewlee/why-i-no-longer-use-graphql-for-new-projects-1oig",
+   "title": "DEV Community",
+   "rank": 43,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand retrospective by a developer on why he no longer picks GraphQL for new projects, with concrete reasons."
+  },
+  {
+   "url": "https://blog.logrocket.com/why-you-shouldnt-use-graphql",
+   "title": "why you shouldnt use graphql",
+   "rank": 44,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic 2025 GraphQL vs REST comparison; balanced but not experience-based opinion."
+  },
+  {
+   "url": "https://www.sennder.com/blog/the-rise-and-fall-of-graphql-at-sennder",
+   "title": "Logistics Tech",
+   "rank": 46,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Company retrospective on adopting GraphQL in 2016 and abandoning it three years later, with shortcomings listed."
+  },
+  {
+   "url": "https://www.apollographql.com/blog/graphql/overview/why-use-graphql/",
+   "title": "November 2, 2020",
+   "rank": 49,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Apollo vendor blog making a pro-GraphQL migration case from one company; promotional and dated."
+  },
+  {
+   "url": "https://dev.to/courier/why-you-can-t-replace-rest-with-graphql-2fik",
+   "title": "DEV Community",
+   "rank": 50,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Balanced trade-off article on REST vs GraphQL from a company blog; generic, little first-hand production experience."
+  },
+  {
+   "url": "https://crystallize.com/blog/why-we-killed-our-rest-api-in-favour-of-graphql",
+   "title": "Why we Killed Our REST API in Favor of GraphQL?",
+   "rank": 51,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Crystallize vendor blog on dropping its own REST API for GraphQL; a single company's rationale, promotional."
+  },
+  {
+   "url": "https://ilikekillnerds.com/2026/01/15/i-am-glad-graphql-is-dead-what-a-fucking-mistake-that-was",
+   "title": "I Am Glad GraphQL Is Dead, What a Fucking Mistake That Was",
+   "rank": 52,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Ranty 2026 opinion that GraphQL is dying with some real tradeoffs listed (N+1, caching), but sweeping and unsupported by data."
+  },
+  {
+   "url": "https://wundergraph.com/blog/why_not_use_graphql",
+   "title": "Why not use GraphQL?",
+   "rank": 53,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Detailed critique of claimed GraphQL benefits from a practitioner/CEO, though WunderGraph sells related tooling."
+  },
+  {
+   "url": "https://dev.to/slickstef11/graphql-is-finally-boring-48gf",
+   "title": "DEV Community",
+   "rank": 54,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand reflection on GraphQL maturing past the hype cycle into a boring production tool, directly on developer sentiment."
+  },
+  {
+   "url": "https://hygraph.com/blog/products-using-graphql",
+   "title": "products using graphql",
+   "rank": 55,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Hygraph vendor listicle of GraphQL adopters with some survey stats; promotional and shallow on developer sentiment."
+  },
+  {
+   "url": "https://nordicapis.com/?p=15257",
+   "title": "nordicapis.com",
+   "rank": 57,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Nordic APIs 2022 article summarizing company GraphQL production cases, second-hand from company blogs but notes tradeoffs."
+  },
+  {
+   "url": "https://softwaremill.com/things-you-should-know-about-graphql-in-2024/",
+   "title": "things you should know about graphql in 2024",
+   "rank": 58,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Practitioner retrospective after years of using GraphQL in production, sharing pros, cons and lessons."
+  },
+  {
+   "url": "https://www.mulesoft.com/api/how-companies-are-making-graphql-work-real-world",
+   "title": "How companies are making GraphQL work in the real world",
+   "rank": 59,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "MuleSoft/ProgrammableWeb 2018 case studies of GraphQL at Apollo, GitHub and others; dated and about implementation more than sentiment."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://medium.com/@marty.wallace/thoughts-on-graphql-after-2-years-4c4d58e3059b",
+   "reason": "pagetext returned a Cloudflare challenge page and WebFetch returned HTTP 403"
+  },
+  {
+   "url": "https://bjro.github.io/graphql-retro",
+   "reason": "GitHub Pages 404; WebFetch also returned 404"
+  },
+  {
+   "url": "https://python.plainenglish.io/why-our-team-killed-graphql-after-two-years-and-what-we-didnt-expect-to-miss-7f21aaa81fc6",
+   "reason": "pagetext returned a Cloudflare 'Just a moment' page and WebFetch returned HTTP 403."
+  },
+  {
+   "url": "https://medium.com/code-kiwi-com/graphql-pitfalls-b5f38812fd29",
+   "reason": "pagetext returned a Cloudflare 'Just a moment' page and WebFetch returned HTTP 403."
+  },
+  {
+   "url": "https://medium.com/impraise-design-engineering/making-mistakes-with-graphql-874b8ca62b9d",
+   "reason": "pagetext returned a Cloudflare 'Just a moment' page and WebFetch returned HTTP 403."
+  },
+  {
+   "url": "https://hn.nuxtjs.org/item/17565508",
+   "reason": "Host failed with expired certificate; pagetext empty."
+  },
+  {
+   "url": "https://medium.com/alphasights-engineering-blog/the-journey-to-graphql-from-rest-a93508297e4d",
+   "reason": "Medium returned Cloudflare block/403 to both pagetext and WebFetch."
+  },
+  {
+   "url": "https://homepages.dcc.ufmg.br/~mtov/pub/2019-saner-graphql.pdf",
+   "reason": "PDF not extracted by pagetext; WebFetch returned only binary data."
+  },
+  {
+   "url": "https://levelup.gitconnected.com/i-migrated-50-apis-to-graphql-and-heres-what-happened-9a4d5b57dbe3",
+   "reason": "Cloudflare challenge in pagetext; WebFetch 403"
+  },
+  {
+   "url": "https://medium.com/@frikille/e3650b6f5247",
+   "reason": "Cloudflare challenge in pagetext; WebFetch 403"
+  },
+  {
+   "url": "https://lk.linkedin.com/in/yasiru-hirantha",
+   "reason": "Empty text; WebFetch HTTP 999 (LinkedIn profile)"
+  },
+  {
+   "url": "https://ar.linkedin.com/in/jstuartmilne",
+   "reason": "Empty text; WebFetch HTTP 999 (LinkedIn profile)"
+  },
+  {
+   "url": "https://medium.com/@brianrcline/why-you-shouldnt-use-graphql-b944b767a6b2",
+   "reason": "pagetext returned a block/captcha page and WebFetch returned HTTP 403"
+  },
+  {
+   "url": "https://levelup.gitconnected.com/graphql-vs-rest-in-2026-the-honest-trade-offs-after-shipping-both-5746bd403a95",
+   "reason": "pagetext returned a block/captcha page and WebFetch returned HTTP 403"
+  },
+  {
+   "url": "https://dzone.com/articles/why-you-cant-replace-rest-with-graphql",
+   "reason": "pagetext returned a block/captcha page and WebFetch returned HTTP 403"
+  },
+  {
+   "url": "https://levelup.gitconnected.com/5-tips-for-successful-graphql-adoption-c5c548d1bf98",
+   "reason": "Cloudflare/Vercel challenge or HTTP 403/429; no page text via pagetext or WebFetch"
+  },
+  {
+   "url": "https://stackshare.io/posts/companies-using-graphql-in-production-2018",
+   "reason": "Cloudflare/Vercel challenge or HTTP 403/429; no page text via pagetext or WebFetch"
+  }
+ ]
+}

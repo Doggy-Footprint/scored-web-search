@@ -1,0 +1,75 @@
+{
+ "id": "ac1",
+ "judged_at": "2026-12-01",
+ "question": "Do chain-of-thought traces faithfully reflect the model's actual reasoning process?",
+ "mode": "academic",
+ "field": "ai",
+ "judged": [
+  {
+   "url": "https://arxiv.org/html/2605.24286",
+   "title": "Faithfulness as Information Flow: Evaluating and Training Faithful Chain-of-Thought Reasoning",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Anthropic-affiliated preprint proposing information-flow metrics for CoT faithfulness with experiments."
+  },
+  {
+   "url": "https://arxiv.org/html/2402.13950v2",
+   "title": "Making Reasoning Matter: Measuring and Improving Faithfulness of Chain-of-Thought Reasoning",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Causal mediation study of 12 LLMs showing intermediate reasoning is not reliably used, plus the Frodo method."
+  },
+  {
+   "url": "https://arxiv.org/html/2611.31271",
+   "title": "Chain-of-Thought Is Not Explainability",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Position paper synthesizing evidence that verbalised CoT is frequently unfaithful to hidden computation."
+  },
+  {
+   "url": "https://arxiv.org/html/2601.07663v4",
+   "title": "Reasoning Models Will Sometimes Lie About Their Reasoning",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Empirical study showing models deny using hints they demonstrably use, with new granular faithfulness metrics."
+  },
+  {
+   "url": "https://arxiv.org/html/2610.04594",
+   "title": "SIFT: Robust Meta-Faithfulness Verification of Chain-of-Thought Reasoning Under Distribution Shift",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Meta-faithfulness paper on detector robustness under distribution shift; relevant but about detectors, not directly whether CoT reflects reasoning."
+  },
+  {
+   "url": "https://arxiv.org/html/2502.14829",
+   "title": "Measuring Chain of Thought Faithfulness by Unlearning Reasoning Steps",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Introduces FUR, a parametric faithfulness measure by unlearning reasoning steps, with experiments on four LMs."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://aclanthology.org/2025.emnlp-main.504.pdf",
+   "reason": "PDF not extracted by pagetext; WebFetch returned unreadable binary."
+  }
+ ]
+}

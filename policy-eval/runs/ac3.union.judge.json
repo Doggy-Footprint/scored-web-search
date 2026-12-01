@@ -1,0 +1,278 @@
+{
+ "id": "ac3",
+ "judged_at": "2026-12-01",
+ "question": "How reproducible are organoid models of human brain development?",
+ "mode": "academic",
+ "field": "bio",
+ "judged": [
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10110973",
+   "title": "A simplified protocol for the generation of cortical brain organoids",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Eigenhuis et al. protocol paper that frames batch-to-batch variability as its core problem and reports ~80% of organoids with correct dorsal forebrain identity."
+  },
+  {
+   "url": "https://frontiersin.org/journals/cell-and-developmental-biology/articles/10.3389/fcell.2025.1663286/full",
+   "title": "Frontiers",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Review of brain organoids for neurodegenerative disease; mentions reproducibility only in passing."
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12447339",
+   "title": "The emergence of electrical activity in human brain organoids - PMC",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Review of organoid electrical activity that discusses stochastic self-organization variability and patterned protocols improving reproducibility, qualitatively."
+  },
+  {
+   "url": "https://nature.com/articles/s41586-019-1654-9",
+   "title": "Organoid single-cell genomic atlas uncovers human-specific features of brain development",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Nature atlas paper reporting that regional composition varied across iPSC lines but regional gene-expression patterns were largely reproducible across individuals."
+  },
+  {
+   "url": "https://nature.com/articles/s41467-024-55226-6",
+   "title": "Reliability of high-quantity human brain organoids for modeling microcephaly, glioma invasion and drug screening",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Research article presenting a method for reproducible brain organoids across hiPSC lines with cytoarchitecture and stress-pathway data."
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10081321",
+   "title": "Preservation of co-expression defines the primary tissue fidelity of human neural organoids",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Full-text preprint quantitatively assessing organoid fidelity to primary tissue via co-expression across datasets, relevant to reproducibility."
+  },
+  {
+   "url": "https://nature.com/articles/s41398-022-02279-0",
+   "title": "Benchmarking brain organoid recapitulation of fetal corticogenesis",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Research article benchmarking organoid transcriptomes against fetal cortex across protocols, showing concordant and discordant trends."
+  },
+  {
+   "url": "https://arxiv.org/html/2412.14112",
+   "title": "Starting a Synthetic Biological Intelligence Lab from Scratch",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Practical lab-setup guide for organoid/neuron-based intelligence work; only tangentially addresses organoid reproducibility."
+  },
+  {
+   "url": "https://nature.com/articles/s42003-025-08855-6",
+   "title": "Deciphering brain organoid heterogeneity by identifying key quality determinants",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Research article quantifying variability across 72 organoids and identifying mesodermal contamination and Feret diameter as quality determinants."
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12620469",
+   "title": "Brain organoids: a new paradigm for studying human neuropsychiatric disorders - PMC",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Neuropsychiatric organoid review that mentions batch-to-batch variability only in passing; on topic but tangential."
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6884507",
+   "title": "Single cell census of human kidney organoids shows reproducibility and diminished off-target cells after transplantation",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Primary single-cell study of kidney organoid reproducibility; relevant method insight but not brain organoids."
+  },
+  {
+   "url": "https://nature.com/articles/s41380-022-01708-2",
+   "title": "Advancing preclinical models of psychiatric disorders with human brain organoid cultures",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Review of organoids for psychiatric disease modelling; notes batch variability and guided-protocol improvement but reproducibility is a side topic."
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7311765",
+   "title": "Retinal and Brain Organoids: Bridging the Gap Between in vivo Physiology and in vitro Micro-Physiology for the Study of Alzheimer’s Diseases - PMC",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "2020 review of brain/retinal organoids for Alzheimer's; discusses variability of self-patterned vs patterned organoids briefly, second-hand and dated."
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13292550",
+   "title": "STAR Protocols question-and-answer series: Organoids - PMC",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Expert Q&A on organoid batch-to-batch variability with concrete reproducibility advice, though not brain-specific."
+  },
+  {
+   "url": "https://nature.com/articles/s41467-025-66440-1",
+   "title": "Single rosette-based generation of uniform cortical assembloids recapitulating cellular interactions between neurons and glial cells",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Primary research article tackling brain organoid heterogeneity and reporting batch-level reproducibility of single-rosette cortical assembloids."
+  },
+  {
+   "url": "https://frontiersin.org/journals/cellular-neuroscience/articles/10.3389/fncel.2024.1351734/xml",
+   "title": "Definition of organoids",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Review of brain organoid protocols and their limitations, including variability and reproducibility discussion."
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12715241",
+   "title": "Increased reproducibility of brain organoids through controlled fluid dynamics - PMC",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "EMBO Reports research article quantifying brain organoid variability and improving reproducibility via clinostat culture; a CelVivo-affiliated author means the device is promoted, but data are substantive."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12767812",
+   "reason": "PMC page returned a reCAPTCHA in both raw and WebFetch."
+  },
+  {
+   "url": "https://biorxiv.org/content/10.1101/2023.12.21.572871v1.full",
+   "reason": "bioRxiv blocked (error 1015 raw, HTTP 429 via WebFetch)."
+  },
+  {
+   "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202503768",
+   "reason": "Wiley Cloudflare challenge raw, HTTP 403 via WebFetch."
+  },
+  {
+   "url": "https://biorxiv.org/content/10.1101/516807.full.pdf",
+   "reason": "bioRxiv PDF blocked (error 1015 raw, HTTP 429 via WebFetch)."
+  },
+  {
+   "url": "https://cell.com/star-protocols/fulltext/S2666-1667(22)00740-7",
+   "reason": "Cell Press Cloudflare challenge raw, HTTP 403 via WebFetch."
+  },
+  {
+   "url": "https://journals.sagepub.com/doi/10.1177/0963689717752946",
+   "reason": "SAGE Cloudflare challenge raw, HTTP 403 via WebFetch."
+  },
+  {
+   "url": "https://link.springer.com/article/10.1038/s44319-025-00619-x",
+   "reason": "pagetext returned a block/challenge page and WebFetch was refused (403, cookie redirect loop, or cookie wall)"
+  },
+  {
+   "url": "https://link.springer.com/article/10.1007/s10571-026-01808-5",
+   "reason": "pagetext returned a block/challenge page and WebFetch was refused (403, cookie redirect loop, or cookie wall)"
+  },
+  {
+   "url": "https://sciencedirect.com/science/article/pii/S2667237525003315",
+   "reason": "pagetext returned a block/challenge page and WebFetch was refused (403, cookie redirect loop, or cookie wall)"
+  },
+  {
+   "url": "https://cell.com/stem-cell-reports/fulltext/S2213-6711(24)00217-0",
+   "reason": "pagetext returned a block/challenge page and WebFetch was refused (403, cookie redirect loop, or cookie wall)"
+  },
+  {
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31996853",
+   "reason": "pagetext returned a block/challenge page and WebFetch was refused (403, cookie redirect loop, or cookie wall)"
+  },
+  {
+   "url": "https://cell.com/trends/cell-biology/fulltext/S0962-8924(24)00254-X",
+   "reason": "Cloudflare challenge; WebFetch 403"
+  },
+  {
+   "url": "https://cell.com/stem-cell-reports/fulltext/S2213-6711(24)00114-0",
+   "reason": "Cloudflare challenge; WebFetch 403"
+  },
+  {
+   "url": "https://sciencedirect.com/science/article/abs/pii/S1934590925001341",
+   "reason": "Cloudflare error; WebFetch 403"
+  },
+  {
+   "url": "https://biorxiv.org/content/10.1101/2022.04.22.488753.full.pdf",
+   "reason": "Rate-limited (1015/429); no text"
+  },
+  {
+   "url": "https://cell.com/cell-reports/fulltext/S2211-1247(25)00939-8?uuid=uuid%3Ae30c4f99-c153-44d6-a365-e4f7ed051b0b",
+   "reason": "Cloudflare challenge; WebFetch 403"
+  },
+  {
+   "url": "https://biorxiv.org/content/10.1101/2021.11.22.469588.full.pdf",
+   "reason": "Rate-limited (1015/429); no text"
+  },
+  {
+   "url": "https://link.springer.com/article/10.1186/s12915-023-01711-1",
+   "reason": "pagetext returned block/captcha/challenge page and WebFetch got 403 or redirect to auth"
+  },
+  {
+   "url": "https://cell.com/iscience/fulltext/S2589-0042(21)00031-6",
+   "reason": "pagetext returned block/captcha/challenge page and WebFetch got 403 or redirect to auth"
+  },
+  {
+   "url": "https://cell.com/neuron/fulltext/S0896-6273(20)30660-7",
+   "reason": "pagetext returned block/captcha/challenge page and WebFetch got 403 or redirect to auth"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12412538",
+   "reason": "pagetext returned block/captcha/challenge page and WebFetch got 403 or redirect to auth"
+  },
+  {
+   "url": "https://cell.com/iscience/fulltext/S2589-0042(26)00155-0",
+   "reason": "pagetext returned block/captcha/challenge page and WebFetch got 403 or redirect to auth"
+  },
+  {
+   "url": "https://sciencedirect.com/science/article/pii/S2666166726000766",
+   "reason": "pagetext returned block/captcha/challenge page and WebFetch got 403 or redirect to auth"
+  },
+  {
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/jnc.70395",
+   "reason": "pagetext returned block/captcha/challenge page and WebFetch got 403 or redirect to auth"
+  },
+  {
+   "url": "https://biorxiv.org/content/10.1101/2024.11.15.623576v1.full",
+   "reason": "pagetext returned Cloudflare error 1015; WebFetch returned HTTP 429 repeatedly."
+  }
+ ]
+}

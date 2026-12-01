@@ -98,6 +98,10 @@ def validate_policy(p: dict, path: str = "policy") -> None:
             bad("domains.%s must be a list" % tier_name)
         for pat in patterns:
             key = str(pat).lower()
+            if "*" in key and any("*" in part and part != "*"
+                                  for part in re.split(r"[./]", key)):
+                bad("domain %r: '*' must stand for whole host labels or path segments"
+                    % pat)
             if key in seen:
                 bad("domain %r listed in both %s and %s" % (pat, seen[key], tier_name))
             seen[key] = tier_name

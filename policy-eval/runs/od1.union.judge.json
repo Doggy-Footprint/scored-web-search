@@ -1,0 +1,176 @@
+{
+ "id": "od1",
+ "judged_at": "2026-12-01",
+ "question": "How does Python's asyncio handle task cancellation and cleanup?",
+ "mode": "official-docs",
+ "field": "cs",
+ "judged": [
+  {
+   "url": "https://docs.python.org/3.4/library/asyncio-task.html",
+   "title": "18.5.3. Tasks and coroutines — Python 3.4.10 documentation",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Python 3.4 task docs: covers Task.cancel but outdated, predates modern cancellation semantics."
+  },
+  {
+   "url": "https://docs.python.org/3/library/asyncio-task.html?highlight=re",
+   "title": "Coroutines and tasks — Python 3.14.3 documentation",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Current official asyncio tasks docs: Task.cancel, CancelledError handling, shield, TaskGroup, uncancel, timeouts."
+  },
+  {
+   "url": "https://docs.python.org/dev/library/asyncio-exceptions.html",
+   "title": "Exceptions — Python 3.16.0a2 documentation",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Dev asyncio exceptions page; only brief CancelledError entry, little on cleanup."
+  },
+  {
+   "url": "https://docs.python.org/3/library/asyncio-task.html",
+   "title": "Coroutines and tasks — Python 3.15.2 documentation",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Current official asyncio tasks docs covering cancellation, TaskGroup, timeouts and shield."
+  },
+  {
+   "url": "https://docs.python.org/3.9//library/asyncio-task.html",
+   "title": "Coroutines and Tasks — Python 3.9.23 documentation",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Python 3.9 official task docs with cancel() semantics and CancelledError; older but still substantive."
+  },
+  {
+   "url": "https://docs.python.org/3.7/library/asyncio-exceptions.html",
+   "title": "Exceptions — Python 3.7.17 documentation",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Python 3.7 exceptions page; short CancelledError note with suppression warning, outdated (CancelledError base class changed in 3.8)."
+  },
+  {
+   "url": "https://docs.python.org/3/library/asyncio-exceptions.html",
+   "title": "Exceptions — Python 3.15.0 documentation",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Current asyncio exceptions reference; brief CancelledError entry only, no cleanup detail."
+  },
+  {
+   "url": "https://docs.python.org/3.12/library/asyncio-task.html",
+   "title": "Coroutines and Tasks — Python 3.12.13 documentation",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Python 3.12 official task docs with detailed cancellation, TaskGroup, uncancel and shield guidance."
+  },
+  {
+   "url": "https://docs.python.org/dev/library/asyncio-task.html",
+   "title": "Coroutines and tasks — Python 3.16.0a0 documentation",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Dev official task docs with comprehensive cancellation and cleanup semantics."
+  },
+  {
+   "url": "https://docs.python.org/3.8/library/asyncio-task.html",
+   "title": "Coroutines and Tasks — Python 3.8.20 documentation",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Python 3.8 official task docs with cancel() semantics and cleanup example; older but substantive."
+  },
+  {
+   "url": "https://docs.python.org/3/library/asyncio-task.html?highlight=cancel",
+   "title": "Coroutines and tasks — Python 3.14.8 documentation",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Current official docs with full Task.cancel, CancelledError, uncancel, TaskGroup and timeout semantics."
+  },
+  {
+   "url": "https://docs.python.org/3/library/asyncio-eventloop.html?highlight=asyncio+timeout",
+   "title": "Event loop — Python 3.14.4 documentation",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Event loop reference; only passing mentions of cancellation.",
+   "truncated": true
+  },
+  {
+   "url": "https://docs.python.org/3.13/whatsnew/3.13.html",
+   "title": "What’s New In Python 3.13 — Python 3.13.18 documentation",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "3.13 release notes with no cancellation content in the first 20000 chars.",
+   "truncated": true
+  },
+  {
+   "url": "https://docs.python.org/3.7/library/asyncio-task.html",
+   "title": "Coroutines and Tasks — Python 3.7.17 documentation",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official 3.7 docs cover Task.cancel but are outdated, lacking TaskGroup, uncancel and timeout.",
+   "truncated": true
+  },
+  {
+   "url": "https://docs.python.org/3.6/library/asyncio-dev.html?highlight=exception",
+   "title": "18.5.9. Develop with asyncio — Python 3.6.15 documentation",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "3.6 asyncio dev guide; some exception/cancel pitfalls but outdated and tangential."
+  },
+  {
+   "url": "https://docs.python.org/3.11/library/asyncio-task.html",
+   "title": "Coroutines and Tasks — Python 3.11.17 documentation",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official 3.11 docs documenting cancel, uncancel, TaskGroup and timeout cancellation semantics."
+  },
+  {
+   "url": "https://docs.python.org/3.8/library/asyncio-task.html?highlight=task",
+   "title": "Coroutines and Tasks — Python 3.8.20 documentation",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official 3.8 docs cover Task.cancel but are outdated, lacking TaskGroup, uncancel and timeout.",
+   "truncated": true
+  }
+ ],
+ "unreachable": []
+}

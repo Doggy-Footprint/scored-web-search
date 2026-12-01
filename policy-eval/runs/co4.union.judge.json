@@ -1,0 +1,335 @@
+{
+ "id": "co4",
+ "judged_at": "2026-12-01",
+ "question": "Do developers find monorepos worth the tooling cost at mid-size companies?",
+ "mode": "community-opinion",
+ "field": "opinion",
+ "judged": [
+  {
+   "url": "https://caishengold.github.io/ai-agent-wire/posts/post_1771405988006",
+   "title": "Monorepo vs Polyrepo — Tooling, Trade-offs, and Migration Guide",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "AI-generated filler with an invented anecdote and generic tooling summary."
+  },
+  {
+   "url": "https://github.com/voidzero-dev/vite-plus/discussions/1216",
+   "title": "Migrating from Turborepo monorepo - looking for best practices with vp run · voidzero-dev/vite-plus · Discussion #1216 · GitHub",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Tool-specific Turborepo-to-Vite+ migration Q&A; only tangential to whether monorepos are worth the cost."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=34885077",
+   "title": "Launch HN: Moonrepo (YC W23)",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Moonrepo launch thread; comments discuss build-system tradeoffs but mostly about one product."
+  },
+  {
+   "url": "https://zylos.ai/research/2026-02-11-monorepo-architecture",
+   "title": "Monorepo Architecture: Tools, Strategies, and the AI-Driven Renaissance in 2026",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Generic second-hand overview of monorepo tradeoffs and tools, little first-hand evidence."
+  },
+  {
+   "url": "https://pandev-metrics.com/docs/blog/monorepo-vs-polyrepo-impact",
+   "title": "Monorepo vs Polyrepo: Team Productivity Impact (Real Data)",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Vendor blog with comparison tables and unsourced productivity figures that promotes its metrics product."
+  },
+  {
+   "url": "https://akousa.net/blog/monorepo-strategies-2026",
+   "title": "Monorepos in 2026: Nx, Turborepo, and the Lessons Nobody Shares",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Experienced opinion piece on monorepo tooling budget and mid-size team decisions."
+  },
+  {
+   "url": "https://llmbestpractices.com/comparisons/monorepo-vs-polyrepo",
+   "title": "Monorepo vs Polyrepo · llmbestpractices",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short opinionated reference page with a comparison table; thin and not evidence-based."
+  },
+  {
+   "url": "https://github.com/DavidVujic/python-polylith/discussions/344",
+   "title": "Evaluation of monorepo approaches for migration of multi-repo microservice code base · DavidVujic/python-polylith · Discussion #344 · GitHub",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "First-hand discussion of evaluating a monorepo migration with concrete overhead and tooling tradeoffs."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=34359736",
+   "title": "Just use a monorepo",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Large HN thread of developers' first-hand monorepo vs polyrepo experiences."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=32828584",
+   "title": "When to use Bazel?",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread on when to use Bazel; first-hand tooling-cost anecdotes but mostly about Bazel, not monorepo value at mid-size firms."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=40346928",
+   "title": "Ask HN: Startups",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Small HN thread of startups under 10 engineers choosing mono vs multi-repo; on topic but small scale and thin."
+  },
+  {
+   "url": "https://thecodeforge.io/cs-fundamentals/monorepo-vs-polyrepo",
+   "title": "Monorepo vs Polyrepo — How `affected` Prevents CI Meltdown",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Generic tutorial-style article on monorepo vs polyrepo and affected-based CI; some substance but content-farm feel and no developer opinion data."
+  },
+  {
+   "url": "https://github.com/astral-sh/uv/issues/10960",
+   "title": "Document best practices for a monorepo · Issue #10960 · astral-sh/uv · GitHub",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "GitHub issue asking uv to document monorepo setup; about a tool's docs, not whether monorepos are worth the cost."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=28220113",
+   "title": "From a Single Repo, to Multi-Repos, to Monorepo, to Multi-Monorepo",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread with experienced developers debating monorepo versus multi-repo trade-offs and tooling."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=44086917",
+   "title": "The Ingredients of a Productive Monorepo",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Large HN thread of first-hand developer opinions on monorepo productivity and tooling investment."
+  },
+  {
+   "url": "https://github.com/web-infra-dev/rsbuild/discussions/3721",
+   "title": "Help needed migrating Craco monorepo to RsBuild · web-infra-dev/rsbuild · Discussion #3721 · GitHub",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Support question on migrating a Craco monorepo to Rsbuild; off-topic for the question."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=30958653",
+   "title": "Turborepo 1.2: High-performance build system for monorepos",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN launch thread for Turborepo 1.2 with some comments on monorepo tooling; mostly product reaction."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=29548592",
+   "title": "Ask HN: Monorepo vs. Multi-Repo",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "HN Ask thread from a 30-developer org with concrete first-hand reasoning for monorepo over multi-repo."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=34048245",
+   "title": "Let's face it: monorepos are just huge monoliths. If you want modular software, ...",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "HN comments with first-hand opinions that monorepos are a tooling burden and trade-offs versus modularity."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=20565017",
+   "title": "Monorepo is great if you're really good",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "HN thread with developers debating monorepo vs polyrepo cost and team-quality tradeoffs from experience.",
+   "truncated": true
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=23180255",
+   "title": "Building Uber’s Go Monorepo with Bazel",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "HN thread on Uber's Bazel monorepo; mostly Bazel tooling pain at large scale, only partly relevant to mid-size companies.",
+   "truncated": true
+  },
+  {
+   "url": "https://dev.to/maxpou/monorepo-is-it-worth-jumping-the-bandwagon-5dh1",
+   "title": "DEV Community",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand two-year account of a 15-developer monorepo with concrete pros and cons."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=42062074",
+   "title": "Monorepo",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "HN thread on a small company's monorepo experience with many detailed developer opinions on costs and benefits.",
+   "truncated": true
+  },
+  {
+   "url": "https://github.com/MobileNativeFoundation/discussions/discussions/31",
+   "title": null,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "GitHub discussion where companies describe why they did or did not adopt monorepos, including tooling cost.",
+   "truncated": true
+  },
+  {
+   "url": "https://github.com/MobileNativeFoundation/discussions/discussions/31?sort=top",
+   "title": "Monorepos · MobileNativeFoundation/discussions · Discussion #31 · GitHub",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Same GitHub discussion sorted by top; first-hand company rationales on monorepo adoption.",
+   "truncated": true
+  },
+  {
+   "url": "https://dev.to/saswatapal/why-i-chose-monorepo-architecture-from-code-chaos-to-28s-builds-2p5a",
+   "title": "DEV Community",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Solo developer's small portfolio project; anecdotal and not representative of mid-size company tooling cost.",
+   "truncated": true
+  },
+  {
+   "url": "https://dev.to/pjeziorowski/do-you-use-a-monorepo-2l1n",
+   "title": "DEV Community",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Poll-style thread with first-hand comments contrasting monorepo outcomes by team size and leadership."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=44112937",
+   "title": "So there are 2 kinds of big tech monorepos. One is the kind described in the art...",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "HN thread with experienced developers weighing monorepo tooling cost against benefits.",
+   "truncated": true
+  },
+  {
+   "url": "https://github.com/svengreb/styleguide-markdown/issues/10",
+   "title": "github.com",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Maintainer's issue weighing a monorepo for a small styleguide project's packages; first-hand but tiny scale, not mid-size company evidence."
+  },
+  {
+   "url": "https://github.com/readium/architecture/discussions/136",
+   "title": "Moving towards monorepos? #136",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Open-source maintainers' discussion on moving to monorepos with concrete downsides of polyrepo; small project, tangential to tooling cost at mid-size companies."
+  },
+  {
+   "url": "https://monorepovspolyrepo.com/",
+   "title": "Monorepo vs Polyrepo: A Decision Guide for 2026",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Secondary decision guide with team-size heuristics and a cited benchmark; no practitioner voices, second-hand, and covers the cost question only briefly."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=24719525",
+   "title": "Ask HN: What are the pros / cons of using monorepos?",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Hacker News thread of practitioners with first-hand experience, including tooling investment figures at ~200-engineer companies.",
+   "truncated": true
+  },
+  {
+   "url": "https://chatround.ai/s/OS4ofKXBYowwwo68euSG2Q",
+   "title": "Monorepo vs Polyrepo — ChatRound",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "AI-model-generated debate transcript with no practitioner experience or measured data.",
+   "truncated": true
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://habr.com/en/articles/734826/comments",
+   "reason": "Habr comments page has no comments and no article text (raw and WebFetch)."
+  },
+  {
+   "url": "https://hyrax.dev/blog/monorepo-vs-polyrepo-2026",
+   "reason": "pagetext gave only a title line and WebFetch returned no body text"
+  }
+ ]
+}

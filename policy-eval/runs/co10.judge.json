@@ -1,0 +1,503 @@
+{
+ "id": "co10",
+ "judged_at": "2026-12-01",
+ "question": "What do practitioners say about teams that went back on splitting their system into services?",
+ "mode": "community-opinion",
+ "field": "opinion",
+ "expansion_keywords": [
+  {
+   "keyword": "environmental isolation",
+   "source_url": "https://www.infoq.com/news/2020/04/microservices-back-again/"
+  },
+  {
+   "keyword": "hypergrowth",
+   "source_url": "https://www.infoq.com/news/2020/04/microservices-back-again/"
+  },
+  {
+   "keyword": "Modulith",
+   "source_url": "https://dev.to/codenameone/is-it-time-to-go-back-to-the-monolith-3eok"
+  },
+  {
+   "keyword": "eventual consistency",
+   "source_url": "https://dev.to/codenameone/is-it-time-to-go-back-to-the-monolith-3eok"
+  }
+ ],
+ "judged": [
+  {
+   "url": "https://arxiv.org/abs/2308.15281v1",
+   "title": "arxiv.org",
+   "rank": 1,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "arXiv abstract page of a multivocal review on switching back from microservices to monolith; on topic but only the abstract."
+  },
+  {
+   "url": "https://venturebeat.com/infrastructure/why-microservices-might-be-finished-as-monoliths-return-with-a-vengeance",
+   "title": "why microservices might be finished as monoliths return with a vengeance",
+   "rank": 2,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "News piece naming Amazon, InVision, Istio, Segment with one Yelp practitioner view; thin and second-hand."
+  },
+  {
+   "url": "https://docker.com/blog/do-you-really-need-microservices",
+   "title": "Guest Contributor",
+   "rank": 3,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Practitioner article on reversal stories (Prime Video etc.) and architects' views on microservices-by-default; directly on topic."
+  },
+  {
+   "url": "https://www.docker.com/?p=83395",
+   "title": "Guest Contributor",
+   "rank": 4,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Duplicate of the Docker practitioner article on reversal stories; on topic."
+  },
+  {
+   "url": "https://www.scribd.com/document/670480071/2308-15281",
+   "title": "Professional Documents",
+   "rank": 5,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Scribd copy of the arXiv paper; only a partial preview, redundant."
+  },
+  {
+   "url": "https://www.f5.com/ja_jp/company/blog/monolithic-vs-microservices-architecture-microservices-are-out-monoliths-are-back",
+   "title": "Monolithic vs. Microservices Architecture: Microservices are Out, Monoliths are Back",
+   "rank": 6,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Japanese-language F5 blog on the Amazon monolith reversal; vendor commentary, thin analysis."
+  },
+  {
+   "url": "https://www.f5.com/es_es/company/blog/monolithic-vs-microservices-architecture-microservices-are-out-monoliths-are-back",
+   "title": "monolithic vs microservices architecture microservices are out monoliths are back",
+   "rank": 7,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Spanish-language F5 blog on the Amazon monolith reversal; vendor commentary, thin analysis."
+  },
+  {
+   "url": "https://www.f5.com/de_de/company/blog/monolithic-vs-microservices-architecture-microservices-are-out-monoliths-are-back",
+   "title": "monolithic vs microservices architecture microservices are out monoliths are back",
+   "rank": 8,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "German-language F5 blog on the Amazon monolith reversal; vendor commentary, thin analysis."
+  },
+  {
+   "url": "https://mdpi.com/2079-9292/13/8/1452",
+   "title": "Next Article in Journal",
+   "rank": 9,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Peer-reviewed multivocal literature review with four cases, reasons, and practitioner opinions; strong evidence."
+  },
+  {
+   "url": "https://www.f5.com/company/blog/monolithic-vs-microservices-architecture-microservices-are-out-monoliths-are-back",
+   "title": "BLOG | OFFICE OF THE CTO",
+   "rank": 10,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "F5 blog commenting on the Amazon Prime Video reversal with network-cost reasoning; vendor commentary, partly useful."
+  },
+  {
+   "url": "https://www.infoq.com/news/2020/04/microservices-back-again/",
+   "title": "microservices back again",
+   "rank": 11,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "InfoQ summary of Segment's QCon talk detailing why they went back to a monolith: shared-library bottleneck, one-size autoscaling, operational overhead."
+  },
+  {
+   "url": "https://dev.to/edwardgunawan/3-reasons-why-you-might-want-to-use-monolith-instead-of-microservice-2lo",
+   "title": "DEV Community",
+   "rank": 12,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Opinion post on when to prefer a monolith, leaning on Segment and Shopify secondhand."
+  },
+  {
+   "url": "https://hashnode.com/posts/microservices-vs-monoliths-why-some-big-companies-are-making-the-move-back-to-monoliths/670e6d11a7fa6866b01e4091",
+   "title": "Microservices vs Monoliths - Why Some Big Companies Are Making the Move Back to Monoliths",
+   "rank": 13,
+   "round": 1,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Hashnode discussion stub with only a teaser and a link to the external article; no substance."
+  },
+  {
+   "url": "https://www.infoq.com/news/2018/07/segment-microservices",
+   "title": "segment microservices",
+   "rank": 14,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "InfoQ digest of Segment's first-hand write-up of microservices-to-monolith, with head-of-line blocking, shared libraries and autoscaling detail."
+  },
+  {
+   "url": "https://www.infoq.com/presentations/microservices-panel-value",
+   "title": "microservices panel value",
+   "rank": 16,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "InfoQ QCon panel transcript with practitioners (Segment, Monzo, FT) discussing going back to a monolith and lessons learned."
+  },
+  {
+   "url": "https://www.infoq.com/presentations/microservices-monolith-antipatterns",
+   "title": "microservices monolith antipatterns",
+   "rank": 17,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Full transcript of Segment engineer's QCon talk on returning to a monolith, first-hand with trade-offs."
+  },
+  {
+   "url": "https://dev.to/dev_tips/microservices-are-dead-why-devs-are-rage-quitting-the-hype-and-going-back-to-monoliths-432e",
+   "title": "DEV Community",
+   "rank": 19,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Breezy DEV opinion piece on companies rolling back microservices; second-hand, light on evidence."
+  },
+  {
+   "url": "https://nordicapis.com/back-to-the-monolith-why-did-amazon-dump-microservices/",
+   "title": "Back to the Monolith: Why Did Amazon Dump Microservices?",
+   "rank": 20,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Nordic APIs article on Amazon Prime Video's move to a monolith; second-hand summary with expert quotes, moderate depth."
+  },
+  {
+   "url": "https://www.infoq.com/news/2019/08/cancelling-move-to-microservices",
+   "title": "cancelling move to microservices",
+   "rank": 22,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "InfoQ report of a first-hand case study of a team that cancelled its move to microservices and stayed with the monolith, with reasons."
+  },
+  {
+   "url": "https://dev.to/codenameone/is-it-time-to-go-back-to-the-monolith-3eok/comments",
+   "title": "DEV Community",
+   "rank": 24,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Comment thread on a pro-monolith opinion post; some practitioner exchange but mostly tangential (language choice)."
+  },
+  {
+   "url": "https://dev.to/codenameone/is-it-time-to-go-back-to-the-monolith-3eok",
+   "title": "DEV Community",
+   "rank": 25,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Opinion post by a vendor co-founder arguing for monoliths; general argument, not a retrospective of a team that reverted."
+  },
+  {
+   "url": "https://thoughtbot.com/blog/making-the-case-for-monoliths-over-microservices",
+   "title": "Making the case for Rails monoliths over microservices",
+   "rank": 26,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Consultancy blog recounting an anonymous team that split and then migrated back to a Rails monolith; second-hand anecdote with decision questions."
+  },
+  {
+   "url": "https://thoughtbot.com/blog/making-the-case-for-monoliths-over-microservices.md",
+   "title": "making the case for monoliths over microservices",
+   "rank": 27,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Markdown copy of the same thoughtbot post; second-hand anonymous anecdote."
+  },
+  {
+   "url": "https://dev.to/zny10289/we-stopped-using-microservices-here-is-what-we-learned-2g0k",
+   "title": "DEV Community",
+   "rank": 28,
+   "round": 1,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Very short generic post with unverifiable claims and no concrete detail, reads like filler."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=22193383",
+   "title": "Hacker Newsnew | past | comments | ask | show | jobs | submitlogin",
+   "rank": 30,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Large HN thread on 'Monoliths Are the Future' with many practitioners discussing distributed monoliths and reverting."
+  },
+  {
+   "url": "https://dev.to/ujjawal_tyagi_c5a84255da4/microservices-mistakes-i-wish-someone-had-warned-me-about-1ca2",
+   "title": "DEV Community",
+   "rank": 31,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand agency retrospective on splitting too early, re-merging three services, and distributed-monolith pitfalls."
+  },
+  {
+   "url": "https://erbosoft.com/blog/2025/09/10/on-microservices/",
+   "title": "on microservices",
+   "rank": 33,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short personal blog opinion on skipping microservices, quoting a few HN anecdotes; second-hand and thin."
+  },
+  {
+   "url": "https://hn.svelte.dev/item/46257714",
+   "title": "hn.svelte.dev",
+   "rank": 35,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN discussion of Twilio Segment's move back to a monolith, with practitioners debating distributed monolith and shared libraries."
+  },
+  {
+   "url": "https://circleci.com/blog/reducing-microservice-overhead-with-shared-libraries",
+   "title": "Engineering ManagementLast Updated Apr 15, 20246 min read",
+   "rank": 36,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Vendor blog on shared libraries to cut microservice overhead; tangential to reverting."
+  },
+  {
+   "url": "https://dev.to/signadot/why-staging-is-a-bottleneck-for-microservice-testing-27ek",
+   "title": "DEV Community",
+   "rank": 43,
+   "round": 2,
+   "judgment": "junk",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Signadot-origin post on shared staging bottlenecks for microservice testing, promoting its product; not about teams reverting from services."
+  },
+  {
+   "url": "https://dev.to/signadot/microservices-testing-cycles-are-too-slow-1dbn",
+   "title": "DEV Community",
+   "rank": 45,
+   "round": 2,
+   "judgment": "junk",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Signadot-origin post on slow microservice test cycles, promoting its tooling; off-topic for reversal retrospectives."
+  },
+  {
+   "url": "https://aws.amazon.com/blogs/mt/achieve-domain-consistency-in-event-driven-architectures",
+   "title": "AWS Cloud Operations Blog",
+   "rank": 50,
+   "round": 2,
+   "judgment": "junk",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "AWS blog on transactional outbox for event-driven consistency; no practitioner accounts of undoing service splits and promotes AWS services."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2201.07226",
+   "title": "Stepwise Migration of a Monolith to a Microservices Architecture: Performance and Migration Effort Evaluation",
+   "rank": 51,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Academic measurement of monolith to modular monolith to microservices migration effort and performance; relevant to the trade-off but not practitioner accounts of reverting."
+  },
+  {
+   "url": "https://daily.dev/blog/microservices-rollback-ensuring-data-consistency/",
+   "title": "microservices rollback ensuring data consistency",
+   "rank": 53,
+   "round": 2,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic daily.dev explainer on microservices deployment rollbacks; unrelated to teams reverting from microservices."
+  },
+  {
+   "url": "https://www.slideshare.net/slideshow/a-deep-dive-into-spring-application-events/238433940",
+   "title": "www.slideshare.net",
+   "rank": 54,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Slide deck on Spring application events and Spring Modulith; mentions modular monoliths only incidentally and has no retrospective on reversing a split."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://levelup.gitconnected.com/i-was-wrong-about-microservices-were-moving-back-to-a-monolith-85601414a53f",
+   "reason": "Blocked (Cloudflare/403) for both pagetext and WebFetch"
+  },
+  {
+   "url": "https://www.gartner.com/peer-community/post/have-ever-to-walk-back-microservices-re-adopt-more-monolithic-approach-to-architecture-spurred-to-make-decision",
+   "reason": "Blocked (Cloudflare/403) for both pagetext and WebFetch"
+  },
+  {
+   "url": "https://www.indiehackers.com/post/why-we-replaced-our-microservices-with-a-monolith-and-it-worked-NEec3alGYvYoRLHjgrGv",
+   "reason": "blocked/login page in raw text; WebFetch returned 403/999"
+  },
+  {
+   "url": "https://sk.linkedin.com/in/horg3r",
+   "reason": "blocked/login page in raw text; WebFetch returned 403/999"
+  },
+  {
+   "url": "https://itnext.io/microservices-c8b5dbdd58b8",
+   "reason": "blocked/login page in raw text; WebFetch returned 403/999"
+  },
+  {
+   "url": "https://vn.linkedin.com/in/huy-bui-6230648a",
+   "reason": "LinkedIn returned HTTP 999 and pagetext was empty"
+  },
+  {
+   "url": "https://hashnode.com/forums/thread/event-streaming-beats-service-splitting-for-most-teams",
+   "reason": "Hashnode page rendered only navigation, no thread text"
+  },
+  {
+   "url": "https://thenewstack.io/why-staging-is-a-bottleneck-for-microservice-testing",
+   "reason": "Blocked by challenge page and 403"
+  },
+  {
+   "url": "https://thenewstack.io/?p=22779287",
+   "reason": "Blocked by challenge page and 403"
+  },
+  {
+   "url": "https://www.oreilly.com/library/view/microservices-antipatterns-and/9781492042716/ch03.html",
+   "reason": "Access Denied and 403"
+  },
+  {
+   "url": "https://thenewstack.io/smart-ephemeral-environments-share-more-copy-less/",
+   "reason": "Blocked by challenge page and 403"
+  },
+  {
+   "url": "https://thenewstack.io/the-million-dollar-problem-of-slow-microservices-testing/?p=22779287",
+   "reason": "blocked/403, Cloudflare challenge, or non-extractable PDF; no page text"
+  },
+  {
+   "url": "https://thenewstack.io/microservices-testing-cycles-are-too-slow/",
+   "reason": "blocked/403, Cloudflare challenge, or non-extractable PDF; no page text"
+  },
+  {
+   "url": "https://dzone.com/articles/collaborative-development-of-new-features-with-mic",
+   "reason": "blocked/403, Cloudflare challenge, or non-extractable PDF; no page text"
+  },
+  {
+   "url": "https://zenodo.org/records/5797770/files/Ensuring%20eventual%20consistency%20-%20final.pdf",
+   "reason": "blocked/403, Cloudflare challenge, or non-extractable PDF; no page text"
+  },
+  {
+   "url": "https://dzone.com/articles/where-should-a-transaction-end-designing-consisten",
+   "reason": "blocked/403, Cloudflare challenge, or non-extractable PDF; no page text"
+  },
+  {
+   "url": "https://packtpub.com/en-pt/product/the-definitive-guide-to-modernizing-applications-on-google-cloud-9781800209794/chapter/chapter-15-handling-eventual-consistency-with-the-compensation-pattern-19/section/implementing-eventual-consistency-and-the-compensation-pattern-ch19lvl1sec11",
+   "reason": "blocked/403, Cloudflare challenge, or non-extractable PDF; no page text"
+  },
+  {
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10503726",
+   "reason": "blocked/403, Cloudflare challenge, or non-extractable PDF; no page text"
+  },
+  {
+   "url": "https://www.oreilly.com/library/view/software-architecture-with/9781788992992/fb29d847-f768-45e1-8d95-d33da5484e60.xhtml",
+   "reason": "403 Access Denied from pagetext and WebFetch"
+  },
+  {
+   "url": "https://dzone.com/authors/skpatel20",
+   "reason": "Cloudflare block in pagetext and 403 from WebFetch (author listing page anyway)"
+  }
+ ]
+}

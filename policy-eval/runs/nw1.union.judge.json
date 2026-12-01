@@ -1,0 +1,207 @@
+{
+ "id": "nw1",
+ "judged_at": "2026-12-01",
+ "question": "What is the current status of the EU AI Act implementation timeline?",
+ "mode": "news",
+ "field": "news",
+ "judged": [
+  {
+   "url": "https://alicelabs.ai/en/insights/eu-ai-act-timeline-2026",
+   "title": "EU AI Act Timeline 2026: Every Deadline After the AI Omnibus",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Consultancy timeline of all AI Act dates post-Omnibus with citations to Regulation 2026/1744; consultancy sells services."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/EU_Regulation_on_Deforestation-free_products",
+   "title": "EU Regulation on Deforestation-free products",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Wikipedia article on the EU deforestation regulation, not the AI Act."
+  },
+  {
+   "url": "https://digitaloutways.com/read/blog/eu-ai-act-after-the-digital-omnibus-key-deadlines-from-2-december-2026",
+   "title": "EU AI Act Digital Omnibus: 2026-2027 Deadlines Explained",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short plain-English summary of Omnibus deadlines from a web agency, second-hand citing EY."
+  },
+  {
+   "url": "https://lumdona.de/en/blog/ai-act-what-applies-now",
+   "title": "EU AI Act on 2 August 2026: What Applies — and What Doesn't",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Detailed timeline of what applies from 2 Aug 2026 with fines and postponed dates; consultancy blog but accurate substantive content."
+  },
+  {
+   "url": "https://artificialintelligenceact.eu/introduction-to-code-of-practice",
+   "title": "An Introduction to the Code of Practice for General-Purpose AI",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Summary of the GPAI Code of Practice; on the AI Act but not the implementation timeline and last updated Aug 2025."
+  },
+  {
+   "url": "https://usercentrics.com/knowledge-hub/eu-ai-act-high-risk-delay-article-50-transparency-consent",
+   "title": "EU AI Act Deal: Digital Omnibus Now in Force",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Usercentrics article listing Omnibus milestones and application dates; CMP vendor promotes its product."
+  },
+  {
+   "url": "https://digital-strategy.ec.europa.eu/en/faqs/questions-and-answers-code-practice-general-purpose-ai",
+   "title": "Questions and answers on the code of practice for General-Purpose AI",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Commission Q&A on the GPAI Code of Practice; primary but only tangential to the overall timeline."
+  },
+  {
+   "url": "https://gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes",
+   "title": "EU AI Act Omnibus Agreement — Postponed High-Risk Deadlines and Other Key Changes - Gibson Dunn",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Gibson Dunn client alert on the Omnibus political agreement with deferred dates; dated May 2026 but pre-adoption."
+  },
+  {
+   "url": "https://freshfields.com/en/our-thinking/blogs/technology-quotient/eu-ai-act-unpacked-34-the-final-digital-omnibus-on-ai-key-amendments-to-the-a-102nber",
+   "title": "EU AI Act unpacked #34: The final Digital Omnibus on AI - Key amendments to the AI Act and their impact on businesses active in the EU",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Freshfields analysis of the final Digital Omnibus, adoption dates and stop-the-clock mechanism."
+  },
+  {
+   "url": "https://artificialintelligenceact.eu/ai-act-explorer/digital-omnibus",
+   "title": "Digital Omnibus on AI",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official-text mirror of Regulation (EU) 2026/1744 (Digital Omnibus on AI), in force 27 July 2026, by FLI; primary legal text."
+  },
+  {
+   "url": "https://cdp.cooley.com/digital-ai-omnibus-delays-key-deadlines-introduces-new-rules",
+   "title": "Digital AI Omnibus Delays Key Deadlines, Introduces New Rules - cyber/data/privacy insights",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Cooley analysis of the published Omnibus (OJ 24 July 2026) covering deadline extensions and new prohibitions."
+  },
+  {
+   "url": "https://hlc.com/en/publications/eu-legislators-agree-to-delay-for-highrisk-ai-rules",
+   "title": "EU legislators agree to delay for high-risk AI rules",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Law-firm note on provisional agreement delaying high-risk dates to Dec 2027/Aug 2028; accurate but superseded by final adoption."
+  },
+  {
+   "url": "https://artificialintelligenceact.eu/code-of-practice-overview",
+   "title": "Overview of the Code of Practice",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Overview of the GPAI Code of Practice (2025); relevant to GPAI timing but not the current overall timeline."
+  },
+  {
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+   "title": "AI Act",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Commission AI Act landing page; official but general overview with little concrete timeline status."
+  },
+  {
+   "url": "https://datamatters.sidley.com/2026/06/22/eu-lawmakers-reach-provisional-agreement-to-delay-key-eu-ai-act-obligations",
+   "title": "EU Lawmakers Reach Provisional Agreement to Delay Key EU AI Act Obligations",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Sidley post (22 June 2026) on provisional agreement and Parliament vote with specific dates; pre-publication status, now somewhat dated."
+  },
+  {
+   "url": "https://euai.app/timeline",
+   "title": "EU AI Act Deadlines 2024–2028: What Applies When",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Timeline tracker with all milestones and Omnibus status, but last reviewed June 2026 and says OJ publication pending (outdated)."
+  },
+  {
+   "url": "https://alpacax.com/blog/eu-ai-act-high-risk-deadline-moved-to-2027-what-didnt",
+   "title": "EU AI Act high-risk deadline moved to 2027. What didn't?",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Post-Omnibus analysis of which dates moved and which did not, with citations; published by an AI-agent PAM vendor that promotes its product."
+  },
+  {
+   "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-eu-ai-act-omnibus-vii-deadline-delay-20260",
+   "title": "EU AI Act High-Risk Deadline Pushed to December 2027",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "CSA research note (8 July 2026) on Council approval and the new deadlines, with citations."
+  },
+  {
+   "url": "https://skadden.com/insights/publications/2026/05/ai-act-state-of-play",
+   "title": "AI Act State of Play",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Skadden May 2026 state-of-play on the agreed postponements and Article 50 transparency; dated before final adoption."
+  },
+  {
+   "url": "https://orrick.com/en/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes",
+   "title": "EU AI Act Update: Digital Omnibus Finalizes 8 Compliance Changes",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Law-firm analysis of the in-force Digital Omnibus giving concrete new AI Act deadlines (Dec 2027, Aug 2028) and changes; law firm sells services but the content is substantive."
+  },
+  {
+   "url": "https://digital-strategy.ec.europa.eu/en/policies/signatory-taskforce-gpai-code-practice",
+   "title": "Signatory Taskforce of the General-Purpose AI Code of Practice",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Commission page on a GPAI code taskforce; mentions GPAI rules applying since Aug 2025 and enforcement from Aug 2026 but is only tangential to the overall implementation timeline."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://insideprivacy.com/artificial-intelligence/eu-ai-act-update-timeline-relief-targeted-simplification-and-new-prohibitions",
+   "reason": "Browser-check page via pagetext and HTTP 403 via WebFetch."
+  }
+ ]
+}

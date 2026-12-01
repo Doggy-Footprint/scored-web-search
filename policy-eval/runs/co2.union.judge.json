@@ -1,0 +1,284 @@
+{
+ "id": "co2",
+ "judged_at": "2026-12-01",
+ "question": "How do developers feel about the shift from REST to GraphQL after several years in production?",
+ "mode": "community-opinion",
+ "field": "opinion",
+ "judged": [
+  {
+   "url": "https://dev.to/anttiviljami/comparing-rest-graphql-trpc-12n8",
+   "title": "DEV Community",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Blog comparing REST/GraphQL/tRPC from an author who maintains open-source REST tooling; balanced but generic, little production-retrospective evidence."
+  },
+  {
+   "url": "https://tech-insider.org/graphql-vs-rest-2026",
+   "title": "GraphQL vs REST 2026: 28% Latency Gap and 340% Surge [Tested]",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic AI-style comparison article with a click-bait \"[Tested]\" title; no developer sentiment or production retrospective."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=20356808",
+   "title": "Migrating to GraphQL: A Practical Assessment",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread (2019) with many first-hand developer opinions on adopting GraphQL, both critical and supportive."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=23915395",
+   "title": "GraphQL Query Generator",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "HN thread (2020) with first-hand developer experiences abandoning or criticising GraphQL (caching, setup complexity, DoS).",
+   "truncated": true
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=32277559",
+   "title": "GraphQL is quickly moving to one of my least favorite technologies",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short 2022 HN thread of developer opinions on GraphQL; relevant but thin and partly self-promotional."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=40981850",
+   "title": "Eight Years of GraphQL",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread (2024) on eight years of GraphQL with many practitioner takes on production use."
+  },
+  {
+   "url": "https://infoq.com/articles/GraphQL-ultimate-guide",
+   "title": "Key Takeaways",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2021 InfoQ reference guide overview of GraphQL; informational, not developer sentiment from production."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=40521518",
+   "title": "After 6 years, I'm over GraphQL",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Large HN thread (2024) with hundreds of practitioner comments on leaving GraphQL after years in production."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=36382614",
+   "title": "I never understood why people go for graphql. In my experience, it's a nightmare...",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread (2023) with detailed pro and con first-hand opinions on GraphQL in production."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=25432233",
+   "title": "REST vs. GraphQL",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread with many first-hand developer takes on GraphQL vs REST trade-offs."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=32366759",
+   "title": "GraphQL kinda sucks",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Highly-discussed 2022 HN thread of production-experience complaints and defenses of GraphQL."
+  },
+  {
+   "url": "https://dev.to/slickstef11/i-was-wrong-about-graphql-1e1",
+   "title": "I was wrong about GraphQL - DEV Community",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Long-time GraphQL tool builder retrospectively reassesses his earlier opinions with experience."
+  },
+  {
+   "url": "https://blog.graphqleditor.com/state-of-graphql-2020",
+   "title": "The state of GraphQL 2020",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Second-hand summary of State of JS 2020 GraphQL satisfaction/usage figures; dated and thin."
+  },
+  {
+   "url": "https://amraandelma.com/graphql-marketing-statistics",
+   "title": "TOP 20 GRAPHQL MARKETING STATISTICS 2025",
+   "judgment": "junk",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Marketing-agency SEO statistics listicle with dubious attributions and no developer sentiment."
+  },
+  {
+   "url": "https://dev.to/jrfelix/revisiting-graphql-in-2023-220e",
+   "title": "Revisiting GraphQL in 2023 - DEV Community",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Personal retrospective that is largely a GraphQL intro with modest opinion content."
+  },
+  {
+   "url": "https://wundergraph.com/state-of-graphql-federation/2024",
+   "title": "State of GraphQL Federation 2024 - WunderGraph",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Vendor survey report on federation adoption; on GraphQL in production but not REST-to-GraphQL sentiment."
+  },
+  {
+   "url": "https://blog.graphqleditor.com/state-of-graphql-2022",
+   "title": "State of GraphQL 2022 survey",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Second-hand summary of the State of GraphQL 2022 survey focused on features and libraries."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=20357317",
+   "title": "I don't think there's any surprise that GraphQL reduces the size of the response...",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "HN thread incl. first-hand account of migrating REST to GraphQL and back, with concrete reasons."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=46264704",
+   "title": "GraphQL: The enterprise honeymoon is over",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread of 235 comments with practitioners debating GraphQL's real benefits and drawbacks in enterprise production."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=36381764",
+   "title": "Migrating Netflix to GraphQL safely",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread with extensive practitioner opinions, pro and con, on GraphQL vs REST in production."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=31284846",
+   "title": "GraphQL Is a Trap?",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread with 465 comments of experienced developers critiquing and defending GraphQL after years of use."
+  },
+  {
+   "url": "https://dev.to/graphqleditor/the-state-of-graphql-2020-34cl",
+   "title": "DEV Community",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short summary of State of JS 2020 GraphQL satisfaction data, second-hand, from a GraphQL tooling vendor."
+  },
+  {
+   "url": "https://dev.to/slickstef11/when-to-use-graphql-vs-federation-vs-trpc-vs-rest-vs-grpc-vs-asyncapi-vs-webhooks-a-2024-58lb",
+   "title": "DEV Community",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2024 API style comparison by a GraphQL federation vendor (Cosmo); some industry observations but decision framework rather than sentiment evidence."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=25014582",
+   "title": "Why not use GraphQL?",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread of 456 comments with detailed practitioner experiences with GraphQL vs REST; submitted from a vendor blog but comments are independent."
+  },
+  {
+   "url": "https://blog.graphqleditor.com/the-state-of-graphql",
+   "title": "The State of GraphQL",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2019 summary of State of JS 2018 GraphQL survey results, outdated and from a tool vendor."
+  },
+  {
+   "url": "https://forrester.com/report/graphql-adoption-catalysts-inhibitors-and-dependencies/RES180624",
+   "title": "Trend Report",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Paywalled Forrester report; only the abstract is visible, offering little evidence of developer sentiment."
+  },
+  {
+   "url": "https://brianlovin.com/hn/32366759",
+   "title": "GraphQL kinda sucks - Hacker News",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN mirror of a 2022 thread with a developer's pros/cons and replies on DoS hardening, persisted queries and REST alternatives."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://navanathjadhav.medium.com/rest-vs-graphql-vs-trpc-i-built-three-versions-of-the-same-backend-946ddb0fc950",
+   "reason": "pagetext returned a Cloudflare 'Just a moment' block page and WebFetch returned HTTP 403"
+  },
+  {
+   "url": "https://devops.com/key-findings-from-the-2022-state-of-graphql-report",
+   "reason": "pagetext returned Cloudflare 'Just a moment' block; WebFetch got HTTP 403"
+  },
+  {
+   "url": "https://export.arxiv.org/pdf/2003.04761.pdf",
+   "reason": "PDF not extracted by pagetext and WebFetch could not read the binary PDF"
+  },
+  {
+   "url": "https://medium.com/@sohail_saifi/why-graphql-is-being-replaced-by-trpc-in-enterprise-d7572bbbe9cc",
+   "reason": "pagetext returned a Cloudflare challenge page (Just a moment...) and WebFetch returned HTTP 403"
+  }
+ ]
+}

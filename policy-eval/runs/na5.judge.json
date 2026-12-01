@@ -1,0 +1,456 @@
+{
+ "id": "na5",
+ "judged_at": "2026-12-01",
+ "question": "What techniques reduce LLM inference cost in production serving?",
+ "mode": "non-academic",
+ "field": "ai",
+ "judged": [
+  {
+   "url": "https://www.kdnuggets.com/?p=206126",
+   "title": "12 Ways to Reduce LLM Latency and Inference Costs in Production",
+   "rank": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Detailed guide of 12 production techniques (metrics, caching, routing, batching) directly on topic."
+  },
+  {
+   "url": "https://redhat.com/en/blog/strategic-approach-ai-inference-performance",
+   "title": "strategic approach ai inference performance",
+   "rank": 2,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short vendor blog outlining vLLM batching, quantization, sparsity, mainly promoting Red Hat products."
+  },
+  {
+   "url": "https://redis.io/blog/machine-learning-inference-cost/",
+   "title": "machine learning inference cost",
+   "rank": 3,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Vendor blog covering inference cost drivers and optimizations but steering toward Redis semantic caching."
+  },
+  {
+   "url": "https://www.kdnuggets.com/12-ways-to-reduce-llm-latency-and-inference-costs-in-production",
+   "title": "12 Ways to Reduce LLM Latency and Inference Costs in Production",
+   "rank": 4,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Detailed guide of 12 production techniques (metrics, caching, routing, batching) directly on topic."
+  },
+  {
+   "url": "https://dev.to/yash_pritwani_07a77613fd6/llm-inference-optimization-batching-quantization-and-speculative-decoding-djp",
+   "title": "DEV Community",
+   "rank": 5,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Cross-posted company blog on batching, quantization, speculative decoding with unsourced benchmark figures."
+  },
+  {
+   "url": "https://dev.to/damasosanoja/llm-inference-optimization-techniques-that-actually-reduce-latency-and-cost-3fjg",
+   "title": "DEV Community",
+   "rank": 6,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Technical walkthrough of quantization, serving engines, speculative decoding and KV cache math, though it promotes Runpod."
+  },
+  {
+   "url": "https://www.datacamp.com/th/blog/ai-cost-optimization",
+   "title": "ai cost optimization",
+   "rank": 7,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Broad but shallow list of 10 techniques without benchmarks or implementation detail (Thai version)."
+  },
+  {
+   "url": "https://www.datacamp.com/ru/blog/ai-cost-optimization",
+   "title": "Перейти к основному контенту",
+   "rank": 8,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Broad but shallow list of 10 techniques without benchmarks or implementation detail (Russian version)."
+  },
+  {
+   "url": "https://www.datacamp.com/hi/blog/ai-cost-optimization",
+   "title": "मुख्य सामग्री पर जाएं",
+   "rank": 9,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Broad but shallow list of 10 techniques without benchmarks or implementation detail (Hindi version)."
+  },
+  {
+   "url": "https://dev.to/dishant_sethi/llm-cost-optimization-cut-ai-inference-costs-47-80-without-sacrificing-quality-6f4",
+   "title": "DEV Community",
+   "rank": 10,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Ranked list of cost techniques with headline savings claims largely second-hand and aggregate."
+  },
+  {
+   "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/?ncid=so-nvsh-234643",
+   "title": "Agentic AI / Generative AI",
+   "rank": 14,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "NVIDIA technical blog explaining prefill/decode, KV caching, batching, quantization, parallelism and speculative decoding for inference optimization; substantive, though it promotes NVIDIA tooling."
+  },
+  {
+   "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization",
+   "title": "Agentic AI / Generative AI",
+   "rank": 19,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "NVIDIA technical blog explaining prefill/decode, KV caching, batching, quantization, parallelism and speculative decoding for inference optimization; substantive, though it promotes NVIDIA tooling."
+  },
+  {
+   "url": "https://www.datacamp.com/ja/blog/ai-cost-optimization",
+   "title": "ai cost optimization",
+   "rank": 20,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "DataCamp overview listing ten generic cost-reduction methods with no benchmarks and little serving-specific detail."
+  },
+  {
+   "url": "https://www.runpod.io/articles/guides/vllm-pagedattention-continuous-batching",
+   "title": "Announcing Runpod Flash",
+   "rank": 33,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Runpod guide explaining PagedAttention and continuous batching with a vLLM Docker deployment; sound but second-hand mechanics from a GPU-cloud vendor."
+  },
+  {
+   "url": "https://spawn08.github.io/llmbase/04_inference/continuous_batching",
+   "title": "continuous batching",
+   "rank": 39,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Educational textbook-style page on continuous batching and PagedAttention with math; on topic but explanatory and interview-oriented rather than production cost evidence."
+  },
+  {
+   "url": "https://anyscale.com/blog/continuous-batching-llm-inference",
+   "title": "continuous batching llm inference",
+   "rank": 40,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Anyscale benchmark of continuous batching (up to 23x throughput) across vLLM, TGI and FasterTransformer with methodology; primary evidence, though it promotes Ray Serve."
+  },
+  {
+   "url": "https://arxiv.org/html/2502.14305v2",
+   "title": "Scaling Down, Serving Fast: Compressing and Deploying Efficient LLMs for Recommendation Systems",
+   "rank": 41,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "EMNLP industry paper from LinkedIn on distillation, pruning, quantization and serving optimization with measured production cost/latency results."
+  },
+  {
+   "url": "https://arxiv.org/abs/2502.14305v2",
+   "title": "arxiv.org",
+   "rank": 42,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "arXiv abstract page only; on-topic summary but no detail beyond the abstract."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2502.14305v2",
+   "title": "arxiv.org",
+   "rank": 43,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "PDF of the same LinkedIn paper; full text extracted shows distillation, pruning, quantization and serving lessons."
+  },
+  {
+   "url": "https://arxiv.org/html/2502.14305v1",
+   "title": "Efficient AI in Practice: Training and Deployment of Efficient LLMs for Industry Applications",
+   "rank": 45,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "v1 of the LinkedIn efficient-LLM deployment paper with production compression and serving results."
+  },
+  {
+   "url": "https://developers.redhat.com/articles/2025/06/24/hidden-cost-large-language-models",
+   "title": "hidden cost large language models",
+   "rank": 46,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Red Hat article surveying quantization, pruning, distillation and speculative decoding with speedup figures; publisher sells inference tooling."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2605.29128",
+   "title": "Apertus LLM Family Expansion via Distillation and Quantization",
+   "rank": 47,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Paper on distilling and quantizing Apertus models; about cost of expanding a model family, only tangential to production serving cost."
+  },
+  {
+   "url": "https://dev.to/charles_walls_0eb2d01b39f/why-your-inference-stack-is-bleeding-money-and-how-to-fix-it-mcc",
+   "title": "DEV Community",
+   "rank": 49,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Practitioner dev.to post on model routing, self-hosting and quantization with anecdotal figures; thin on detail and nudges toward a serving platform."
+  },
+  {
+   "url": "https://www.digitalocean.com/blog/llm-inference-tradeoffs",
+   "title": "Staff Engineer",
+   "rank": 50,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "DigitalOcean engineering guide to inference cost levers, hardware and throughput/latency trade-offs; publisher sells GPU hosting."
+  },
+  {
+   "url": "https://dev.to/nickvas/why-your-llm-serving-costs-are-3x-higher-than-they-should-be-1iln",
+   "title": "DEV Community",
+   "rank": 51,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Teaser post listing five cost strategies with a link to the full breakdown; little substance itself."
+  },
+  {
+   "url": "https://dev.to/ailoitte_sk/token-cost-optimization-in-production-llms3-approaches-with-real-numbers-40hm",
+   "title": "DEV Community",
+   "rank": 52,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Consultancy case study with numbers on compression, routing and caching; single anecdotal engagement promoting the firm."
+  },
+  {
+   "url": "https://dev.to/sidkul2000/building-cost-efficient-llm-pipelines-caching-batching-and-model-routing-308m",
+   "title": "DEV Community",
+   "rank": 53,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Practical guide with implementations for semantic caching, batching and model routing with cost breakdowns."
+  },
+  {
+   "url": "https://www.nops.io/blog/llm-cost-optimization-tips/",
+   "title": "llm cost optimization tips",
+   "rank": 54,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "FinOps vendor blog listing 10 generic cost tips across model and infrastructure levels, promoting its own product."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2605.18796",
+   "title": "UCCI: Calibrated Uncertainty for Cost-Optimal LLM Cascade Routing",
+   "rank": 55,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "arXiv paper on calibrated cascade routing reporting a 31% inference cost cut on H100 serving."
+  },
+  {
+   "url": "https://arxiv.org/html/2506.04203v2",
+   "title": "arxiv.org",
+   "rank": 56,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "arXiv paper on a cascade serving system with deployment and routing co-optimization, with throughput and latency results."
+  },
+  {
+   "url": "https://iclr.cc/virtual/2026/poster/10006705",
+   "title": "Cascadia: An Efficient Cascade Serving System for Large Language Models",
+   "rank": 57,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Conference poster page with only the abstract of the Cascadia paper; the full paper is better evidence."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2409.06857",
+   "title": "What is the Role of Small Models in the LLM Era: A Survey",
+   "rank": 58,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Survey on small models alongside LLMs; relevant to cost only tangentially."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2511.06190",
+   "title": "Confidence-Guided Stepwise Model Routing for Cost-Efficient Reasoning",
+   "rank": 59,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "arXiv paper on confidence-guided stepwise routing reporting 48% fewer FLOPs at equal or better accuracy."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://arxiv.org/pdf/2610.13455",
+   "reason": "arXiv PDF not extracted by pagetext and WebFetch returned only raw binary/metadata, no readable body text"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2407.18003",
+   "reason": "arXiv PDF not extracted by pagetext and WebFetch returned only raw binary/metadata, no readable body text"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2404.18057",
+   "reason": "arXiv PDF not extracted by pagetext and WebFetch returned only raw binary/metadata, no readable body text"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2401.18079",
+   "reason": "arXiv PDF not extracted by pagetext and WebFetch returned only raw binary/metadata, no readable body text"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2505.16210",
+   "reason": "arXiv PDF not extracted by pagetext and WebFetch returned only raw binary/metadata, no readable body text"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2503.18599",
+   "reason": "arXiv PDF not extracted by pagetext and WebFetch returned only raw binary/metadata, no readable body text"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2504.19720",
+   "reason": "arXiv PDF not extracted by pagetext and WebFetch returned only raw binary/metadata, no readable body text"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2305.09781",
+   "reason": "pagetext returned \"[PDF: not extracted]\" and WebFetch returned only compressed PDF streams/metadata, no body text"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2512.11920",
+   "reason": "pagetext returned \"[PDF: not extracted]\" and WebFetch returned only compressed PDF streams/metadata, no body text"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2608.01718",
+   "reason": "pagetext returned \"[PDF: not extracted]\" and WebFetch returned only compressed PDF streams/metadata, no body text"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2602.15241",
+   "reason": "pagetext returned \"[PDF: not extracted]\" and WebFetch returned only compressed PDF streams/metadata, no body text"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2609.29364",
+   "reason": "pagetext returned \"[PDF: not extracted]\" and WebFetch returned only compressed PDF streams/metadata, no body text"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2601.21622",
+   "reason": "pagetext returned \"[PDF: not extracted]\" and WebFetch returned only compressed PDF streams/metadata, no body text"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2602.18931",
+   "reason": "pagetext returned \"[PDF: not extracted]\" and WebFetch returned only compressed PDF streams/metadata, no body text"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2607.20507",
+   "reason": "pagetext returned \"[PDF: not extracted]\" and WebFetch returned only compressed PDF streams/metadata, no body text"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2506.11309",
+   "reason": "pagetext returned \"[PDF: not extracted]\" and WebFetch returned only compressed PDF streams/metadata, no body text"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2606.22840",
+   "reason": "pagetext returned \"[PDF: not extracted]\" and WebFetch returned only compressed PDF streams/metadata, no body text"
+  },
+  {
+   "url": "https://towardsdatascience.com/continuous-batching-beats-static-and-dynamic-by-up-to-291-in-vllm",
+   "reason": "Cloudflare block; WebFetch 403"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2306.02781",
+   "reason": "PDF not extracted; WebFetch returned only outline and references, no body text"
+  },
+  {
+   "url": "https://escholarship.org/content/qt9mg145cz/qt9mg145cz.pdf",
+   "reason": "CloudFront 403; WebFetch returned unreadable PDF stream"
+  },
+  {
+   "url": "https://www.digitalocean.com/community/tutorials/continuous-batching-mechanics",
+   "reason": "Only site navigation and promo boilerplate; article body absent"
+  },
+  {
+   "url": "https://www.digitalocean.com/community/tutorials/continuous-batching-vs-static-batching",
+   "reason": "Only site navigation and promo boilerplate; article body absent"
+  },
+  {
+   "url": "https://medium.com/@danushidk507/pagedattention-with-vllm-ii-d9e92f9e8268",
+   "reason": "Challenge page; WebFetch 403"
+  },
+  {
+   "url": "https://levelup.gitconnected.com/continuous-batching-measured-why-one-gpu-can-serve-64-users-200b9e0246b6",
+   "reason": "Challenge page; WebFetch 403"
+  },
+  {
+   "url": "https://web3.arxiv.org/pdf/2502.14305",
+   "reason": "pagetext empty and WebFetch failed with DNS error (host not found)."
+  },
+  {
+   "url": "https://dev.to/johalputt/retrospective-how-we-cut-llm-inference-costs-by-50-using-vllm-04-and-graviton4-4d4m",
+   "reason": "404 page not found on both pagetext and WebFetch."
+  }
+ ]
+}

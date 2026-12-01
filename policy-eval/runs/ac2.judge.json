@@ -1,0 +1,420 @@
+{
+ "id": "ac2",
+ "judged_at": "2026-12-01",
+ "question": "What is the measured efficacy of GLP-1 receptor agonists for weight maintenance after discontinuation?",
+ "mode": "academic",
+ "field": "med",
+ "judged": [
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12702299/",
+   "title": "pmc.ncbi.nlm.nih.gov",
+   "rank": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Peer-reviewed eClinicalMedicine systematic review and meta-analysis of metabolic rebound after GLP-1 RA discontinuation."
+  },
+  {
+   "url": "https://www.repository.cam.ac.uk/items/c307d6a7-8d00-4aa9-aa6a-f65a59e178c1",
+   "title": "Repository logo",
+   "rank": 4,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Cambridge repository record of a peer-reviewed systematic review with nonlinear meta-regression: ~60% of lost weight regained at 1 year, plateau ~75%."
+  },
+  {
+   "url": "https://digitalcommons.sacredheart.edu/physasst_fac/41",
+   "title": "Document Type",
+   "rank": 8,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Repository record with abstract of an Obesity Reviews meta-analysis of 8 RCTs (2372 participants) on weight regain after GLP-1 RA discontinuation."
+  },
+  {
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12155999/",
+   "title": "Weight Regain After Liraglutide, Semaglutide or Tirzepatide Interruption: A Narrative Review of Randomized Studies",
+   "rank": 10,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Peer-reviewed narrative review of randomized studies on weight regain after liraglutide, semaglutide or tirzepatide interruption."
+  },
+  {
+   "url": "https://news.cornell.edu/index.php/node/327774",
+   "title": "Discontinuing anti-obesity drug tirzepatide leads to weight regain",
+   "rank": 11,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Cornell press release on the SURMOUNT-4 tirzepatide withdrawal trial (JAMA), reporting regain after stopping."
+  },
+  {
+   "url": "https://news.cornell.edu/index%2ephp/node/327774",
+   "title": "Discontinuing anti-obesity drug tirzepatide leads to weight regain",
+   "rank": 12,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Duplicate URL variant of the Cornell SURMOUNT-4 press release; same content."
+  },
+  {
+   "url": "https://clinician.nejm.org/CLINjwNA59696",
+   "title": "clinician.nejm.org",
+   "rank": 13,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "NEJM Journal Watch summary of a BMJ meta-analysis of 37 trials giving regain rate (0.4 kg/month) and projected return to baseline at about 2 years."
+  },
+  {
+   "url": "https://www.medicalnewstoday.com/amp/articles/real-world-data-outcome-stopping-glp1-drugs",
+   "title": "real world data outcome stopping glp1 drugs",
+   "rank": 14,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Medical News Today report of a Cleveland Clinic real-world cohort (n=7,938) showing small regain 1 year after stopping semaglutide/tirzepatide, with caveats."
+  },
+  {
+   "url": "https://clinician.nejm.org/weight-regain-stopping-obesity-medications-CLINjwNA59696",
+   "title": "weight regain stopping obesity medications CLINjwNA59696",
+   "rank": 15,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Duplicate URL variant of the NEJM Journal Watch summary of the BMJ meta-analysis on regain."
+  },
+  {
+   "url": "https://www.foxnews.com/health/stopping-ozempic-new-study-reveals-surprising-weight-regain-results-after-glp-1s.amp",
+   "title": "Stopping Ozempic? New study reveals surprising weight regain results after GLP-1s",
+   "rank": 16,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Fox News second-hand coverage of the Cleveland Clinic cohort study; accurate but thin and wrapped in site navigation."
+  },
+  {
+   "url": "https://www.amgen.com/_bin/old-prescription-gap",
+   "title": "A Reality That's Been Hard to See",
+   "rank": 17,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Amgen marketing page on GLP-1 persistence citing discontinuation and regain data to promote long-term therapy; secondary and promotional."
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/9542252",
+   "title": "pmc.ncbi.nlm.nih.gov",
+   "rank": 23,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "STEP 1 trial extension full text: 11.6 percentage points of the 17.3% loss regained one year after semaglutide withdrawal; direct primary evidence (authors include Novo Nordisk employees, but publisher sells nothing)."
+  },
+  {
+   "url": "https://discovery.ucl.ac.uk/id/eprint/10149199/1/Diabetes%20Obesity%20Metabolism%20-%202022%20-%20Wilding%20-%20Weight%20regain%20and%20cardiometabolic%20effects%20after%20withdrawal%20of%20semaglutide%20.pdf",
+   "title": "Diabetes Obesity Metabolism 2022 Wilding Weight regain and cardiometabolic effects after withdrawal of semaglutide",
+   "rank": 24,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Publisher PDF of the same STEP 1 extension paper (text read via PDF extraction); primary trial evidence on regain after semaglutide withdrawal."
+  },
+  {
+   "url": "https://www.healio.com/news/endocrinology/20210510/step-4-significant-weight-loss-maintained-with-weekly-semaglutide",
+   "title": "step 4 significant weight loss maintained with weekly semaglutide",
+   "rank": 26,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Healio news on STEP 4 (switch to placebo after 20 weeks); on topic but second-hand, short and 2021."
+  },
+  {
+   "url": "https://www.news-medical.net/news/20250723/What-happens-to-your-weight-after-quitting-GLP-1-anti-obesity-drugs.aspx",
+   "title": "What happens to your weight after quitting GLP-1 anti-obesity drugs?",
+   "rank": 27,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "News-Medical summary of a BMC Medicine systematic review of RCTs on weight regain after stopping anti-obesity drugs; gives pooled regain timing and findings, though second-hand."
+  },
+  {
+   "url": "https://www.cam.ac.uk/research/news/patients-regain-weight-rapidly-after-stopping-weight-loss-drugs-but-still-keep-off-a-quarter-of",
+   "title": "A woman makes a weekly subcutaneous injection of Semaglutide in the stomach",
+   "rank": 28,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "University of Cambridge news release on a meta-analysis of regain after stopping weight-loss drugs (retain about a quarter of the weight lost); substantive quantitative findings, second-hand."
+  },
+  {
+   "url": "https://connectsci.au/news/news-parent/7629/Progress-lost-within-2-years-of-stopping-weight",
+   "title": "Progress lost within 2 years of stopping weight",
+   "rank": 29,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "News item on the BMJ meta-analysis (0.4 kg/month regain, return to baseline in about 1.7 years) with expert comments; second-hand summary."
+  },
+  {
+   "url": "https://www.eurekalert.org/news-releases/1111469",
+   "title": "www.eurekalert.org",
+   "rank": 30,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "EurekAlert release of the Oxford BMJ meta-analysis (37 studies, 9,341 participants, 0.4 kg/month regain) with limitations noted; substantive though a press release."
+  },
+  {
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2812936",
+   "title": "Key Points",
+   "rank": 31,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "JAMA SURMOUNT-4 RCT: placebo group regained 14.0% of weight over 52 weeks after tirzepatide withdrawal vs further 5.5% loss on continuation; primary data."
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12645400/",
+   "title": "Key Points",
+   "rank": 32,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "SURMOUNT-4 post hoc analysis in PMC quantifying weight regain after tirzepatide withdrawal and cardiometabolic changes."
+  },
+  {
+   "url": "https://vivo.weill.cornell.edu/display/pubid38078870",
+   "title": "vivo.weill.cornell.edu",
+   "rank": 34,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Faculty profile page listing publications including SURMOUNT-4, without substantive findings itself."
+  },
+  {
+   "url": "https://www.acc.org/latest-in-cardiology/journal-scans/2025/12/09/16/51/surmount-4",
+   "title": "SURMOUNT-4: Weight Reversal Post Tirzepatide Withdrawal",
+   "rank": 35,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "ACC journal scan summarizing SURMOUNT-4 post hoc results: 82% of placebo arm regained >25% of lost weight at one year."
+  },
+  {
+   "url": "https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2025/12/09/16/51/SURMOUNT-4",
+   "title": "SURMOUNT-4: Weight Reversal Post Tirzepatide Withdrawal",
+   "rank": 36,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Same ACC SURMOUNT-4 journal scan (case-variant URL) with regain figures by category."
+  },
+  {
+   "url": "https://www.healio.com/news/endocrinology/20231006/adults-with-obesity-using-tirzepatide-maintain-remarkable-weight-loss-at-88-weeks",
+   "title": "adults with obesity using tirzepatide maintain remarkable weight loss at 88 weeks",
+   "rank": 37,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Healio 2023 news report on SURMOUNT-4 weight maintenance at 88 weeks; second-hand but informative."
+  },
+  {
+   "url": "https://www.health.harvard.edu/staying-healthy/weaning-off-a-glp-1-tips-for-the-transition",
+   "title": "Weaning off a GLP-1? Tips for the transition",
+   "rank": 38,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Harvard Health consumer article citing a BMJ meta-analysis (about a pound per month regain); second-hand, advice-oriented."
+  },
+  {
+   "url": "https://www.urmc.rochester.edu/news/publications/health-matters/what-happens-when-you-stop-taking-a-glp-1",
+   "title": "Healthy Living",
+   "rank": 39,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Academic medical centre patient article saying most regain weight after stopping GLP-1; general, few numbers."
+  },
+  {
+   "url": "https://www.urmc.rochester.edu/news./publications/health-matters/what-happens-when-you-stop-taking-a-glp-1",
+   "title": "Healthy Living",
+   "rank": 40,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Same Rochester patient article via a dotted-host URL variant; general, few numbers."
+  },
+  {
+   "url": "https://www.scientificamerican.com/article/what-happens-after-you-quit-weight-loss-drugs-a-new-study-offers-some-clues/",
+   "title": "Weight and Health Benefits Vanish Fast after Quitting Weight-Loss Drugs, Study Finds",
+   "rank": 42,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "News report of the BMJ review quantifying regain (~1 lb/month, return to baseline within ~1.7 years) with expert commentary."
+  },
+  {
+   "url": "https://www.newsweek.com/how-keep-weight-off-stopping-glp1s-study-12528476",
+   "title": "ObesityOzempicWeight gainWeight LossStudy",
+   "rank": 43,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Newsweek report on a small trial and a ~40-study review with regain figures and clinician commentary; second-hand but substantive."
+  },
+  {
+   "url": "https://abcnews.com/Health/glp-1s-work-stopped-effects-stop-expert/story?id=124009776",
+   "title": "GLP-1s work but when they're stopped, the effects stop too: Expert",
+   "rank": 44,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "ABC News summary of a BMC Medicine meta-analysis (11 studies) on regain after stopping; thin, mostly second-hand."
+  },
+  {
+   "url": "https://www.weightwatchers.com/us/blog/glp1-weight-regain",
+   "title": "glp1 weight regain",
+   "rank": 47,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Weight Watchers blog summarizing research on regain after stopping GLP-1s; second-hand and promotes its own program."
+  },
+  {
+   "url": "https://www.yahoo.com/news/articles/people-stop-taking-glp-1-005748371.html",
+   "title": "People regained weight, worsened heart health after stopping weight loss drugs: review",
+   "rank": 52,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "News report of the BMJ meta-analysis with key figures (0.4 kg/month, 4.8 kg in year one) but second-hand."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41399474/",
+   "reason": "PubMed cookie wall; WebFetch also returned no article"
+  },
+  {
+   "url": "https://ora.ox.ac.uk/objects/uuid:e4aafdcc-9708-4882-a03b-4627f41fc3a6/files/rcj82k9271",
+   "reason": "PDF not extracted; WebFetch returned only PDF internals"
+  },
+  {
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12535773/",
+   "reason": "reCAPTCHA page in both fetches"
+  },
+  {
+   "url": "https://www.ox.ac.uk/node/8795555",
+   "reason": "Cloudflare challenge; WebFetch 403"
+  },
+  {
+   "url": "https://www.phc.ox.ac.uk/files/research/eco-2025-poster_samwest.pdf",
+   "reason": "CloudFront 403 in both fetches"
+  },
+  {
+   "url": "https://www.medrxiv.org/content/10.1101/2025.06.09.25328726.full.pdf",
+   "reason": "Cloudflare block; WebFetch 403"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7988425",
+   "reason": "PMC reCAPTCHA block page via both raw and WebFetch"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8265765",
+   "reason": "PMC reCAPTCHA block page via both raw and WebFetch"
+  },
+  {
+   "url": "https://www.thieme-connect.de/products/ejournals/html/10.1055/s-0041-1735670",
+   "reason": "Thieme bot-protection interstitial via both raw and WebFetch"
+  },
+  {
+   "url": "https://thieme-connect.de/products/ejournals/html/10.1055/s-0041-1735670?lang=en",
+   "reason": "Thieme bot-check page via pagetext and WebFetch; no article text."
+  },
+  {
+   "url": "https://www.thieme-connect.com/products/ejournals/html/10.1055/s-0041-1735670",
+   "reason": "Thieme bot-check page via pagetext and WebFetch; no article text."
+  },
+  {
+   "url": "https://www.qxmd.com/r/33755728",
+   "reason": "qxmd.com blocked by Cloudflare/403 via pagetext and WebFetch."
+  },
+  {
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40903801/",
+   "reason": "PubMed cookie wall in pagetext and WebFetch; no article text"
+  },
+  {
+   "url": "https://www.yahoo.com/news/articles/people-stop-taking-glp1s-201800911.html",
+   "reason": "Page text empty; WebFetch 404"
+  },
+  {
+   "url": "https://www.aarp.org/health/drugs-supplements/stopping-glp-1-weight-regain/",
+   "reason": "CloudFront 403 block; WebFetch 403"
+  },
+  {
+   "url": "https://www.weightwatchers.com/au/blog/glp1-weight-regain",
+   "reason": "Empty text; WebFetch 404"
+  },
+  {
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41909366/",
+   "reason": "Cookie wall; WebFetch returned no content"
+  },
+  {
+   "url": "https://ox.ac.uk/news/2026-01-08-new-study-finds-stopping-weight-loss-drugs-linked-faster-regain-ending-diet",
+   "reason": "Challenge page; WebFetch 403"
+  },
+  {
+   "url": "https://oxfordhealthbrc.nihr.ac.uk/stopping-weight-loss-drugs-linked-to-faster-regain-than-ending-diet-programmes/",
+   "reason": "Challenge page; WebFetch 403"
+  },
+  {
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41500720/",
+   "reason": "Cookie wall on both pagetext and WebFetch; no abstract text."
+  },
+  {
+   "url": "https://epocrates.com/online/article/weight-often-rebounds-after-stopping-weight-loss-meds",
+   "reason": "US-only geo gate in pagetext; WebFetch returned 403."
+  }
+ ]
+}

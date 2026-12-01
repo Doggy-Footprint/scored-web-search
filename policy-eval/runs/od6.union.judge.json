@@ -1,0 +1,199 @@
+{
+ "id": "od6",
+ "judged_at": "2026-12-01",
+ "question": "How do you make Kubernetes wait until a container can actually serve traffic before sending it any?",
+ "mode": "official-docs",
+ "field": "cs",
+ "judged": [
+  {
+   "url": "https://v1-36.docs.kubernetes.io/docs/reference/kubernetes-api/core/endpoints-v1",
+   "title": "Endpoints",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Auto-generated Endpoints API reference; deprecated legacy object, no guidance on waiting for readiness."
+  },
+  {
+   "url": "https://v1-34.docs.kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes",
+   "title": "Liveness, Readiness, and Startup Probes",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official docs section defining readiness, startup and liveness probes and that failing readiness removes the pod from service endpoints."
+  },
+  {
+   "url": "https://v1-35.docs.kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle",
+   "title": "Pod Lifecycle",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Pod Lifecycle doc covering probes, readiness conditions and readinessGates for traffic eligibility."
+  },
+  {
+   "url": "https://v1-35.docs.kubernetes.io/blog/2025/06/03/start-sidecar-first",
+   "title": "Start Sidecar First: How To Avoid Snags",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official blog on sidecar start ordering; uses readinessProbe on sidecars, only tangentially about gating traffic."
+  },
+  {
+   "url": "https://v1-36.docs.kubernetes.io/blog/2025/06/03/start-sidecar-first",
+   "title": "Start Sidecar First: How To Avoid Snags",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Duplicate of the sidecar-first blog under another version; only tangentially about gating traffic."
+  },
+  {
+   "url": "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.34",
+   "title": "Kubernetes API Reference Docs",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Generated API reference index/navigation with no readiness content in the page text."
+  },
+  {
+   "url": "https://kubernetes.io/docs/reference/kubernetes-api/core/pod-v1",
+   "title": "Pod",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Auto-generated Pod API reference listing readinessProbe fields; field-level reference only, no explanatory guidance."
+  },
+  {
+   "url": "https://kubernetes.io/blog/2022/12/26/pod-scheduling-readiness-alpha",
+   "title": "Kubernetes 1.26: Pod Scheduling Readiness",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Blog about scheduling gates (pre-scheduling readiness), a different concept from serving traffic readiness."
+  },
+  {
+   "url": "https://v1-36.docs.kubernetes.io/blog/2025/10/20/seven-kubernetes-pitfalls-and-how-to-avoid",
+   "title": "7 Common Kubernetes Pitfalls (and How I Learned to Avoid Them)",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Community blog on Kubernetes pitfalls with a section on readiness/liveness probes; brief and general."
+  },
+  {
+   "url": "https://v1-36.docs.kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle",
+   "title": "Pod Lifecycle",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Pod Lifecycle doc (v1.36) covering probes, readiness and traffic eligibility."
+  },
+  {
+   "url": "https://v1-36.docs.kubernetes.io/docs/reference/kubernetes-api/discovery/endpoint-slice-v1",
+   "title": "EndpointSlice",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Auto-generated EndpointSlice API reference; only tangentially covers the ready condition."
+  },
+  {
+   "url": "https://v1-32.docs.kubernetes.io/docs/concepts/scheduling-eviction/pod-scheduling-readiness",
+   "title": "Pod Scheduling Readiness",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Pod scheduling gates concern when a Pod is scheduled, not when a container serves traffic."
+  },
+  {
+   "url": "https://v1-33.docs.kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle",
+   "title": "Pod Lifecycle",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Pod lifecycle doc covering readiness probes, readiness gates and removal from Service endpoints."
+  },
+  {
+   "url": "https://v1-32.docs.kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle",
+   "title": "Pod Lifecycle",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Pod lifecycle doc covering readiness probes, readiness gates and removal from Service endpoints."
+  },
+  {
+   "url": "https://v1-32.docs.kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes",
+   "title": "Liveness, Readiness, and Startup Probes",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official concept page defining readiness, liveness and startup probes and their effect on Service endpoints."
+  },
+  {
+   "url": "https://v1-32.docs.kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes",
+   "title": "Configure Liveness, Readiness and Startup Probes",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official task guide with concrete YAML and parameters for readiness and startup probes."
+  },
+  {
+   "url": "https://kubernetes.io/docs/concepts/services-networking/endpoint-slices",
+   "title": "EndpointSlices",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "EndpointSlices concept page; mentions ready condition but the probe configuration is elsewhere."
+  },
+  {
+   "url": "https://kubernetes.io/blog/2025/04/24/endpoints-deprecation",
+   "title": "Kubernetes v1.33: Continuing the transition from Endpoints to EndpointSlices",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Blog on Endpoints deprecation; on the traffic path but not about waiting for readiness."
+  },
+  {
+   "url": "https://kubernetes.io/docs/reference/kubernetes-api/core/service-v1",
+   "title": "Service",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Service API reference; little direct guidance on gating traffic until a container is ready."
+  },
+  {
+   "url": "https://v1-35.docs.kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes",
+   "title": "Liveness, Readiness, and Startup Probes",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official concept page defining readiness, liveness and startup probes and their effect on Service endpoints."
+  }
+ ],
+ "unreachable": []
+}

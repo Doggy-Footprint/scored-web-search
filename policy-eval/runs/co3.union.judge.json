@@ -1,0 +1,237 @@
+{
+ "id": "co3",
+ "judged_at": "2026-12-01",
+ "question": "What is the community reaction to recent open-weight model licensing changes?",
+ "mode": "community-opinion",
+ "field": "opinion",
+ "judged": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Lemmy_(social_network)",
+   "title": "Lemmy (social network)",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Wikipedia on Lemmy social network; unrelated to open-weight licensing."
+  },
+  {
+   "url": "https://theregister.com/columnists/2026/09/15/open-weights-are-not-open-source-why-ais-favorite-label-is-under-dispute/5295436",
+   "title": "Open weights are not open source: Why AI's favorite label is under dispute",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Register column on open weights vs open source definitions; touches licensing but little community reaction to licence changes."
+  },
+  {
+   "url": "https://dev.to/jay_all_day/meet-openais-new-open-weight-models-the-future-of-ai-reasoning-is-here-b5h",
+   "title": "DEV Community",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic DEV post on gpt-oss specs with filler prose; no licensing or community reaction."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Ollama",
+   "title": "Ollama",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Wikipedia on Ollama runtime; not about licensing changes."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=49048034",
+   "title": "Open-weight AI is having its Kubernetes moment",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread on open-weight bans and regulation; real community opinion but focused on bans, little on licensing."
+  },
+  {
+   "url": "https://techcrunch.com/?p=2987761",
+   "title": "OpenAI CEO Sam Altman",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "TechCrunch (via fetch) on OpenAI planning an open model; blocked raw, second-hand and dated, little on licensing reaction."
+  },
+  {
+   "url": "https://techcrunch.com/2025/04/23/openai-seeks-to-make-its-upcoming-open-ai-model-best-in-class",
+   "title": "openai seeks to make its upcoming open ai model best in class",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "TechCrunch (via fetch) on OpenAI open model plans, mentions permissive licence vs Llama/Gemma criticism; dated and thin."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=49076057",
+   "title": "Our position on open-weights models",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Large HN thread reacting to a lab position on open-weights models; substantial community opinion, though licensing is only partially addressed."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Nemotron",
+   "title": "Nemotron",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Wikipedia on Nvidia Nemotron mentioning its open model licence; no community reaction."
+  },
+  {
+   "url": "https://natolambert.substack.com/p/some-thoughts-on-openai-returning",
+   "title": "Some thoughts on OpenAI returning to open releases",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Nathan Lambert blog from April 2025 on OpenAI returning to open releases; informed but outdated and not about licensing changes."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=39901978",
+   "title": "Banning open weight models would be a disaster",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread on banning open-weight models; community opinion but about regulation, not licensing changes."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Business_Source_License",
+   "title": "Business Source License",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Wikipedia on the Business Source License; background on source-available licensing, no open-weight community reaction."
+  },
+  {
+   "url": "https://thestackbeneaththebuzz.substack.com/p/open-weights-are-not-open-source",
+   "title": "Open Weights Are Not Open Source",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Essay arguing open weights are not open source; licensing analysis but one author's view, not community reaction to recent changes."
+  },
+  {
+   "url": "https://blog.prompt20.com/posts/open-weights-ultimate-guide",
+   "title": "Open Weights: The Ultimate Guide (2026 Edition)",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "General open-weights guide with a license taxonomy; broad overview with little on community reaction to licensing changes."
+  },
+  {
+   "url": "https://luizneto.ai/enterprise-open-weight-models-2026",
+   "title": "Open-Weight Models Caught Up. Adoption Fell to 11%",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Consultant newsletter linking open-weight license concerns to enterprise adoption; second-hand stats, promotes the author's brief."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Apertus_(LLM)",
+   "title": "Apertus (LLM)",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Wikipedia on Apertus, an Apache-2.0 Swiss model; tangential, mentions positive reception only."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=36815255",
+   "title": "In the LLM space, \"open source\" is being used to mean \"downloadable weights\"",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "2023 HN discussion on 'open source' meaning downloadable weights, with Llama license criticism; on topic but dated, not about recent changes."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Open-source_license",
+   "title": "Open-source license",
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Generic Wikipedia article on open-source licenses; does not address open-weight models or community reaction."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Qwen",
+   "title": "Qwen",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Wikipedia on Qwen; briefly notes licence shifts (proprietary releases, revenue-threshold licence) but no community reaction."
+  },
+  {
+   "url": "https://blog.promise.legal/open-weight-ai-licensing-risks-startups",
+   "title": "Open-Weight AI Licensing Risks for Startups",
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Law-firm analysis of Llama, Mistral and Qwen license terms and enterprise risks; substantive on licensing, though a service-selling publisher and not community reaction."
+  },
+  {
+   "url": "https://digitalapplied.com/blog/open-weight-model-licence-audit-2026",
+   "title": "We Read the Licences on 2026 Open-Weight Models",
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Licence census of 30 open-weight models; solid data on licences but not community reaction, and the agency publisher markets services."
+  },
+  {
+   "url": "https://dev.to/alanwest/will-open-source-ai-models-be-banned-what-to-download-from-hugging-face-now-9lc",
+   "title": "Will Open-Source AI Models Be Banned? What to Download From Hugging Face Now - DEV Community",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Blog summarising HN/LeCun reaction to open-weights ban fears; about regulation, not licensing changes."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=49676085",
+   "title": "An open letter to Dario: if you mean it, open the weights",
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN comment thread on open-weights advocacy; real community opinion but about opening weights, not licence changes."
+  },
+  {
+   "url": "https://latent.space/p/ainews-much-ado-about-open-weights",
+   "title": "Much ado about Open Weights — Latent Space",
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Newsletter recap of Twitter reactions to the open-weights debate and Kimi K3's commercial-restriction licence."
+  }
+ ],
+ "unreachable": []
+}

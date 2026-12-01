@@ -1,0 +1,472 @@
+{
+ "id": "nw2",
+ "judged_at": "2026-12-01",
+ "question": "What happened in the most recent major cloud provider outage and what was the root cause?",
+ "mode": "news",
+ "field": "news",
+ "judged": [
+  {
+   "url": "https://www.informationweek.com/cloud/lessons-learned-from-recent-major-outages",
+   "title": "Lessons Learned from Recent Major Outages",
+   "rank": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2022 InformationWeek recap of outages and causes; outdated for 'most recent' outage."
+  },
+  {
+   "url": "https://www.informationweek.com/it-infrastructure/lessons-learned-from-recent-major-outages",
+   "title": "Lessons Learned from Recent Major Outages",
+   "rank": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Duplicate URL of the 2022 InformationWeek recap; outdated."
+  },
+  {
+   "url": "https://www.itpro.com/uk/cloud/cloud-management/the-top-three-most-likely-reasons-for-a-cloud-outage",
+   "title": "The top three most likely reasons for a cloud outage",
+   "rank": 3,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "IT Pro explainer on outage causes citing 2017/2021/2023 examples; generic and not the most recent outage."
+  },
+  {
+   "url": "https://aws.amazon.com/id/message/101925/",
+   "title": "aws.amazon.com",
+   "rank": 5,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official AWS post-event summary of the Oct 19-20, 2025 us-east-1 DynamoDB DNS automation defect; primary root-cause documentation, though a newer outage may exist."
+  },
+  {
+   "url": "https://aws.amazon.com/de/message/101925/",
+   "title": "aws.amazon.com",
+   "rank": 6,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official AWS post-event summary of the Oct 19-20, 2025 us-east-1 DynamoDB DNS automation defect; primary root-cause documentation, though a newer outage may exist."
+  },
+  {
+   "url": "https://aws.amazon.com/message/101925",
+   "title": "aws.amazon.com",
+   "rank": 7,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official AWS post-event summary of the Oct 19-20, 2025 us-east-1 DynamoDB DNS automation defect; primary root-cause documentation, though a newer outage may exist."
+  },
+  {
+   "url": "https://aws.amazon.com/fr/message/101925/",
+   "title": "aws.amazon.com",
+   "rank": 8,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official AWS post-event summary of the Oct 19-20, 2025 us-east-1 DynamoDB DNS automation defect; primary root-cause documentation, though a newer outage may exist."
+  },
+  {
+   "url": "https://www.techradar.com/pro/we-know-what-caused-the-recent-massive-google-cloud-outage-and-its-a-bit-embarassing",
+   "title": "We know what caused the recent massive Google Cloud outage - and it's a bit embarassing",
+   "rank": 9,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "TechRadar report on Google Cloud's May 29, 2025 outage and its Service Control root cause, quoting the incident report; fairly detailed second-hand coverage."
+  },
+  {
+   "url": "https://aws.amazon.com/vi/message/101925/",
+   "title": "aws.amazon.com",
+   "rank": 10,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official AWS post-event summary of the Oct 19-20, 2025 us-east-1 DynamoDB DNS automation defect; primary root-cause documentation, though a newer outage may exist."
+  },
+  {
+   "url": "https://phoenixnap.com/blog/cloud-outage",
+   "title": "Cloud Outage: Causes, Impacts, Prevention, and Recovery",
+   "rank": 11,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic cloud-outage explainer from a hosting vendor, no specific recent incident."
+  },
+  {
+   "url": "https://www.techtarget.com/searchcloudcomputing/news/366626012/Google-Cloud-Cloudflare-struck-by-widespread-outages",
+   "title": "Google Cloud Cloudflare struck by widespread outages",
+   "rank": 12,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "News article on the June 2025 Google Cloud outage with root cause (faulty quota update), but dated relative to later outages."
+  },
+  {
+   "url": "https://www.itpro.com/cloud/cloud-management/the-top-three-most-likely-reasons-for-a-cloud-outage",
+   "title": "The top three most likely reasons for a cloud outage",
+   "rank": 13,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Overview of historic outages (S3 2017, AWS 2021, Azure 2023) with causes; not recent."
+  },
+  {
+   "url": "https://www.techtarget.com/it-infrastructure/news/366626012/Google-Cloud-Cloudflare-struck-by-widespread-outages",
+   "title": "Flavijus Piliponis stock.ado",
+   "rank": 15,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Duplicate TechTarget article on the June 2025 Google Cloud outage; outdated as the most recent."
+  },
+  {
+   "url": "https://www.theregister.com/tag/outage",
+   "title": "www.theregister.com",
+   "rank": 17,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Register tag listing page of outage headlines; no single incident analysis."
+  },
+  {
+   "url": "https://nebius.com/blog/posts/incident-post-mortem-analysis-us-central1-service-disruption-on-august-19",
+   "title": "incident post mortem analysis us central1 service disruption on august 19",
+   "rank": 18,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Primary post-mortem of the August 2026 Nebius us-central1 outage with clear root cause and timeline."
+  },
+  {
+   "url": "https://networkoptix.atlassian.net/wiki/spaces/CHS/blog/2026/03/31/5106237497",
+   "title": "[post-mortem] 2026-03-30 - Cloud DB Service Disruption",
+   "rank": 20,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Small vendor's internal Cloud DB post-mortem, not about a major cloud provider outage."
+  },
+  {
+   "url": "https://networkoptix.atlassian.net/wiki/spaces/CHS/blog/2026/03/31/5106237497/post-mortem+2026-03-30+-+Cloud+DB+Service+Disruption",
+   "title": "[post-mortem] 2026-03-30 - Cloud DB Service Disruption",
+   "rank": 21,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Small vendor's postmortem of a minor cloud DB crash; real first-hand postmortem but not a major cloud provider outage."
+  },
+  {
+   "url": "https://status.elastic.co/incidents/8htnrfnbyph2",
+   "title": "Upstream Azure Outage Causing Service Degradation",
+   "rank": 22,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Elastic status incident about an upstream Azure West US 2 AZ outage; first-hand but thin on root cause."
+  },
+  {
+   "url": "https://networkoptix.atlassian.net/wiki/spaces/CHS/blog/2026/05/29/5253562379/post-mortem+2026-05-18+9+30+AM+PST+4+30+PM+UTC+-+Resolved+-+Cloud+Intermittent+Issues",
+   "title": "[post-mortem] 2026-05-18 9:30 AM PST (4:30 PM UTC) - Resolved - Cloud Intermittent Issues",
+   "rank": 23,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Small vendor's own cloud postmortem; not a major provider outage."
+  },
+  {
+   "url": "https://nebius.com/blog/posts/incident-post-mortem-analysis-us-central1-service-disruption-on-march-10",
+   "title": "Incident post-mortem analysis: us-central1 service disruption on March 10, 2026",
+   "rank": 24,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Nebius first-party postmortem of a power incident; detailed but a minor provider, not the major outage asked about."
+  },
+  {
+   "url": "https://networkoptix.atlassian.net/wiki/spaces/CHS/blog/2026/04/28/5181767683/post-mortem+2026-04-24+1+01+-+1+06+PM+PST+8+01+-+8+06+PM+UTC+Cloud+DB+Outage",
+   "title": "[post-mortem] 2026-04-24 1:01 - 1:06 PM PST (8:01 - 8:06 PM UTC) Cloud DB Outage",
+   "rank": 25,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Small vendor's 5-minute DB outage postmortem; off the major-provider scope."
+  },
+  {
+   "url": "https://nebius.com/blog/posts/incident-post-mortem-analysis-eu-north-1-service-disruption",
+   "title": "incident post mortem analysis eu north 1 service disruption",
+   "rank": 27,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Nebius first-party postmortem of an eu-north-1 power fault; detailed but a minor provider."
+  },
+  {
+   "url": "https://builder.aws.com/content/34eRiYFzLeWXtdBSp1a1n1EMa2f/post-mortem-analyzing-the-recent-aws-us-east-1-n-virginia-outage",
+   "title": "AWS Builder Center",
+   "rank": 29,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Community blog summarising the Oct 2025 AWS us-east-1 outage (DynamoDB DNS race condition); accurate but second-hand and dated."
+  },
+  {
+   "url": "https://heise.de/-10859261",
+   "title": "AWS Outage: Amazon Releases Full Root Cause Report",
+   "rank": 30,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Heise report on the AWS Oct 2025 outage detailing the DynamoDB DNS race condition, DWFM and NLB phases from Amazon's postmortem; substantive though second-hand and possibly not the most recent."
+  },
+  {
+   "url": "https://aws.amazon.com/ko/message/101925/",
+   "title": "aws.amazon.com",
+   "rank": 33,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "AWS's own official post-incident summary of the Oct 2025 us-east-1 DynamoDB DNS outage with root cause detail (Korean-locale URL, English text)."
+  },
+  {
+   "url": "https://tech.yahoo.com/computing/articles/aws-outage-post-mortem-fingers-093000693.html",
+   "title": "New on Yahoo",
+   "rank": 34,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Tom's Hardware-style syndicated news recap of the AWS post-mortem; accurate but second-hand."
+  },
+  {
+   "url": "https://newrelic.com/blog/infrastructure-monitoring/aws-outage-why-o11y-is-non-negotiable",
+   "title": "aws outage why o11y is non negotiable",
+   "rank": 36,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Vendor blog recapping the outage with brief timeline, mainly promoting full-stack observability."
+  },
+  {
+   "url": "https://newsletter.pragmaticengineer.com/p/how-aws-deals-with-a-major-outage",
+   "title": "how aws deals with a major outage",
+   "rank": 37,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Pragmatic Engineer deep dive with an AWS incident responder on the outage's DNS Enactor race condition and response; paywalled after partial text."
+  },
+  {
+   "url": "https://www.pingdom.com/outages/aws-outage-october-20th-2025-recap-latest-news-updates-and-status",
+   "title": "Synthetic Monitoring",
+   "rank": 38,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Pingdom recap of root cause (DNS race condition) that is second-hand and ends in a product pitch."
+  },
+  {
+   "url": "https://www.theregister.com/2025/10/20/aws_outage_amazon_brain_drain_corey_quinn/",
+   "title": "Amazon brain drain finally sent AWS down the spout",
+   "rank": 39,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Register opinion column on the outage speculating about AWS brain drain; some timeline but the causal claim is speculative."
+  },
+  {
+   "url": "https://learn.microsoft.com/en-us/answers/a/12543692",
+   "title": "learn.microsoft.com",
+   "rank": 40,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Unrelated Microsoft Q&A thread about a minor Azure outage in Jan 2026, not a major provider outage root cause."
+  },
+  {
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-blames-massive-microsoft-365-outage-on-maintenance-bug/",
+   "title": "www.bleepingcomputer.com",
+   "rank": 41,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "BleepingComputer report on the July 23, 2026 Microsoft 365/Azure West US outage with timeline and the stated maintenance request-conversion bug root cause."
+  },
+  {
+   "url": "https://w.media/?p=41949",
+   "title": "Microsoft Azure outage: Cloud services disrupted after West US network failure, now resolved",
+   "rank": 44,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "News report on the July 23, 2026 West US outage giving duration, affected services and the automation defect that removed routes."
+  },
+  {
+   "url": "https://www.itpro.com/infrastructure/the-microsoft-azure-outage-explained-what-happened-who-was-impacted-and-what-can-we-learn-from-it",
+   "title": "The Microsoft Azure outage explained: What happened, who was impacted, and what can we learn from it?",
+   "rank": 45,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "ITPro explainer on the Oct 2025 Azure Front Door outage, accurate but not the most recent major outage."
+  },
+  {
+   "url": "https://tech-insider.org/au/?p=2284",
+   "title": "tech-insider.org",
+   "rank": 46,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Site homepage listing of headlines with no article on a cloud outage."
+  },
+  {
+   "url": "https://guptadeepak.com/outage-atlas/incidents/azure-west-us-2026-07-23/",
+   "title": "Cloud · Microsoft",
+   "rank": 47,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Incident analysis of the July 23, 2026 Azure West US outage quoting the final PIR root cause (blast radius analysis defect) and remediation commitments."
+  },
+  {
+   "url": "https://guptadeepak.com/outage-atlas/incidents/azure-west-us-2026-02-07/",
+   "title": "Cloud · Microsoft",
+   "rank": 48,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Outage Atlas entry on the Feb 2026 Azure West US power event; sourced but an older incident than the latest."
+  },
+  {
+   "url": "https://infoworld.com/article/4127149/azure-outage-disrupts-vms-and-identity-services-for-over-10-hours-2.html",
+   "title": "by Nidhi Singal",
+   "rank": 49,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "InfoWorld news on the early Feb 2026 Azure policy-change outage; substantive but superseded by later incidents."
+  },
+  {
+   "url": "https://www.digit.in/news/general/why-did-microsoft-azure-crash-company-reveals-surprising-cause-behind-global-outage.html",
+   "title": "Why did Microsoft Azure crash? Company reveals surprising cause behind global outage",
+   "rank": 52,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "News article summarizing Microsoft's Oct 29 2025 Azure Front Door outage: invalid configuration bypassed safeguards, rollback, recovery; second-hand but accurate root cause."
+  },
+  {
+   "url": "https://www.digit.in/news/general/why-did-microsoft-azure-crash-company-reveals-surprising-cause-behind-global-outage.html/amp/",
+   "title": "Why did Microsoft Azure crash? Company reveals surprising cause behind global outage",
+   "rank": 54,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "AMP duplicate of the same Digit article: second-hand summary of the Azure Front Door config-error outage, with root cause but little depth."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://www.thousandeyes.com/blog/internet-report-aws-outage",
+   "reason": "Access Denied (Akamai) via pagetext and HTTP 403 via WebFetch"
+  },
+  {
+   "url": "https://www.thousandeyes.com/blog/internet-report-google-cloud-openai-outage",
+   "reason": "403/Access Denied via pagetext and WebFetch"
+  },
+  {
+   "url": "https://legacywww.networkcomputing.com/node/95012",
+   "reason": "Cloudflare error 1016 via pagetext; HTTP 530 via WebFetch"
+  },
+  {
+   "url": "https://health.atp.azure.com/en-us/status/history/",
+   "reason": "Empty via pagetext; WebFetch certificate hostname error"
+  },
+  {
+   "url": "https://thousandeyes.com/blog/internet-report-when-the-cloud-goes-down",
+   "reason": "403 Access Denied via pagetext and WebFetch"
+  },
+  {
+   "url": "https://tech-insider.org/?p=14423",
+   "reason": "404 Page Not Found via pagetext and WebFetch"
+  },
+  {
+   "url": "https://lk.linkedin.com/in/lakshitha-karunanayake",
+   "reason": "LinkedIn profile; pagetext empty and WebFetch returned HTTP 999"
+  },
+  {
+   "url": "https://www.thousandeyes.com/blog/aws-outage-analysis-october-20-2025",
+   "reason": "Access denied (Akamai) on pagetext; WebFetch HTTP 403"
+  },
+  {
+   "url": "https://medium.com/@ismailkovvuru/aws-us-east-1-dns-dynamodb-outage-oct-20-2025-root-cause-lessons-and-the-future-of-cloud-47bd1848a0c8",
+   "reason": "Cloudflare challenge on pagetext; WebFetch HTTP 403"
+  },
+  {
+   "url": "https://medium.com/@ismailkovvuru/microsoft-365-outage-2026-root-cause-forensic-analysis-77712e57b9fc",
+   "reason": "Medium blocked by Cloudflare challenge in pagetext; WebFetch returned 403."
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/microsoft-azure-outage-at-west-us-region-causes-intermittent-connectivity-failures/",
+   "reason": "DCD blocked by Cloudflare challenge in pagetext; WebFetch returned 403."
+  },
+  {
+   "url": "https://ssojet.com/news/azure-outage-disrupts-services-for-over-10-hours-user-impact",
+   "reason": "Page removed (410 Gone) in both pagetext and WebFetch."
+  },
+  {
+   "url": "https://www.sangfor.com/blog/cloud-and-infrastructure/microsoft-azure-outage-oct-2025",
+   "reason": "Cloudflare block page; WebFetch 403"
+  },
+  {
+   "url": "https://isdown.app/status/azure/outage-history",
+   "reason": "Challenge page; WebFetch 403"
+  }
+ ]
+}

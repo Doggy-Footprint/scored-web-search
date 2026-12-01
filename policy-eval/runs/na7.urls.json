@@ -1,0 +1,252 @@
+[
+ {
+  "url": "https://developers.redhat.com/index%2Ephp/blog/2014/08/14/find-fix-memory-leaks-java-application",
+  "title": "find fix memory leaks java application",
+  "rank": 1
+ },
+ {
+  "url": "https://developers.redhat.com/index%2ephp/blog/2014/08/14/find-fix-memory-leaks-java-application",
+  "title": "find fix memory leaks java application",
+  "rank": 2
+ },
+ {
+  "url": "https://developers.redhat.com/blog/2014/08/14/find-fix-memory-leaks-java-application/",
+  "title": "find fix memory leaks java application",
+  "rank": 3
+ },
+ {
+  "url": "https://www.oracle.com/technical-resources/articles/enterprise-architecture/memory-leaks2.html",
+  "title": "memory leaks2",
+  "rank": 4
+ },
+ {
+  "url": "https://dzone.com/news/how-fix-memory-leaks-java",
+  "title": "how fix memory leaks java",
+  "rank": 5
+ },
+ {
+  "url": "https://docs.oracle.com/en/java/javase/22/troubleshoot/troubleshooting-memory-leaks.html",
+  "title": "3 Troubleshoot Memory Leaks",
+  "rank": 6
+ },
+ {
+  "url": "https://docs.oracle.com/en/java/javase/24/troubleshoot/troubleshooting-memory-leaks.html",
+  "title": "3 Troubleshoot Memory Leaks",
+  "rank": 7
+ },
+ {
+  "url": "https://docs.oracle.com/en/java/javase/11/troubleshoot/troubleshooting-memory-leaks.html",
+  "title": "3 Troubleshoot Memory Leaks",
+  "rank": 8
+ },
+ {
+  "url": "https://inside.getyourguide.com/blog/find-and-fix-oom-and-memory-leaks-in-java-services",
+  "title": "find and fix oom and memory leaks in java services",
+  "rank": 9
+ },
+ {
+  "url": "https://docs.oracle.com/en/java/javase/17/troubleshoot/troubleshooting-memory-leaks.html",
+  "title": "3 Troubleshoot Memory Leaks",
+  "rank": 10
+ },
+ {
+  "url": "https://www.toptal.com/java/hunting-memory-leaks-in-java",
+  "title": "Technology14-minute read",
+  "rank": 11
+ },
+ {
+  "url": "https://www.sumologic.com/blog/memory-leaks-finding-debugging.md",
+  "title": "memory leaks finding debugging",
+  "rank": 12
+ },
+ {
+  "url": "https://engineering.salesforce.com/?p=2018",
+  "title": "How to find out the root cause for a memory leak",
+  "rank": 13
+ },
+ {
+  "url": "https://blog.openresty.com/en/xray-java-mem/?src=org",
+  "title": "xray java mem",
+  "rank": 14
+ },
+ {
+  "url": "https://www.baeldung.com/java-memory-leaks,",
+  "title": "eBook – Guide Spring Cloud – NPI EA (cat=Spring Cloud)",
+  "rank": 15
+ },
+ {
+  "url": "https://dzone.com/articles/how-to-find-and-fix-memory-leaks-in-your-java-appl",
+  "title": "how to find and fix memory leaks in your java appl",
+  "rank": 16
+ },
+ {
+  "url": "https://nodejs.org/en/learn/diagnostics/memory/using-heap-snapshot",
+  "title": "Using Heap Snapshot",
+  "rank": 17
+ },
+ {
+  "url": "https://dev.to/paradane/debugging-a-production-memory-leak-a-step-by-step-walkthrough-42dn",
+  "title": "DEV Community",
+  "rank": 18
+ },
+ {
+  "url": "https://nodejs.org/ro/learn/diagnostics/memory/using-heap-snapshot",
+  "title": "On this page",
+  "rank": 19
+ },
+ {
+  "url": "https://co.linkedin.com/in/jesus-hernandez-barba",
+  "title": "You're in a senior DevOps interview. The interviewer asks:",
+  "rank": 20
+ },
+ {
+  "url": "https://nodejs.org/fr/learn/diagnostics/memory/using-heap-snapshot",
+  "title": "On this page",
+  "rank": 21
+ },
+ {
+  "url": "https://nodejs.org/pt/learn/diagnostics/memory/using-heap-snapshot",
+  "title": "On this page",
+  "rank": 22
+ },
+ {
+  "url": "https://nodejs.org/tr/learn/diagnostics/memory/using-heap-snapshot",
+  "title": "On this page",
+  "rank": 23
+ },
+ {
+  "url": "https://blog.logrocket.com/understanding-memory-leaks-node-js-apps",
+  "title": "understanding memory leaks node js apps",
+  "rank": 24
+ },
+ {
+  "url": "https://dev.to/alanwest/why-your-nodejs-memory-keeps-climbing-in-production-and-how-to-find-the-leak-2nbg",
+  "title": "DEV Community",
+  "rank": 25
+ },
+ {
+  "url": "https://blog.logrocket.com/?p=21275",
+  "title": "blog.logrocket.com",
+  "rank": 26
+ },
+ {
+  "url": "https://dev.to/axiom_agent/nodejs-memory-leaks-in-production-finding-and-fixing-them-fast-1aep",
+  "title": "DEV Community",
+  "rank": 27
+ },
+ {
+  "url": "https://dev.to/benriemer/debugging-memory-leaks-in-nodejs-a-complete-guide-p1g",
+  "title": "DEV Community",
+  "rank": 28
+ },
+ {
+  "url": "https://dev.to/alex_aslam/memory-leaks-in-nodejs-how-we-hunted-down-and-fixed-a-2gb-leak-in-production-2knk",
+  "title": "DEV Community",
+  "rank": 29
+ },
+ {
+  "url": "https://medium.com/reside-team/debugging-node-js-memory-problems-d450787d9253",
+  "title": "Debugging Memory Leaks and Memory Bloat in Node.js",
+  "rank": 30
+ },
+ {
+  "url": "https://dev.to/axiom_agent/nodejs-memory-leaks-in-production-detection-heap-profiling-and-fix-patterns-5e5i",
+  "title": "DEV Community",
+  "rank": 31
+ },
+ {
+  "url": "https://dev.to/abhivyaktii/debugging-nodejs-out-of-memory-crashes-a-practical-step-by-step-story-58po",
+  "title": "DEV Community",
+  "rank": 32
+ },
+ {
+  "url": "https://dev.to/hobbada/debugging-nodejs-memory-leaks-a-complete-troubleshooting-guide-with-real-world-examples-ohm",
+  "title": "DEV Community",
+  "rank": 33
+ },
+ {
+  "url": "https://dev.to/yash_step2dev/how-to-debug-memory-leaks-in-nodejs-production-apps-1nib",
+  "title": "DEV Community",
+  "rank": 34
+ },
+ {
+  "url": "https://nodesource.com/blog/debug-nodejs-memory-leak-ai-heap-snapshot-analysis",
+  "title": "Debug a Node.js Memory Leak in Minutes with AI-Powered Heap Snapshot Analysis",
+  "rank": 35
+ },
+ {
+  "url": "https://publib.boulder.ibm.com/httpserv/cookbook/Major_Tools-Eclipse_Memory_Analyzer_Tool.html",
+  "title": "Eclipse Memory Analyzer Tool",
+  "rank": 36
+ },
+ {
+  "url": "https://www.Eclipse.org/mat",
+  "title": "Memory Analyzer (MAT)",
+  "rank": 37
+ },
+ {
+  "url": "https://www.oracle.com/webfolder/technetwork/tutorials/mooc/JVM_Troubleshooting/week3/lab3_instructions.pdf",
+  "title": "lab3 instructions",
+  "rank": 38
+ },
+ {
+  "url": "https://help.eclipse.org/latest/topic/org.eclipse.mat.ui.help/reference/findingmemoryleak.html",
+  "title": "Finding Memory Leak",
+  "rank": 39
+ },
+ {
+  "url": "https://help.eclipse.org/latest/topic/org.eclipse.mat.ui.help/tasks/runningleaksuspectreport.html",
+  "title": "Running Leak Suspect Report",
+  "rank": 40
+ },
+ {
+  "url": "https://help.eclipse.org/latest/topic/org.eclipse.mat.ui.help/gettingstarted/basictutorial.html?cp=55_1_0",
+  "title": "Basic Tutorial",
+  "rank": 41
+ },
+ {
+  "url": "https://eclipse.dev/mat/",
+  "title": "eclipse.dev",
+  "rank": 42
+ },
+ {
+  "url": "https://help.eclipse.org/latest/topic/org.eclipse.mat.ui.help/welcome.html",
+  "title": "help.eclipse.org",
+  "rank": 43
+ },
+ {
+  "url": "https://help.eclipse.org/latest/topic/org.eclipse.mat.ui.help/gettingstarted/basictutorial.html",
+  "title": "Basic Tutorial",
+  "rank": 44
+ },
+ {
+  "url": "https://wiki.eclipse.org/MemoryAnalyzer",
+  "title": "wiki.eclipse.org",
+  "rank": 45
+ },
+ {
+  "url": "https://www.vogella.com/articles/EclipseMemoryAnalyser/article.html",
+  "title": "Lars Vogel, (©) 2009 - 2025 vogella GmbH :revnumber: 1.4 :revdate: 30.09.2025",
+  "rank": 46
+ },
+ {
+  "url": "https://github.com/eclipse-mat/mat",
+  "title": "github.com",
+  "rank": 47
+ },
+ {
+  "url": "https://www.eclipse.org/forums/index.php/t/29924",
+  "title": "www.eclipse.org",
+  "rank": 48
+ },
+ {
+  "url": "https://dzone.com/articles/java-out-of-memory-heap-analysis?edition=367211",
+  "title": "java out of memory heap analysis",
+  "rank": 49
+ },
+ {
+  "url": "https://projects.eclipse.org/projects/tools.mat/releases/1.15.0/plan",
+  "title": "Eclipse Memory Analyzer 1.15.0",
+  "rank": 50
+ }
+]

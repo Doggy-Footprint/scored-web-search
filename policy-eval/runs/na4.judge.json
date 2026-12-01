@@ -1,0 +1,553 @@
+{
+ "id": "na4",
+ "judged_at": "2026-12-01",
+ "question": "How is Rust async runtime performance compared across tokio, async-std, and smol?",
+ "mode": "non-academic",
+ "field": "cs",
+ "judged": [
+  {
+   "url": "https://github.com/ytakano/async_bench",
+   "title": "- Author: Yuuki Takano",
+   "rank": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Benchmark repo README with hardware, methodology and measured channel/mutex results across std, crossbeam, flume, async-std and Tokio; dated 2022 and covers channels rather than whole runtimes."
+  },
+  {
+   "url": "https://ithelp.ithome.com.tw/articles/10381523",
+   "title": "ithelp.ithome.com.tw",
+   "rank": 3,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Article revisiting Zenoh's ping-pong latency/throughput benchmarks across async-std, Tokio, smol and std with method and results, first-hand."
+  },
+  {
+   "url": "https://reintech.io/blog/tokio-vs-async-std-vs-smol-rust-async-runtime-comparison-2026",
+   "title": "← All posts",
+   "rank": 4,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Qualitative Tokio vs async-std vs smol comparison with little original measured data; generic overview."
+  },
+  {
+   "url": "https://lucaberton.com/blog/rust-async-runtimes-tokio-2026",
+   "title": "rust async runtimes tokio 2026",
+   "rank": 5,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short 2026 overview with an unsourced benchmark table; thin and not reproducible."
+  },
+  {
+   "url": "https://github.com/cojuer/go-rust-channel-benchmark",
+   "title": "go rust channel benchmark",
+   "rank": 6,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Small benchmark repo comparing Go channels with Rust channels under tokio and async-std; some numbers but no smol and narrow scenario."
+  },
+  {
+   "url": "https://microsoft.github.io/RustTraining/async-book/ch07-executors-and-runtimes.html",
+   "title": "Keyboard shortcuts",
+   "rank": 7,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Async Rust book chapter explaining executors and a runtime choice tree; informative but not performance data."
+  },
+  {
+   "url": "https://www.github.com/jkarneges/rust-async-bench",
+   "title": "rust async bench",
+   "rank": 10,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Benchmark repo measuring async/await overhead versus a manual event loop; explicitly not a runtime comparison."
+  },
+  {
+   "url": "https://dev.to/myroslavmokhammadabd/unveiled-tokio-20-dominates-rust-async-runtimes-in-2026-5ci8",
+   "title": "Unveiled: Tokio 2.0 Dominates Rust Async Runtimes in 2026",
+   "rank": 12,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Fabricated-sounding \"Tokio 2.0\" hype post with unsupported figures and no comparison to async-std or smol."
+  },
+  {
+   "url": "https://vorner.github.io/async-bench.html",
+   "title": "Benchmark of different Async approaches in Rust",
+   "rank": 13,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Old (Corona/futures-era) benchmark of Rust async approaches with raw results; does not cover async-std or smol, and the author warns against trusting it."
+  },
+  {
+   "url": "https://github.com/jebrosen/async-file-benchmark",
+   "title": "async file benchmark",
+   "rank": 14,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Archived, unmaintained async-std vs tokio file I/O benchmark whose README says it is not a realistic comparison."
+  },
+  {
+   "url": "https://dev.to/ashish_sharda_a540db2e50e/choosing-your-async-runtime-in-rust-tokio-vs-async-std-2025-edition-12j9",
+   "title": "DEV Community",
+   "rank": 16,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short DEV teaser that only links to a Medium article; no substantive content."
+  },
+  {
+   "url": "https://google.github.io/comprehensive-rust/zh-CN/async/runtimes.html",
+   "title": "Keyboard shortcuts",
+   "rank": 17,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Comprehensive Rust page (Chinese) naming tokio, async-std and smol with one-line descriptions; no performance data."
+  },
+  {
+   "url": "https://github.com/asynchronics/tachyobench",
+   "title": "This is a small benchmarking suite for async",
+   "rank": 18,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "MPSC channel benchmark suite supporting tokio and smol executors; about channels, not runtime comparison."
+  },
+  {
+   "url": "https://zenoh.io/blog/2022-04-14-rust-async-eval/",
+   "title": "2022 04 14 rust async eval",
+   "rank": 19,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Zenoh engineering blog benchmarking async-std, Tokio and smol on networking throughput and latency with a documented setup."
+  },
+  {
+   "url": "https://fuchsia.googlesource.com/fuchsia/+/661b8fb/third_party/rust_crates/vendor/piper/benches/foo.rs",
+   "title": "fuchsia.googlesource.com",
+   "rank": 20,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Raw vendored Rust bench file comparing smol, tokio and async-std channels; code only, no results or analysis."
+  },
+  {
+   "url": "https://docs.rs/criterion2/3.0.0/src/criterion/async_executor.rs.html",
+   "title": "async executor.rs",
+   "rank": 21,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Source of criterion2 async executor trait; only lists tokio/async-std/smol as pluggable bench executors, no comparison."
+  },
+  {
+   "url": "https://docs.rs/crate/thingbuf/latest/source/mpsc_perf_comparison.md",
+   "title": "# Comparing MPSC Channel Performance",
+   "rank": 22,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "thingbuf MPSC channel benchmark including tokio and async-std channels; channel-level not runtime-level, and promotes its own crate.",
+   "truncated": true
+  },
+  {
+   "url": "https://gist.github.com/esemeniuc/2a555c324903410bc3323bb34749e834",
+   "title": "github.com",
+   "rank": 24,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Gist benchmarking locks and a tokio channel read-contention; tokio-only, not a runtime comparison."
+  },
+  {
+   "url": "https://corrode.dev/blog/async/",
+   "title": "Rust Insights",
+   "rank": 25,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Consulting-blog analysis of async Rust runtimes covering tokio dominance, async-std discontinuation and smol; qualitative, no benchmarks but informed.",
+   "truncated": false
+  },
+  {
+   "url": "https://best-of-web.builder.io/library/smol-rs/smol",
+   "title": "Top Related Projects",
+   "rank": 27,
+   "judgment": "junk",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Builder.io marketing homepage with no smol or runtime content."
+  },
+  {
+   "url": "https://fuchsia.googlesource.com/fuchsia/+/5e9ebe22503f55d5c9c0cf1a17881a4f130d2c22/third_party/rust_crates/vendor/smol",
+   "title": "fuchsia.googlesource.com",
+   "rank": 28,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Vendored smol README noting design differences from tokio/async-std without performance data; old version."
+  },
+  {
+   "url": "https://github.com/byron/smol",
+   "title": "github.com",
+   "rank": 29,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Fork of smol repo README (old version) with no comparative performance data."
+  },
+  {
+   "url": "https://github.com/hwchen/smol",
+   "title": "github.com",
+   "rank": 30,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Fork of smol repo README (old version) with no comparative performance data."
+  },
+  {
+   "url": "https://docs.rs/crate/smol/= 0.1.7",
+   "title": "= 0.1.7",
+   "rank": 31,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Old smol 0.1.7 docs.rs page; describes features and compatibility but has no performance comparison."
+  },
+  {
+   "url": "https://github.com/creativcoder/smol",
+   "title": "github.com",
+   "rank": 32,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Stale personal fork of smol README; describes the runtime, no benchmarks."
+  },
+  {
+   "url": "https://docs.rs/crate/smol/0.3.3/source/README.md",
+   "title": "docs.rs",
+   "rank": 33,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Old smol 0.3.3 README on docs.rs; feature overview only, no performance data."
+  },
+  {
+   "url": "https://docs.rs/crate/smol/^0.2.0",
+   "title": "docs.rs",
+   "rank": 34,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "smol 0.2.0 docs.rs metadata page listing dependencies; no comparison content."
+  },
+  {
+   "url": "https://gist.github.com/turkerali/442be3433309e2e057921aae629fc8d5",
+   "title": "gist.github.com",
+   "rank": 35,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Gist copy of the smol introduction blog post by its author; first-hand design rationale versus tokio/async-std but no benchmarks, and a fork."
+  },
+  {
+   "url": "https://github.com/Byron/smol",
+   "title": "github.com",
+   "rank": 36,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Fork of smol repo README; points to a blog post on differences but gives no performance data."
+  },
+  {
+   "url": "https://www.github.com/delta-io/delta-rs/discussions/2359",
+   "title": "Why Tokio over other async runtimes? #2359",
+   "rank": 37,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short GitHub discussion on why delta-rs uses Tokio; maintainer cites inertia and ecosystem, no performance measurements."
+  },
+  {
+   "url": "https://docs.rs/crate/smol/0.3.0/source/README.md",
+   "title": "smol 0.3.0",
+   "rank": 38,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Old smol 0.3.0 README on docs.rs; feature overview, no benchmarks."
+  },
+  {
+   "url": "https://docs.rs/crate/smol/1.2.5/source/README.md",
+   "title": "smol 1.2.5",
+   "rank": 39,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "smol 1.2.5 README on docs.rs; feature overview and compatibility notes, no benchmarks."
+  },
+  {
+   "url": "https://github.com/smol-rs/smol",
+   "title": "github.com",
+   "rank": 40,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official smol-rs repo README; describes the runtime and tokio compatibility but contains no performance comparison."
+  },
+  {
+   "url": "https://docs.rs/crate/smol/2.0.0/source/README.md",
+   "title": "docs.rs",
+   "rank": 41,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "smol README on docs.rs: brief intro to the runtime with no performance comparison."
+  },
+  {
+   "url": "https://docs.rs/crate/smol/0.3.0/target-redirect/src/smol/lib.rs.html",
+   "title": "docs.rs",
+   "rank": 42,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Source of an outdated smol 0.3.0 lib.rs; no comparative performance data."
+  },
+  {
+   "url": "https://leapcell.io/blog/navigating-the-asynchronous-landscape-a-deep-dive-into-async-std-and-tokio",
+   "title": "Navigating the Asynchronous Landscape - A Deep Dive into async-std and Tokio",
+   "rank": 43,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic async-std vs Tokio comparison article, mostly qualitative, omits smol, published by a platform vendor."
+  },
+  {
+   "url": "https://users.rust-lang.org/t/getting-tokio-to-match-actix-web-performance/18659",
+   "title": "Getting tokio to match actix-web performance",
+   "rank": 44,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Forum thread with tokio vs actix-web benchmark numbers; relevant to tokio performance but not a runtime comparison and dated 2018."
+  },
+  {
+   "url": "https://users.rust-lang.org/t/tokio-is-faster-than-async-std-but-can-i-reduce-overhead/58967",
+   "title": "Tokio is faster than async-std, but can I reduce overhead?",
+   "rank": 46,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Forum thread comparing tokio and async-std in one project via flame graphs; anecdotal with a brief expert reply."
+  },
+  {
+   "url": "https://dev.to/speed_engineer/tokio-versus-goroutines-latency-under-adversarial-load-5ll",
+   "title": "DEV Community",
+   "rank": 48,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Tokio vs Go goroutines article with unsourced anecdotal claims; not about async-std or smol."
+  },
+  {
+   "url": "https://github.xiaohuzi123231346.workers.dev/ytakano/async_bench",
+   "title": "async bench",
+   "rank": 49,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Benchmark repo with measured results for channels and mutexes comparing async-std and Tokio, with methodology and hardware."
+  },
+  {
+   "url": "https://android.googlesource.com/platform/external/rust/crates/criterion/+/d9e2661bbdf97b23123613e9b13b321162baeb1c/src/async_executor.rs",
+   "title": "async executor",
+   "rank": 50,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Criterion source file showing it supports tokio, async-std and smol executors; no performance comparison."
+  },
+  {
+   "url": "https://docs.rs/criterion2/1.1.0/src/criterion/async_executor.rs.html",
+   "title": "async executor.rs",
+   "rank": 51,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Source of criterion2 async_executor listing tokio/async-std/smol adapters; no performance comparison."
+  },
+  {
+   "url": "https://docs.rs/crate/criterion/0.5.1/source/src/async_executor.rs",
+   "title": "criterion 0.5.1",
+   "rank": 52,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Criterion source for async executor adapters; no comparison data."
+  },
+  {
+   "url": "https://docs.rs/crate/criterion/0.6.0/source/src/async_executor.rs",
+   "title": "criterion 0.6.0",
+   "rank": 53,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Criterion source for async executor adapters; no comparison data."
+  },
+  {
+   "url": "https://docs.rs/criterion/0.3.6/criterion/async_executor/",
+   "title": "Module criterion::async_executor",
+   "rank": 55,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "API docs for criterion async executor trait; lists runtimes but no performance data."
+  },
+  {
+   "url": "https://docs.rs/criterion2/0.6.0/criterion2/async_executor",
+   "title": "Module criterion2::async_executor",
+   "rank": 56,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "API docs for criterion2 async executor; no performance data."
+  },
+  {
+   "url": "https://docs.rs/criterion2/3.0.2/criterion/async_executor",
+   "title": "Module async_executor",
+   "rank": 57,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "API docs for criterion2 async executor; no performance data."
+  },
+  {
+   "url": "https://www.fedoraproject.org/wiki/Changes/Deprecate_async-std",
+   "title": "Deprecate the async-std Rust crate",
+   "rank": 58,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Fedora change deprecating async-std in favor of smol; relevant context on maintenance, not performance."
+  },
+  {
+   "url": "https://github.com/async-rs/async-std/releases",
+   "title": "github.com",
+   "rank": 59,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "async-std release notes announcing discontinuation and recommending smol; context only, no benchmarks."
+  },
+  {
+   "url": "https://github.com/async-rs/async-std/pull/1099/files",
+   "title": "github.com",
+   "rank": 60,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "PR sunsetting async-std; maintenance context, no performance evidence."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://medium.com/nttlabs/rust-async-runtime-comparison-7a79a4477fed",
+   "reason": "Cloudflare block page in raw; WebFetch 403"
+  },
+  {
+   "url": "https://gitcode.csdn.net/69afd7550a2f6a37c5964c4e.html",
+   "reason": "No usable text in raw; WebFetch 404"
+  },
+  {
+   "url": "https://gitcode.csdn.net/69afd90454b52172bc603ea3.html",
+   "reason": "No usable text in raw; WebFetch 404"
+  },
+  {
+   "url": "https://awesome.ecosyste.ms/projects/github.com%2Fytakano%2Fasync_bench",
+   "reason": "pagetext returned Payment Required; WebFetch got HTTP 403"
+  },
+  {
+   "url": "https://dev.to/johalputt/deep-dive-the-internals-of-rust-185-async-runtime-and-tokio-140-for-low-latency-apps-38bi",
+   "reason": "404 page not found via pagetext and WebFetch"
+  },
+  {
+   "url": "https://github.imc.re/smol-rs/smol/issues/210",
+   "reason": "Cloudflare phishing interstitial; WebFetch 403"
+  },
+  {
+   "url": "https://gitlab.torproject.org/tpo/core/arti/-/issues/1901",
+   "reason": "403 access limited; WebFetch 403"
+  },
+  {
+   "url": "https://docs.rs/crate/dtact/latest/source/Benchmark Analysis Report.pdf",
+   "reason": "PDF not extracted; WebFetch returned no report content."
+  },
+  {
+   "url": "https://medium.com/@AlexanderObregon/async-programming-in-rust-exploring-tokio-and-async-std-97d4b524cef0",
+   "reason": "Cloudflare challenge in raw fetch and HTTP 403 via WebFetch."
+  },
+  {
+   "url": "https://sources.debian.org/src/rust-async-executor/1.13.3-1/benches/executor.rs",
+   "reason": "pagetext returned block page (\"I Challenge Thee\"); WebFetch returned 404"
+  }
+ ]
+}

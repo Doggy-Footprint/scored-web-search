@@ -1,0 +1,558 @@
+{
+ "id": "co6",
+ "judged_at": "2026-12-01",
+ "question": "What do practitioners say about junior developers becoming dependent on AI coding assistants?",
+ "mode": "community-opinion",
+ "field": "opinion",
+ "expansion_keywords": [
+  {
+   "keyword": "cognitive offloading",
+   "source_url": "https://www.infoworld.com/article/4125231/ai-use-may-speed-code-generation-but-developers-skills-suffer.html"
+  },
+  {
+   "keyword": "skill atrophy",
+   "source_url": "https://www.infoworld.com/article/4125231/ai-use-may-speed-code-generation-but-developers-skills-suffer.html"
+  },
+  {
+   "keyword": "technical debt with a bow on it",
+   "source_url": "https://dev.to/adioof/ai-coding-assistants-make-junior-devs-faster-and-worse-at-the-same-time-1ngp"
+  },
+  {
+   "keyword": "The Fundamentals Gap",
+   "source_url": "https://dev.to/adioof/ai-coding-assistants-make-junior-devs-faster-and-worse-at-the-same-time-1ngp"
+  }
+ ],
+ "judged": [
+  {
+   "url": "https://www.itpro.com/software/development/junior-developer-ai-tools-coding-skills",
+   "title": "junior developer ai tools coding skills",
+   "rank": 1,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Second-hand news write-up of one blogger's claim that juniors lack understanding due to AI reliance."
+  },
+  {
+   "url": "https://dev.to/ilyatech/junior-developers-over-reliance-on-ai-coding-assistants-addressing-debugging-and-systems-thinking-202p",
+   "title": "DEV Community",
+   "rank": 2,
+   "round": 1,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic templated essay with no first-hand evidence, reads as AI-generated filler."
+  },
+  {
+   "url": "https://www.theregister.com/2025/02/21/opinion_ai_dumber/",
+   "title": "Hey programmers – is AI making us dumber?",
+   "rank": 3,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Veteran journalist's opinion piece quoting a popular blog post; informed but largely anecdotal."
+  },
+  {
+   "url": "https://www.cio.com/article/4120168/is-ai-eradicating-the-junior-developer.html",
+   "title": "Richard Sonnenblick",
+   "rank": 4,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Contributor opinion on AI and junior developers, mostly about job displacement rather than practitioner dependence reports."
+  },
+  {
+   "url": "https://venturebeat.com/technology/is-vibe-coding-ruining-a-generation-of-engineers",
+   "title": "is vibe coding ruining a generation of engineers",
+   "rank": 5,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Guest opinion piece on vibe coding and junior skill erosion with no original data; pagetext was a block page."
+  },
+  {
+   "url": "https://venturebeat.com/ai/is-vibe-coding-ruining-a-generation-of-engineers",
+   "title": "is vibe coding ruining a generation of engineers",
+   "rank": 6,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Duplicate URL of the same guest opinion piece, speculative without data; pagetext was a block page."
+  },
+  {
+   "url": "https://dev.to/adioof/junior-devs-using-copilot-are-speedrunning-their-own-irrelevance-3587",
+   "title": "DEV Community",
+   "rank": 7,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Dev.to opinion post citing a junior's quote and vague studies; thin first-hand content."
+  },
+  {
+   "url": "https://dev.to/adioof/ai-coding-assistants-make-junior-devs-faster-and-worse-at-the-same-time-1ngp",
+   "title": "DEV Community",
+   "rank": 9,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Dev.to post with first-hand PR-review observations of juniors but little concrete evidence."
+  },
+  {
+   "url": "https://dev.to/olehvolos/ai-is-ruining-junior-devs-f0b",
+   "title": "DEV Community",
+   "rank": 10,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Dev.to opinion post describing junior over-reliance on AI with general reasoning, no data."
+  },
+  {
+   "url": "https://futurism.com/young-coders-ai-cant-program.md",
+   "title": "young coders ai cant program",
+   "rank": 11,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Futurism summary quoting a practitioner's account of juniors reliant on AI who can't explain their code; second-hand but on point."
+  },
+  {
+   "url": "https://dev.to/mittal_technologies/ai-coding-assistants-vs-junior-developers-what-actually-happens-in-real-projects-1lcl",
+   "title": "DEV Community",
+   "rank": 12,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Dev.to opinion on AI assistants vs juniors in real projects; mostly about hiring and capability, thin on dependence."
+  },
+  {
+   "url": "https://dev.to/adioof/ai-coding-assistants-are-making-juniors-worse-and-seniors-lazier-1h2g",
+   "title": "DEV Community",
+   "rank": 14,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand practitioner opinion that Copilot removes junior learning struggle and hides skill erosion."
+  },
+  {
+   "url": "https://tutorialsdojo.com/the-rise-of-human-ai-workflows-2/",
+   "title": "AI Coding Assistants Are Changing Junior Developer Learning Habits",
+   "rank": 15,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "Generic training-site article on AI changing junior learning habits; promotes courses and offers little first-hand evidence."
+  },
+  {
+   "url": "https://labs.sogeti.com/junior-developers-in-the-age-of-generative-ai/",
+   "title": "junior developers in the age of generative ai",
+   "rank": 16,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Sogeti Labs analysis of junior reliance on gen AI, citing Stack Overflow survey data on trust and debugging."
+  },
+  {
+   "url": "https://dev.to/mightyurahara/why-most-junior-developers-will-struggle-in-the-ai-era-47fp",
+   "title": "DEV Community",
+   "rank": 17,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Dev.to opinion piece that juniors skipping fundamentals will struggle; generic advice, little evidence."
+  },
+  {
+   "url": "https://www.infoworld.com/article/4125231/ai-use-may-speed-code-generation-but-developers-skills-suffer.html",
+   "title": "ai use may speed code generation but developers skills suffer",
+   "rank": 18,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "InfoWorld report on Anthropic's randomized trial (52 mostly junior devs) showing AI use lowered skill learning, with practitioner quotes."
+  },
+  {
+   "url": "https://www.cio.com/article/4125236/ai-use-may-speed-code-generation-but-developers-skills-suffer-2.html",
+   "title": "ai use may speed code generation but developers skills suffer 2",
+   "rank": 19,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "CIO syndication of the same report on the Anthropic trial and skill formation, with practitioner quotes."
+  },
+  {
+   "url": "https://dev.to/rawveg/speed-without-stability-34f1",
+   "title": "speed without stability 34f1",
+   "rank": 20,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "Long dev.to essay on AI speed vs stability citing METR and surveys; mostly about experienced developers and quality, only tangentially about junior dependence."
+  },
+  {
+   "url": "https://www.csoonline.com/article/3951403/the-risks-of-entry-level-developers-over-relying-on-ai.html",
+   "title": "the risks of entry level developers over relying on ai",
+   "rank": 21,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "CSO feature quoting experts on entry-level developers over-relying on AI; on topic but journalist-mediated.",
+   "truncated": false
+  },
+  {
+   "url": "https://leaddev.com/leadership/tech-ceos-reckon-with-impact-junior-developers",
+   "title": "tech ceos reckon with impact junior developers",
+   "rank": 22,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "LeadDev news roundup of CEO and blogger concerns about junior devs losing fundamentals; second-hand."
+  },
+  {
+   "url": "https://spectrum.ieee.org/vibe-coding",
+   "title": "“Wait! Am I a vibe coder?”",
+   "rank": 23,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "IEEE Spectrum piece on vibe coding with practitioner quotes; only tangentially touches juniors."
+  },
+  {
+   "url": "https://dev.to/iamsaadmehmood/why-junior-developers-must-understand-the-code-not-just-ai-and-vibe-coding-26f2",
+   "title": "why junior developers must understand the code not just ai and vibe coding 26f2",
+   "rank": 24,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand practitioner post on juniors pasting AI code without understanding it, with concrete failure modes."
+  },
+  {
+   "url": "https://dev.to/zblauser/on-the-vibe-coders-and-their-lies-1m5b",
+   "title": "DEV Community",
+   "rank": 27,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Personal anecdote about building an editor with AI and vibe coding; little on junior dependence."
+  },
+  {
+   "url": "https://www.c-sharpcorner.com/article/the-truth-about-vibe-coding-why-ai-isnt-destroying-junior-developers-career",
+   "title": "the truth about vibe coding why ai isnt destroying junior developers career",
+   "rank": 28,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Opinion essay rebutting claim that AI harms juniors, citing research; thin and second-hand."
+  },
+  {
+   "url": "https://dev.to/louis7645/has-vibe-coding-made-junior-developers-better-or-worse-at-learning-software-engineering-2335",
+   "title": "DEV Community",
+   "rank": 29,
+   "round": 1,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short discussion prompt asking readers for experiences; no substantive content."
+  },
+  {
+   "url": "https://appwrite.io/blog/post/can-vibe-coding-replace-junior-developers.md",
+   "title": "can vibe coding replace junior developers",
+   "rank": 30,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Appwrite blog on whether vibe coding replaces juniors, with hiring and mentorship analysis; vendor with a product but not promoted."
+  },
+  {
+   "url": "https://hackernoon.com/vibe-coding-is-creating-a-generation-of-unemployable-developers",
+   "title": "vibe coding is creating a generation of unemployable developers",
+   "rank": 31,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Opinion post by an ML influencer asserting vibe coding harms juniors, leaning on the METR study second-hand; on topic but polemical and thin."
+  },
+  {
+   "url": "https://madewithlove.com/blog/vibe-coding-and-the-junior-developer-dilemma.md",
+   "title": "> ## Content Index",
+   "rank": 33,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Agency CEO blog giving a practitioner view on vibe coding and juniors; on topic but short and general, and the agency sells software services."
+  },
+  {
+   "url": "https://www.anthropic.com/research/AI-assistance-coding-skills",
+   "title": "AI assistance coding skills",
+   "rank": 34,
+   "round": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Anthropic's randomized controlled trial on how AI assistance affects junior developers' skill formation, with quantitative findings and usage-pattern analysis.",
+   "truncated": false
+  },
+  {
+   "url": "https://www.anthropic.com/news/AI-assistance-coding-skills",
+   "title": "AI assistance coding skills",
+   "rank": 35,
+   "round": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Same Anthropic study on AI assistance and coding skill formation, served at the news URL; primary evidence.",
+   "truncated": false
+  },
+  {
+   "url": "https://zenodo.org/records/19986404",
+   "title": "Cognitive offloading in the age of AI",
+   "rank": 36,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Zenodo commentary on cognitive offloading by novice programmers using AI; no methods or data, claims are hypotheses."
+  },
+  {
+   "url": "https://www.oreilly.com/radar/the-cognitive-shortcut-paradox/",
+   "title": "the cognitive shortcut paradox",
+   "rank": 37,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "O'Reilly practitioner essay on the cognitive shortcut paradox for novices; anecdotal, cites no verifiable studies."
+  },
+  {
+   "url": "https://www.infoq.com/news/2026/02/ai-coding-skill-formation",
+   "title": "ai coding skill formation",
+   "rank": 38,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "InfoQ news summary of the Anthropic RCT with some HN reaction quotes; second-hand coverage of a primary source."
+  },
+  {
+   "url": "https://www.oreilly.com/radar/building-ai-resistant-technical-debt/",
+   "title": "building ai resistant technical debt",
+   "rank": 40,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "O'Reilly essay on AI-accelerated technical debt; mentions novices' vulnerability only in passing and is anecdotal."
+  },
+  {
+   "url": "https://dev.to/respect17/the-junior-developer-paradox-why-ai-makes-fundamentals-more-important-not-less-3n6l",
+   "title": "DEV Community",
+   "rank": 42,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Opinion blog on juniors and fundamentals in the vibe-coding era; on topic but generic, no data."
+  },
+  {
+   "url": "https://hackernoon.com/fundamentals-have-become-more-valuable-thanks-to-ai",
+   "title": "fundamentals have become more valuable thanks to ai",
+   "rank": 43,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Practitioner essay with a senior-vs-junior illustration on fundamentals; anecdotal, partly tangential to dependence."
+  },
+  {
+   "url": "https://itbrief.com.au/story/ai-tools-widen-gap-in-junior-software-engineers-skills",
+   "title": "IT Brief Australia - Technology news for CIOs & IT decision-makers",
+   "rank": 44,
+   "round": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "News report of a 1,569-developer BairesDev survey comparing junior and senior views on AI reliance and understanding."
+  },
+  {
+   "url": "https://itbrief.com.au/story/senior-developers-doubt-juniors-ai-coding-readiness",
+   "title": "IT Brief Australia - Technology news for CIOs & IT decision-makers",
+   "rank": 45,
+   "round": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "News report of the same survey with senior doubts about juniors understanding AI code; concrete data."
+  },
+  {
+   "url": "https://arxiv.org/html/2601.20245v1",
+   "title": "License: CC BY-NC-ND 4.0",
+   "rank": 46,
+   "round": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Anthropic randomized study showing AI use impairs learning and debugging among developers; primary evidence."
+  },
+  {
+   "url": "https://thenextweb.com/news/ai-never-skilling-critical-thinking-research",
+   "title": "Never-skilling: the research says juniors using AI never learn to debug",
+   "rank": 47,
+   "round": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Article summarizing RCT evidence on never-skilling of juniors using AI, with sourced findings."
+  },
+  {
+   "url": "https://dev.to/rakbro/technical-debt-in-the-ai-era-when-your-assistant-becomes-your-liability-3bd2",
+   "title": "DEV Community",
+   "rank": 48,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Long DEV post on AI technical debt management; only tangential to junior dependence."
+  },
+  {
+   "url": "https://dev.to/harsh2644/ai-is-creating-a-new-kind-of-tech-debt-and-nobody-is-talking-about-it-3pm6",
+   "title": "DEV Community",
+   "rank": 49,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "First-hand anecdote on AI tech debt including a junior's comprehension gap; thin and mostly about debt."
+  },
+  {
+   "url": "https://dev.to/nazar-boyko/the-junior-developer-pipeline-is-broken-and-ai-broke-it-1aai/comments",
+   "title": "DEV Community",
+   "rank": 51,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "DEV Community comment thread from practitioners on juniors and AI; first-hand anecdotes on over-reliance but anecdotal and chatty, with some filler."
+  },
+  {
+   "url": "https://leaddev.com/ai/ai-coding-tools-could-be-breaking-the-junior-engineer-pipeline",
+   "title": "ai coding tools could be breaking the junior engineer pipeline",
+   "rank": 52,
+   "round": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "LeadDev article on a UNSW study showing AI-assisted students retained less knowledge, with practitioner commentary and caveats on sample size."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://thenewstack.io/?p=22822309",
+   "reason": "Cloudflare challenge via pagetext and HTTP 403 via WebFetch"
+  },
+  {
+   "url": "https://thenewstack.io/ai-contrarians-on-the-problems-with-vibe-coding/",
+   "reason": "Cloudflare 'Just a moment' block in pagetext; WebFetch returned HTTP 403"
+  },
+  {
+   "url": "https://www.fastcompany.com/91555504/ai-isnt-an-exit-strategy-for-hiring-entry-level-coders",
+   "reason": "pagetext returned block page and WebFetch got HTTP 403"
+  },
+  {
+   "url": "https://levelup.gitconnected.com/what-my-sons-vibe-coding-taught-me-about-the-junior-engineer-crisis-a2b003936671",
+   "reason": "pagetext returned block page and WebFetch got HTTP 403"
+  },
+  {
+   "url": "https://javascript.plainenglish.io/is-ai-vibe-coding-secretly-hurting-junior-devs-20854faf93c3",
+   "reason": "Cloudflare challenge page and WebFetch 403; no article text."
+  },
+  {
+   "url": "https://ide.mit.edu/wp-content/uploads/2026/07/the-hidden-costs-of-coding-with-generative-ai.pdf",
+   "reason": "PDF not extracted by pagetext; WebFetch returned only binary dump with headings."
+  },
+  {
+   "url": "https://thenewstack.io/ai-technical-debt-verification/",
+   "reason": "Cloudflare challenge page from pagetext; WebFetch returned HTTP 403"
+  },
+  {
+   "url": "https://devops.com/ai-is-coding-us-into-a-corner/",
+   "reason": "Cloudflare challenge page from pagetext; WebFetch returned HTTP 403"
+  },
+  {
+   "url": "https://thenewstack.io/ai-coding-tools-reckoning/",
+   "reason": "Cloudflare 'Just a moment' block page from pagetext; WebFetch returned HTTP 403."
+  }
+ ]
+}
