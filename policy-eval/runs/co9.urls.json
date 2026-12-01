@@ -1,0 +1,323 @@
+[
+ {
+  "url": "https://tech.slashdot.org/story/25/12/13/0347245/",
+  "title": "Rust in Linux's Kernel 'is No Longer Experimental' (thenewstack.io) 90",
+  "date": "2025-12-13",
+  "rank": 1
+ },
+ {
+  "url": "https://linux.slashdot.org/story/25/12/13/0347245/rust-in-linuxs-kernel-is-no-longer-experimental",
+  "title": "Rust in Linux's Kernel 'is No Longer Experimental' (thenewstack.io) 90",
+  "date": "2025-12-13",
+  "rank": 2
+ },
+ {
+  "url": "https://thenewstack.io/rust-goes-mainstream-in-the-linux-kernel/?p=22809343",
+  "title": "rust goes mainstream in the linux kernel",
+  "rank": 3
+ },
+ {
+  "url": "https://thenewstack.io/rust-goes-mainstream-in-the-Linux-kernel/",
+  "title": "rust goes mainstream in the Linux kernel",
+  "rank": 4
+ },
+ {
+  "url": "https://usenix.org/system/files/atc24-li-hongyu.pdf",
+  "title": "atc24 li hongyu",
+  "rank": 5
+ },
+ {
+  "url": "https://lwn.net/SubscriberLink/1050174/24bc80a780a59dd5/",
+  "title": "lwn.net",
+  "rank": 6
+ },
+ {
+  "url": "https://forums.theregister.com/forum/all/2025/02/11/rust_for_linux_project_support/",
+  "title": "back to article 'Key kernel maintainers' still back Rust in the Linux kernel, despite the doubters",
+  "date": "2025-02-11",
+  "rank": 7
+ },
+ {
+  "url": "https://drewdevault.com/blog/Does-Rust-belong-in-Linux/",
+  "title": "Does Rust belong in Linux",
+  "rank": 8
+ },
+ {
+  "url": "https://linux.slashdot.org/story/25/02/22/0543255/greg-kroah-hartman-supports-rust-in-the-kernel",
+  "title": "Greg Kroah-Hartman Supports Rust in the Kernel (phoronix.com) 82",
+  "date": "2025-02-22",
+  "rank": 9
+ },
+ {
+  "url": "https://developers.slashdot.org/story/26/07/20/0417244/rust-will-help-linux-succeed-and-makes-coding-fun-says-greg-kroah-hartman?sbsrc=md",
+  "title": "Forgot your password?",
+  "date": "2026-07-20",
+  "rank": 10
+ },
+ {
+  "url": "https://linux.slashdot.org/story/24/09/02/194205/rust-for-linux-maintainer-steps-down-in-frustration-with-nontechnical-nonsense",
+  "title": "Forgot your password?",
+  "date": "2024-09-02",
+  "rank": 11
+ },
+ {
+  "url": "https://linux.slashdot.org/story/25/02/18/227222/linus-torvalds-would-reportedly-merge-rust-kernel-code-over-maintainers-objections?sdsrc=rel",
+  "title": "linus torvalds would reportedly merge rust kernel code over maintainers objections",
+  "date": "2025-02-18",
+  "rank": 12
+ },
+ {
+  "url": "https://www.theregister.com/2025/02/05/mixing_rust_and_c_linux/?td=rt-3a",
+  "title": "Mixing Rust and C in Linux likened to cancer by kernel maintainer",
+  "date": "2025-02-05",
+  "rank": 13
+ },
+ {
+  "url": "https://lwn.net/Articles/1008896",
+  "title": "lwn.net",
+  "rank": 14
+ },
+ {
+  "url": "https://lwn.net/Articles/1008874",
+  "title": "lwn.net",
+  "rank": 15
+ },
+ {
+  "url": "https://lore.kernel.org/ksummit/Yq70keAYGQQmyJLm@pendragon.ideasonboard.com/",
+  "title": "ksummit.lists.linux.dev archive mirror",
+  "rank": 16
+ },
+ {
+  "url": "https://lore.kernel.org/ksummit/YrL1tsoKLoVTbDIH@pendragon.ideasonboard.com/",
+  "title": "From: Laurent Pinchart <laurent.pinchart@ideasonboard.com>",
+  "rank": 17
+ },
+ {
+  "url": "https://www.theregister.com/2025/02/11/rust_for_linux_project_support/",
+  "title": "'Key kernel maintainers' still back Rust in the Linux kernel, despite the doubters",
+  "date": "2025-02-11",
+  "rank": 18
+ },
+ {
+  "url": "https://lore.kernel.org/ksummit/CANiq72keYwLBY7_nRUN5RTxhQATgsi=LpYsCb59Zv+D4sg=iDg@mail.gmail.com/",
+  "title": "From: Miguel Ojeda <miguel.ojeda.sandonis@gmail.com>",
+  "rank": 19
+ },
+ {
+  "url": "https://lwn.net/Articles/1009045",
+  "title": "lwn.net",
+  "rank": 20
+ },
+ {
+  "url": "https://lore.kernel.org/all/CANiq72=vjXYN-A1gZysXzKvR+NgmxpSGOiOGro0S6tMhYAwR6Q@mail.gmail.com/",
+  "title": "From: Miguel Ojeda <miguel.ojeda.sandonis@gmail.com>",
+  "rank": 21
+ },
+ {
+  "url": "https://lwn.net/Articles/1050174/",
+  "title": "lwn.net",
+  "rank": 22
+ },
+ {
+  "url": "https://lwn.net/Articles/1006805/",
+  "title": "lwn.net",
+  "rank": 23
+ },
+ {
+  "url": "https://lwn.net/SubscriberLink/870555/0935beef2c82aa00/",
+  "title": "lwn.net",
+  "rank": 24
+ },
+ {
+  "url": "https://lwn.net/SubscriberLink/1050174/63aa7da43214c3ce",
+  "title": "lwn.net",
+  "rank": 25
+ },
+ {
+  "url": "https://lore.kernel.org/all/20200728204037.GC1012@bug/t/",
+  "title": "* Re: Linux kernel in-tree Rust support",
+  "rank": 26
+ },
+ {
+  "url": "https://lwn.net/SubscriberLink/991062/9de8e9a466a3faf5",
+  "title": "lwn.net",
+  "rank": 27
+ },
+ {
+  "url": "https://linux.slashdot.org/story/25/02/22/0524210/torvalds-rust-kernel-code-isnt-forced-in-over-maintainers-objections?sdsrc=rel",
+  "title": "Torvalds: Rust Kernel Code Isn't Forced In Over Maintainers' Objections (kernel.org) 137",
+  "date": "2025-02-22",
+  "rank": 28
+ },
+ {
+  "url": "https://lwn.net/Articles/991062",
+  "title": "lwn.net",
+  "rank": 29
+ },
+ {
+  "url": "https://thenewstack.io/rust-integration-in-linux-kernel-faces-challenges-but-shows-progress/",
+  "title": "rust integration in linux kernel faces challenges but shows progress",
+  "rank": 30
+ },
+ {
+  "url": "https://lwn.net/Articles/1050308/",
+  "title": "lwn.net",
+  "rank": 31
+ },
+ {
+  "url": "https://hn.svelte.dev/item/43101204",
+  "title": "hn.svelte.dev",
+  "rank": 32
+ },
+ {
+  "url": "https://lwn.net/Articles/1011852/",
+  "title": "lwn.net",
+  "rank": 33
+ },
+ {
+  "url": "https://linux.slashdot.org/story/25/02/06/1830233/mixing-rust-and-c-in-linux-likened-to-cancer-by-kernel-maintainer",
+  "title": "Mixing Rust and C in Linux Likened To Cancer By Kernel Maintainer (theregister.com) 76",
+  "date": "2025-02-06",
+  "rank": 34
+ },
+ {
+  "url": "https://hackaday.com/2022/05/17/things-are-getting-rusty-in-kernel-land",
+  "title": "things are getting rusty in kernel land",
+  "date": "2022-05-17",
+  "rank": 35
+ },
+ {
+  "url": "https://devclass.com/?p=7796",
+  "title": "Rust boosted by permanent adoption for Linux kernel code",
+  "date": "2025-12-15",
+  "rank": 36
+ },
+ {
+  "url": "https://lwn.net/Articles/988438",
+  "title": "lwn.net",
+  "rank": 37
+ },
+ {
+  "url": "https://linux.slashdot.org/story/22/09/19/205239/linus-torvalds-rust-will-go-into-linux-61?sdsrc=rel",
+  "title": "Linus Torvalds: Rust Will Go Into Linux 6.1 (zdnet.com) 124",
+  "date": "2022-09-19",
+  "rank": 38
+ },
+ {
+  "url": "https://www.theregister.com/2025/02/07/linus_torvalds_rust_driver/",
+  "title": "'Maybe the problem is you' ... Linus Torvalds wades into Linux kernel Rust driver drama",
+  "date": "2025-02-07",
+  "rank": 39
+ },
+ {
+  "url": "https://lwn.net/Articles/1011197",
+  "title": "lwn.net",
+  "rank": 40
+ },
+ {
+  "url": "https://lkml.iu.edu/hypermail/linux/kernel/2502.2/08504.html",
+  "title": "Re: Rust kernel policy",
+  "rank": 41
+ },
+ {
+  "url": "https://lkml.iu.edu/2502.2/03668.html",
+  "title": "Re: Rust kernel policy",
+  "rank": 42
+ },
+ {
+  "url": "https://lwn.net/Articles/1007064",
+  "title": "lwn.net",
+  "rank": 43
+ },
+ {
+  "url": "https://hackaday.com/2025/06/21/if-your-kernel-development-is-a-little-rusty",
+  "title": "If Your Kernel Development Is A Little Rusty",
+  "date": "2025-06-21",
+  "rank": 44
+ },
+ {
+  "url": "https://linux.slashdot.org/story/19/08/31/2138249/should-the-linux-kernel-accept-drivers-written-in-rust",
+  "title": "Forgot your password?",
+  "date": "2019-08-31",
+  "rank": 45
+ },
+ {
+  "url": "https://tech.yahoo.com/computing/articles/why-m-excited-rust-coming-110017731.html",
+  "title": "New on Yahoo",
+  "rank": 46
+ },
+ {
+  "url": "https://linux.slashdot.org/story/22/06/28/0448235/linus-torvalds-is-cautiously-optimistic-about-bringing-rust-into-linux-kernels-next-release",
+  "title": "Linus Torvalds Is Cautiously Optimistic About Bringing Rust Into Linux Kernel's Next Release (zdnet.com) 123",
+  "date": "2022-06-28",
+  "rank": 47
+ },
+ {
+  "url": "https://forums.theregister.com/forum/all/2021/11/10/where_rust_fits_into_linux/",
+  "title": "The Register Home Page",
+  "date": "2021-11-10",
+  "rank": 48
+ },
+ {
+  "url": "https://lkml.iu.edu/2601.2/00914.html",
+  "title": "Re: [PATCH] rust: conclude the Rust experiment",
+  "rank": 49
+ },
+ {
+  "url": "https://lwn.net/headlines/870555",
+  "title": "lwn.net",
+  "rank": 50
+ },
+ {
+  "url": "https://www.phoronix.com/forums/forum/software/programming-compilers/1278355-the-latest-progress-on-rust-for-the-linux-kernel?p=1278400",
+  "title": "1278355 the latest progress on rust for the linux kernel",
+  "rank": 51
+ },
+ {
+  "url": "https://itsfoss.com/news/nova-gpu-driver-linux/",
+  "title": "Nvidia Driver Written in Rust Could Arrive With Linux Kernel 6.15",
+  "rank": 52
+ },
+ {
+  "url": "https://phoronix.com/news/NOVA-Driver-For-Linux-6.15",
+  "title": "The New Rust-Written NVIDIA \"NOVA\" Driver Submitted Ahead Of Linux 6.15",
+  "rank": 53
+ },
+ {
+  "url": "https://rust-for-linux.com/nova-gpu-driver",
+  "title": "Nova GPU Driver",
+  "rank": 54
+ },
+ {
+  "url": "https://phoronix.com/news/NVIDIA-Nova-Linux-7.4-Changes",
+  "title": "NVIDIA's Nova Driver Continues Leading The Way For Linux Rust GPU Drivers",
+  "rank": 55
+ },
+ {
+  "url": "https://docs.kernel.org/_sources/gpu/nova/guidelines.rst.txt",
+  "title": "docs.kernel.org",
+  "rank": 56
+ },
+ {
+  "url": "https://linux.slashdot.org/story/21/03/24/2115238/linus-torvalds-on-where-rust-will-fit-into-linux",
+  "title": "Linus Torvalds On Where Rust Will Fit Into Linux (zdnet.com) 115",
+  "date": "2021-03-24",
+  "rank": 57
+ },
+ {
+  "url": "https://linux.slashdot.org/story/26/07/12/2126243/linus-torvalds-on-rust-c-bugs-and-ai-patch-checking-tools",
+  "title": "Linus Torvalds on Rust, C, Bugs, and AI Patch-Checking Tools (zdnet.com) 37",
+  "date": "2026-07-12",
+  "rank": 58
+ },
+ {
+  "url": "https://rust-lang.github.io/goals/2026/roadmap-rust-for-linux.html",
+  "title": "Rust for Linux",
+  "rank": 59
+ },
+ {
+  "url": "https://phoronix.com/news/linux-7.0-rust",
+  "title": "Linux 7.0 Officially Concluding The Rust Experiment",
+  "rank": 60
+ }
+]

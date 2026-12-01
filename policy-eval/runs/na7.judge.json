@@ -1,0 +1,470 @@
+{
+ "id": "na7",
+ "judged_at": "2026-12-01",
+ "question": "How do teams find and fix memory leaks in long-running JVM and Node.js services?",
+ "mode": "non-academic",
+ "field": "cs",
+ "judged": [
+  {
+   "url": "https://developers.redhat.com/index%2Ephp/blog/2014/08/14/find-fix-memory-leaks-java-application",
+   "title": "find fix memory leaks java application",
+   "rank": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Red Hat Developers 2014 post on finding Java leaks via VisualVM Old Gen monitoring and bisection; sound but dated and thin on heap-dump analysis."
+  },
+  {
+   "url": "https://developers.redhat.com/index%2ephp/blog/2014/08/14/find-fix-memory-leaks-java-application",
+   "title": "find fix memory leaks java application",
+   "rank": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Red Hat Developers 2014 post on finding Java leaks via VisualVM Old Gen monitoring and bisection; sound but dated and thin on heap-dump analysis."
+  },
+  {
+   "url": "https://developers.redhat.com/blog/2014/08/14/find-fix-memory-leaks-java-application/",
+   "title": "find fix memory leaks java application",
+   "rank": 3,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Red Hat Developers 2014 post on finding Java leaks via VisualVM Old Gen monitoring and bisection; sound but dated and thin on heap-dump analysis."
+  },
+  {
+   "url": "https://www.oracle.com/technical-resources/articles/enterprise-architecture/memory-leaks2.html",
+   "title": "memory leaks2",
+   "rank": 4,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2005 Oracle article page on JRockit Memory Leak Detector; vendor tool, dated, JVM-only, partial text."
+  },
+  {
+   "url": "https://docs.oracle.com/en/java/javase/22/troubleshoot/troubleshooting-memory-leaks.html",
+   "title": "3 Troubleshoot Memory Leaks",
+   "rank": 6,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Oracle JDK 22 troubleshooting guide chapter on OutOfMemoryError, leak detection and diagnosis tools; primary documentation for JVM, no Node.js."
+  },
+  {
+   "url": "https://docs.oracle.com/en/java/javase/24/troubleshoot/troubleshooting-memory-leaks.html",
+   "title": "3 Troubleshoot Memory Leaks",
+   "rank": 7,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Oracle JDK 24 troubleshooting guide chapter on OutOfMemoryError, leak detection and diagnosis tools; primary documentation for JVM, no Node.js."
+  },
+  {
+   "url": "https://docs.oracle.com/en/java/javase/11/troubleshoot/troubleshooting-memory-leaks.html",
+   "title": "3 Troubleshoot Memory Leaks",
+   "rank": 8,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Oracle JDK 11 troubleshooting guide chapter on OutOfMemoryError, leak detection and diagnosis tools; primary documentation for JVM, no Node.js."
+  },
+  {
+   "url": "https://docs.oracle.com/en/java/javase/17/troubleshoot/troubleshooting-memory-leaks.html",
+   "title": "3 Troubleshoot Memory Leaks",
+   "rank": 10,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Oracle JDK 17 troubleshooting guide chapter on OutOfMemoryError, leak detection and diagnosis tools; primary documentation for JVM, no Node.js."
+  },
+  {
+   "url": "https://www.toptal.com/java/hunting-memory-leaks-in-java",
+   "title": "Technology14-minute read",
+   "rank": 11,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Toptal article on Java heap leak diagnosis with VisualVM and verbose GC; reasonable but dated and wrapped in hiring promotion."
+  },
+  {
+   "url": "https://www.sumologic.com/blog/memory-leaks-finding-debugging.md",
+   "title": "memory leaks finding debugging",
+   "rank": 12,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Sumo Logic 2017 blog scripting jmap histograms into Sumo metrics; some JVM technique but mainly promotes the vendor product."
+  },
+  {
+   "url": "https://engineering.salesforce.com/?p=2018",
+   "title": "How to find out the root cause for a memory leak",
+   "rank": 13,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Salesforce engineering post giving a systematic methodology and tooling for troubleshooting Java memory leaks."
+  },
+  {
+   "url": "https://blog.openresty.com/en/xray-java-mem/?src=org",
+   "title": "xray java mem",
+   "rank": 14,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "OpenResty blog showing a production JVM leak diagnosis that depends on its XRay product."
+  },
+  {
+   "url": "https://nodejs.org/en/learn/diagnostics/memory/using-heap-snapshot",
+   "title": "Using Heap Snapshot",
+   "rank": 17,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Node.js docs on taking and comparing heap snapshots to find leaks."
+  },
+  {
+   "url": "https://dev.to/paradane/debugging-a-production-memory-leak-a-step-by-step-walkthrough-42dn",
+   "title": "DEV Community",
+   "rank": 18,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand step-by-step walkthrough of finding and fixing a production Node.js memory leak."
+  },
+  {
+   "url": "https://nodejs.org/ro/learn/diagnostics/memory/using-heap-snapshot",
+   "title": "On this page",
+   "rank": 19,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Node.js heap snapshot guide (Romanian locale URL, English content), same substance as the main page."
+  },
+  {
+   "url": "https://co.linkedin.com/in/jesus-hernandez-barba",
+   "title": "You're in a senior DevOps interview. The interviewer asks:",
+   "rank": 20,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "LinkedIn post with generic advice to graph memory over time to spot leaks; thin and behind a profile/login wrapper."
+  },
+  {
+   "url": "https://nodejs.org/fr/learn/diagnostics/memory/using-heap-snapshot",
+   "title": "On this page",
+   "rank": 21,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Node.js guide on taking and diffing heap snapshots to find leaks, including production-style triggers (signal, writeHeapSnapshot)."
+  },
+  {
+   "url": "https://nodejs.org/pt/learn/diagnostics/memory/using-heap-snapshot",
+   "title": "On this page",
+   "rank": 22,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Same official Node.js heap-snapshot guide (English text under pt path); primary documentation on leak diagnosis."
+  },
+  {
+   "url": "https://nodejs.org/tr/learn/diagnostics/memory/using-heap-snapshot",
+   "title": "On this page",
+   "rank": 23,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Same official Node.js heap-snapshot guide (English text under tr path); primary documentation on leak diagnosis."
+  },
+  {
+   "url": "https://blog.logrocket.com/understanding-memory-leaks-node-js-apps",
+   "title": "understanding memory leaks node js apps",
+   "rank": 24,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2022 LogRocket overview of Node memory management and leak debugging; generic and dated, on a vendor blog."
+  },
+  {
+   "url": "https://dev.to/alanwest/why-your-nodejs-memory-keeps-climbing-in-production-and-how-to-find-the-leak-2nbg",
+   "title": "DEV Community",
+   "rank": 25,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand practitioner walkthrough of finding a production Node leak with heap snapshot comparison, reproduction loop and prevention habits."
+  },
+  {
+   "url": "https://blog.logrocket.com/?p=21275",
+   "title": "blog.logrocket.com",
+   "rank": 26,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Duplicate of the 2022 LogRocket leak article under a ?p= URL; generic and dated."
+  },
+  {
+   "url": "https://dev.to/axiom_agent/nodejs-memory-leaks-in-production-finding-and-fixing-them-fast-1aep",
+   "title": "DEV Community",
+   "rank": 27,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic dev.to guide to common Node leak patterns and tools; reasonable but second-hand, little original evidence."
+  },
+  {
+   "url": "https://dev.to/benriemer/debugging-memory-leaks-in-nodejs-a-complete-guide-p1g",
+   "title": "DEV Community",
+   "rank": 28,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic dev.to tutorial on heap snapshots, DevTools and clinic.js; standard advice without production specifics."
+  },
+  {
+   "url": "https://dev.to/alex_aslam/memory-leaks-in-nodejs-how-we-hunted-down-and-fixed-a-2gb-leak-in-production-2knk",
+   "title": "DEV Community",
+   "rank": 29,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short dev.to post claiming a 2GB leak fix; anecdotal and thin, mostly textbook leak patterns."
+  },
+  {
+   "url": "https://dev.to/axiom_agent/nodejs-memory-leaks-in-production-detection-heap-profiling-and-fix-patterns-5e5i",
+   "title": "DEV Community",
+   "rank": 31,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Practitioner guide to detecting and heap-profiling Node.js leaks in production with concrete tooling and fix patterns."
+  },
+  {
+   "url": "https://dev.to/abhivyaktii/debugging-nodejs-out-of-memory-crashes-a-practical-step-by-step-story-58po",
+   "title": "DEV Community",
+   "rank": 32,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-person OOM debugging story reading GC traces; on topic but narrow and fairly thin."
+  },
+  {
+   "url": "https://dev.to/hobbada/debugging-nodejs-memory-leaks-a-complete-troubleshooting-guide-with-real-world-examples-ohm",
+   "title": "DEV Community",
+   "rank": 33,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Long Node.js leak troubleshooting guide covering concepts, tools and common leak patterns."
+  },
+  {
+   "url": "https://dev.to/yash_step2dev/how-to-debug-memory-leaks-in-nodejs-production-apps-1nib",
+   "title": "DEV Community",
+   "rank": 34,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short step list (heap snapshot, clinic.js) that is generic and shallow."
+  },
+  {
+   "url": "https://nodesource.com/blog/debug-nodejs-memory-leak-ai-heap-snapshot-analysis",
+   "title": "Debug a Node.js Memory Leak in Minutes with AI-Powered Heap Snapshot Analysis",
+   "rank": 35,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "NodeSource blog promoting its N|Solid AI heap snapshot extension via a toy leak demo."
+  },
+  {
+   "url": "https://publib.boulder.ibm.com/httpserv/cookbook/Major_Tools-Eclipse_Memory_Analyzer_Tool.html",
+   "title": "Eclipse Memory Analyzer Tool",
+   "rank": 36,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "IBM cookbook page on Eclipse MAT usage and the leak suspects report for JVM heap dumps."
+  },
+  {
+   "url": "https://www.Eclipse.org/mat",
+   "title": "Memory Analyzer (MAT)",
+   "rank": 37,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Eclipse MAT project landing page; describes the tool but gives little leak-fixing guidance."
+  },
+  {
+   "url": "https://help.eclipse.org/latest/topic/org.eclipse.mat.ui.help/reference/findingmemoryleak.html",
+   "title": "Finding Memory Leak",
+   "rank": 39,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official MAT documentation of a 4-step leak-finding approach and key queries (dominator tree, paths to GC roots)."
+  },
+  {
+   "url": "https://help.eclipse.org/latest/topic/org.eclipse.mat.ui.help/tasks/runningleaksuspectreport.html",
+   "title": "Running Leak Suspect Report",
+   "rank": 40,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official MAT help explaining how the leak suspects report works and its heuristics."
+  },
+  {
+   "url": "https://help.eclipse.org/latest/topic/org.eclipse.mat.ui.help/gettingstarted/basictutorial.html?cp=55_1_0",
+   "title": "Basic Tutorial",
+   "rank": 41,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Eclipse MAT basic tutorial: heap dump acquisition and overview; JVM-only, generic official doc, no long-running-service practice."
+  },
+  {
+   "url": "https://eclipse.dev/mat/",
+   "title": "eclipse.dev",
+   "rank": 42,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "MAT project landing page; short marketing-style description with no substantive technique."
+  },
+  {
+   "url": "https://help.eclipse.org/latest/topic/org.eclipse.mat.ui.help/welcome.html",
+   "title": "help.eclipse.org",
+   "rank": 43,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "MAT help intro and table of contents; index of topics, little content itself."
+  },
+  {
+   "url": "https://help.eclipse.org/latest/topic/org.eclipse.mat.ui.help/gettingstarted/basictutorial.html",
+   "title": "Basic Tutorial",
+   "rank": 44,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Same MAT basic tutorial (duplicate without query string); JVM-only introductory documentation."
+  },
+  {
+   "url": "https://wiki.eclipse.org/MemoryAnalyzer",
+   "title": "wiki.eclipse.org",
+   "rank": 45,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "MAT wiki home page: links and pointers, headless usage mentions, little direct leak-fixing evidence."
+  },
+  {
+   "url": "https://www.vogella.com/articles/EclipseMemoryAnalyser/article.html",
+   "title": "Lars Vogel, (©) 2009 - 2025 vogella GmbH :revnumber: 1.4 :revdate: 30.09.2025",
+   "rank": 46,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "vogella MAT tutorial: heap dump flags and Leak Suspects report basics; introductory, JVM-only."
+  },
+  {
+   "url": "https://github.com/eclipse-mat/mat",
+   "title": "github.com",
+   "rank": 47,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "GitHub repo front page for MAT: file listing and build instructions, not evidence on finding leaks."
+  },
+  {
+   "url": "https://projects.eclipse.org/projects/tools.mat/releases/1.15.0/plan",
+   "title": "Eclipse Memory Analyzer 1.15.0",
+   "rank": 50,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Release plan page for MAT 1.15.0 with no leak-finding content."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://dzone.com/news/how-fix-memory-leaks-java",
+   "reason": "Cloudflare block via pagetext and HTTP 403 via WebFetch"
+  },
+  {
+   "url": "https://inside.getyourguide.com/blog/find-and-fix-oom-and-memory-leaks-in-java-services",
+   "reason": "404 via pagetext; WebFetch redirected to careers site which returned 404"
+  },
+  {
+   "url": "https://www.baeldung.com/java-memory-leaks,",
+   "reason": "Cloudflare challenge via pagetext and HTTP 403 via WebFetch"
+  },
+  {
+   "url": "https://dzone.com/articles/how-to-find-and-fix-memory-leaks-in-your-java-appl",
+   "reason": "Cloudflare block via pagetext and HTTP 403 via WebFetch"
+  },
+  {
+   "url": "https://medium.com/reside-team/debugging-node-js-memory-problems-d450787d9253",
+   "reason": "pagetext returned a Cloudflare 'Just a moment' block page and WebFetch got HTTP 403"
+  },
+  {
+   "url": "https://www.oracle.com/webfolder/technetwork/tutorials/mooc/JVM_Troubleshooting/week3/lab3_instructions.pdf",
+   "reason": "PDF not extracted by pagetext and WebFetch returned HTTP 403"
+  },
+  {
+   "url": "https://www.eclipse.org/forums/index.php/t/29924",
+   "reason": "404 not found via pagetext and WebFetch"
+  },
+  {
+   "url": "https://dzone.com/articles/java-out-of-memory-heap-analysis?edition=367211",
+   "reason": "Cloudflare block via pagetext; WebFetch 403"
+  }
+ ]
+}

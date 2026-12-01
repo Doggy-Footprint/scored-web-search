@@ -1,0 +1,545 @@
+{
+ "id": "na8",
+ "judged_at": "2026-12-01",
+ "question": "How do teams evaluate and monitor LLM agents once they are running in production?",
+ "mode": "non-academic",
+ "field": "ai",
+ "judged": [
+  {
+   "url": "https://launchdarkly.com/blog/ai-agents-in-production/",
+   "title": "Introducing Release Autopilot: Automated release control for AI-built code — Read the announcement",
+   "rank": 1,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "LaunchDarkly product-marketing post on agent drift and runtime rollback, promoting its own release control."
+  },
+  {
+   "url": "https://blog.jetbrains.com/pycharm/2026/05/llm-evaluation-and-ai-observability-for-agent-monitoring/",
+   "title": "llm evaluation and ai observability for agent monitoring",
+   "rank": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Guest tutorial on evaluation metrics and observability tooling for monitoring live agents, practical end-to-end coverage."
+  },
+  {
+   "url": "https://www.langchain.com/resources/llm-monitoring-observability",
+   "title": "LLM observability & monitoring: how to evaluate agent behavior",
+   "rank": 3,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "LangChain vendor guide citing its own survey stats (89% observability, 52% offline evals) while promoting LangSmith."
+  },
+  {
+   "url": "https://www.langchain.com/resources/llm-evals",
+   "title": "LLM Evals: The Feedback Loop Behind Reliable AI Agents",
+   "rank": 5,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "LangChain vendor explainer on evals in the agent lifecycle, promotes LangSmith."
+  },
+  {
+   "url": "https://langchain.com/articles/llm-evals",
+   "title": "LLM Evals: The Feedback Loop Behind Reliable AI Agents",
+   "rank": 6,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Duplicate of the LangChain LLM evals article, vendor content."
+  },
+  {
+   "url": "https://www.langchain.com/articles/llm-monitoring-observability",
+   "title": "LLM observability & monitoring: how to evaluate agent behavior",
+   "rank": 7,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Duplicate of the LangChain monitoring/observability guide, vendor content."
+  },
+  {
+   "url": "https://www.langchain.com/conceptual-guides/production-monitoring",
+   "title": "Conceptual Guide",
+   "rank": 8,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "LangChain conceptual guide on what to monitor and scaling evaluation of production agents; substantive but vendor-authored."
+  },
+  {
+   "url": "https://www.datadoghq.com/blog/llm-evaluation-framework-best-practices.md",
+   "title": "llm evaluation framework best practices",
+   "rank": 9,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Datadog post on LLM evaluation metrics and production monitoring; reasonable content but from an observability vendor and mostly LLM-app focused."
+  },
+  {
+   "url": "https://langchain.com/blog/production-monitoring",
+   "title": "Conceptual Guide",
+   "rank": 10,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Duplicate of the LangChain production monitoring conceptual guide, vendor content."
+  },
+  {
+   "url": "https://www.telerik.com/blogs/agent-observability-gap-why-ai-agents-need-more-than-traditional-monitoring",
+   "title": "Telerik blogs",
+   "rank": 11,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Telerik article describing agent failure modes (retrieval, tool-call, latency, cost) that traditional monitoring misses; substantive but conceptual."
+  },
+  {
+   "url": "https://agentic-ai.readthedocs.io/en/latest/ProductionBestPractices/observability/",
+   "title": "agentic-ai.readthedocs.io",
+   "rank": 12,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Knowledge-base page on agent observability pillars, metrics and production loops citing Google/AWS/Portkey sources; non-vendor synthesis."
+  },
+  {
+   "url": "https://dev.to/pockit_tools/llm-observability-deep-dive-how-to-monitor-trace-and-debug-ai-agents-in-production-2mob",
+   "title": "DEV Community",
+   "rank": 13,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Detailed engineering guide on tracing, evaluation and cost tracking for production agents with concrete patterns; promotes only generic tooling."
+  },
+  {
+   "url": "https://dev.to/openobserve/ai-agent-monitoring-how-to-observe-autonomous-ai-agents-in-production-39a8",
+   "title": "DEV Community",
+   "rank": 14,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "OpenObserve vendor blog on agent monitoring; generally informative but promotes its own platform."
+  },
+  {
+   "url": "https://dev.to/kuldeep_paul/ai-agent-observability-for-llm-applications-a-practical-guide-for-engineers-and-product-managers-1o2m",
+   "title": "ai agent observability for llm applications a practical guide for engineers and product managers 1o2m",
+   "rank": 15,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Maxim AI-sourced best-practices post that promotes Maxim's observability suite; generic and thin."
+  },
+  {
+   "url": "https://dev.to/devhelm/agent-observability-how-to-monitor-ai-agents-in-production-4pa9",
+   "title": "DEV Community",
+   "rank": 16,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "DevHelm post on agent-loop observability with useful iteration/cost-breaker ideas but ends promoting its monitoring product."
+  },
+  {
+   "url": "https://www.langchain.com/articles/wip-how-to-build-ai-observability-that-captures-domain-failures",
+   "title": "AI Observability in the Agent Development Lifecycle",
+   "rank": 17,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "LangChain article on trace-based production observability and domain failures; substantive but promotes LangSmith."
+  },
+  {
+   "url": "https://dev.to/kuldeep_paul/llm-monitoring-for-reliable-agents-18ne",
+   "title": "DEV Community",
+   "rank": 18,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Maxim-affiliated generic monitoring overview with unverified statistics; promotional and thin."
+  },
+  {
+   "url": "https://infoq.com/articles/evaluating-ai-agents-lessons-learned",
+   "title": "evaluating ai agents lessons learned",
+   "rank": 19,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "InfoQ article reviewed by editors covering agent evaluation benchmarks, hybrid human/LLM-judge evaluation and operational lessons."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2604.12162",
+   "title": "AlphaEval: Evaluating Agents in Production",
+   "rank": 21,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Primary arXiv paper building a benchmark from 94 tasks at seven companies deploying agents, with practitioner survey and production-eval methodology."
+  },
+  {
+   "url": "https://buttondown.com/pirsquareyash/archive/how-i-evaluate-ai-agents-and-why-most-teams-get/",
+   "title": "How I Evaluate AI Agents (and Why Most Teams Get It Wrong)",
+   "rank": 22,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand practitioner account of evaluating two production agents, including failures and a concrete evaluation framework."
+  },
+  {
+   "url": "https://app.daily.dev/posts/evaluating-ai-agents-in-practice-benchmarks-frameworks-and-lessons-learned-tohpewvfd",
+   "title": "evaluating ai agents in practice benchmarks frameworks and lessons learned tohpewvfd",
+   "rank": 24,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Aggregator summary of an InfoQ article listing pillars and tools; only abstract-level text, second-hand."
+  },
+  {
+   "url": "https://www.getmaxim.ai/articles/ai-agent-evaluation-top-5-lessons-for-building-production-ready-systems.md",
+   "title": "ai agent evaluation top 5 lessons for building production ready systems",
+   "rank": 25,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Vendor (Maxim AI) article of generic lessons on agent evaluation that promotes its own platform."
+  },
+  {
+   "url": "https://www.redhat.com/en/blog/beyond-benchmarks-5-pillars-ai-evaluation-systems",
+   "title": "beyond benchmarks 5 pillars ai evaluation systems",
+   "rank": 26,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Red Hat blog on five pillars of eval systems; thoughtful but benchmark and conceptual focused, little on production monitoring."
+  },
+  {
+   "url": "https://www.redhat.com/de/blog/beyond-benchmarks-5-pillars-ai-evaluation-systems",
+   "title": "beyond benchmarks 5 pillars ai evaluation systems",
+   "rank": 27,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "German-language copy of the Red Hat five-pillars post; same conceptual, benchmark-focused content."
+  },
+  {
+   "url": "https://www.langchain.com/blog/common-questions-about-agent-evals",
+   "title": "Observability & Evals",
+   "rank": 29,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "LangChain post answering common agent eval questions (offline vs online evals, trajectories, judges) with practical guidance, though from an eval-product vendor."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2507.21504",
+   "title": "Evaluation and Benchmarking of LLM Agents: A Survey",
+   "rank": 30,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Academic survey taxonomy of agent evaluation with enterprise challenges; broad and benchmark oriented, not production monitoring."
+  },
+  {
+   "url": "https://inngest.com/blog/online-vs-offline-ai-evals-when-to-use-each",
+   "title": "Blog Article",
+   "rank": 32,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Detailed comparison of offline vs online evals for production agents (scoring types, tradeoffs, cost), though from an orchestration vendor."
+  },
+  {
+   "url": "https://www.datadoghq.com/blog/offline-llm-evaluations.md",
+   "title": "offline llm evaluations",
+   "rank": 33,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Datadog guide to offline agent evaluation best practices with concrete workflow; pre-production focus and promotes Datadog."
+  },
+  {
+   "url": "https://arize.com/glossary/offline-vs-online-evaluation/",
+   "title": "What Is Offline Vs Online Evaluation?",
+   "rank": 34,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Arize glossary with substantive offline/online evaluation tradeoffs, sampling, and feedback loop; Arize sells the product."
+  },
+  {
+   "url": "https://pydantic.dev/logfire/evals",
+   "title": "pydantic.dev",
+   "rank": 35,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Pydantic Logfire product page describing eval features; mostly marketing with little evidence."
+  },
+  {
+   "url": "https://posthog.com/learn/ai-observability/live-playground/online-and-offline-evals",
+   "title": "online and offline evals",
+   "rank": 36,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "PostHog interactive explainer of online vs offline evals; thin, product-oriented."
+  },
+  {
+   "url": "https://aws.amazon.com/blogs/machine-learning/debugging-production-agents-with-amazon-bedrock-agentcore-observability/",
+   "title": "Artificial Intelligence",
+   "rank": 37,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "AWS walkthrough of debugging production agent failures via traces, metrics and logs; vendor-specific but substantive."
+  },
+  {
+   "url": "https://redis.io/blog/ai-agent-tracing/",
+   "title": "ai agent tracing",
+   "rank": 38,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Redis article on agent tracing in production, with traces/threads and OTel concepts; vendor but informative."
+  },
+  {
+   "url": "https://infoq.com/news/2026/09/observability-ai-agents",
+   "title": "observability ai agents",
+   "rank": 39,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short InfoQ news piece summarizing a third-party post on session traces and cost controls; second-hand but independent."
+  },
+  {
+   "url": "https://slashdot.org/content/why-ai-agents-fail-in-production-and-how-observability-helps/",
+   "title": "Why AI Agents Fail in Production and How Observability Helps",
+   "rank": 40,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Slashdot sponsored thought-leadership guide on agent observability; generic overview with vendor angle."
+  },
+  {
+   "url": "https://slashdot.org/content/?p=655",
+   "title": "Why AI Agents Fail in Production and How Observability Helps",
+   "rank": 41,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Sponsored Slashdot guide on agent observability; generic overview with vendor-tool framing."
+  },
+  {
+   "url": "https://arize.com/glossary/tool-failure/",
+   "title": "What Is Tool Failure?",
+   "rank": 42,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Arize glossary page giving a concrete taxonomy of tool failures and per-class fixes, though it promotes Arize."
+  },
+  {
+   "url": "https://dev.to/tridaai/agent-tracing-in-production-3ako",
+   "title": "DEV Community",
+   "rank": 43,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand explanation of span-level tracing for production agents with a concrete failure example; publisher is a vendor."
+  },
+  {
+   "url": "https://dev.to/kuldeep_paul/tracing-ai-agent-failures-debugging-multi-step-tool-workflows-44ni",
+   "title": "DEV Community",
+   "rank": 44,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Maxim blog on tracing agent failures that mostly pitches Maxim's observability product."
+  },
+  {
+   "url": "https://langchain.com/articles/agent-observability",
+   "title": "AI Agent Observability: Tracing, Testing,",
+   "rank": 45,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "LangChain article on the trace-to-evaluation improvement loop for production agents; vendor-authored but substantive."
+  },
+  {
+   "url": "https://www.telerik.com/blogs/when-status-ok-still-failure-taxonomy-silent-ai-agent-breakage-how-detect",
+   "title": "Telerik blogs",
+   "rank": 46,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Telerik/Progress post with a taxonomy of silent agent failures and detection workflow, using Progress's SDK."
+  },
+  {
+   "url": "https://www.getmaxim.ai/articles/tracing-ai-agent-failures-debugging-multi-step-tool-workflows.md",
+   "title": "tracing ai agent failures debugging multi step tool workflows",
+   "rank": 47,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Markdown copy of the Maxim tracing article; same vendor-promotional content."
+  },
+  {
+   "url": "https://newrelic.com/info/blog/use-case-workflow/we-shipped-an-ai-agent-into-production-and-have-almost-no-visibility-into-what-it-s-actually-doing-w-712ba2",
+   "title": "we shipped an ai agent into production and have almost no visibility into what it s actually doing w 712ba2",
+   "rank": 48,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "New Relic workflow page that is a mostly generic observability pitch for its platform."
+  },
+  {
+   "url": "https://dev.to/mukundakatta/debug-agent-failures-after-they-happen-with-jsonl-traces-3p57",
+   "title": "DEV Community",
+   "rank": 49,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Dev.to tutorial on JSONL trace capture with the author's own open-source tools; narrow post-mortem debugging scope."
+  },
+  {
+   "url": "https://dev.to/gursharansingh/ai-agents-in-practice-part-7-when-the-loop-goes-wrong-reading-agent-failures-from-the-trace-5bdp",
+   "title": "DEV Community",
+   "rank": 50,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Dev.to series part on reading agent failures from traces, classifying them and adding evals; practical first-hand analysis."
+  },
+  {
+   "url": "https://dev.to/utibe_okodi_339fb47a13ef5/your-ai-agent-just-failed-in-production-where-do-you-even-start-debugging-268",
+   "title": "your ai agent just failed in production where do you even start debugging 268",
+   "rank": 51,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Dev.to debugging framework for production agents; practical but generic and mostly about tracing/debugging rather than evaluation, with second-hand stats."
+  },
+  {
+   "url": "https://arize.com/blog/common-ai-agent-failures/",
+   "title": "Why AI Agents Break: A Field Analysis of Production Failures",
+   "rank": 52,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Arize blog cataloguing recurring production agent failure modes with detection advice, grounded in trace analysis, though it promotes Arize."
+  },
+  {
+   "url": "https://futureagi.com/blog/why-ai-agents-fail-in-production/",
+   "title": "why ai agents fail in production",
+   "rank": 53,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "FutureAGI post with layer-by-layer triage, per-layer metrics and replay regression practice; substantive but from an eval-product vendor."
+  },
+  {
+   "url": "https://arize.com/glossary/agent-failure-modes/",
+   "title": "What Are Agent Failure Modes?",
+   "rank": 55,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Arize glossary on agent failure modes with concrete detection and fixes; vendor page with real substance."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://arxiv.org/pdf/2512.04123",
+   "reason": "PDF not extracted by pagetext; WebFetch returned only metadata"
+  },
+  {
+   "url": "https://ke.linkedin.com/in/brian-njiru-888678237",
+   "reason": "pagetext returned only the URL (LinkedIn profile, no page text); not a content page"
+  },
+  {
+   "url": "https://vn.linkedin.com/in/ben-bui-768870241",
+   "reason": "LinkedIn profile blocked (login wall/HTTP 999); no page text."
+  },
+  {
+   "url": "https://www.redhat.com/pt-br/blog/beyond-benchmarks-5-pillars-ai-evaluation-systems",
+   "reason": "Page not found (HTTP 404) boilerplate only."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2411.13768",
+   "reason": "PDF not extracted by pagetext; WebFetch could not read compressed PDF text"
+  },
+  {
+   "url": "https://levelup.gitconnected.com/what-to-log-before-your-agent-fails-in-production-aa594d6d134d",
+   "reason": "pagetext returned Cloudflare block page; WebFetch returned HTTP 403"
+  }
+ ]
+}

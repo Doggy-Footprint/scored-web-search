@@ -1,0 +1,302 @@
+[
+ {
+  "url": "https://home.mlops.community/public/videos/mlops-critiques-2022-05-27",
+  "title": "MLOps Critiques - Video",
+  "rank": 1
+ },
+ {
+  "url": "https://arxiv.org/html/2604.16371",
+  "title": "A Systematic Review of MLOps Tools: Tool Adoption, Lifecycle Coverage, and Critical Insights",
+  "rank": 2
+ },
+ {
+  "url": "https://mlops.community/blog/mlops-is-a-mess-but-thats-to-be-expected",
+  "title": "MLOps Is a Mess But That’s to be Expected",
+  "rank": 3
+ },
+ {
+  "url": "https://news.ycombinator.com/item?id=30529305",
+  "title": "MLOps is a mess but that's to be expected",
+  "rank": 4
+ },
+ {
+  "url": "https://medium.com/@jasoncorso/observations-on-mlops-a-fragmented-mosaic-of-mismatched-expectations-3488685ec0b6",
+  "title": "Observations on MLOps–A Fragmented Mosaic of Mismatched Expectations",
+  "rank": 5
+ },
+ {
+  "url": "https://arxiv.org/pdf/2408.00463",
+  "title": "arXiv:2408.00463v2 [cs.SE] 2 Aug 2024 Initial Insights on MLOps: Perception",
+  "rank": 6
+ },
+ {
+  "url": "https://www.technolynx.com/post/the-pros-and-cons-of-mlops-tools",
+  "title": "The Pros and Cons of MLOps Tools",
+  "rank": 7
+ },
+ {
+  "url": "https://arxiv.org/html/2406.09737v1",
+  "title": "arxiv.org",
+  "rank": 8
+ },
+ {
+  "url": "https://arxiv.org/pdf/2304.03254.pdf",
+  "title": "arxiv.org",
+  "rank": 9
+ },
+ {
+  "url": "https://arxiv.org/abs/2201.00162v1",
+  "title": "arxiv.org",
+  "rank": 10
+ },
+ {
+  "url": "https://arxiv.org/abs/2202.10169v2",
+  "title": "arxiv.org",
+  "rank": 11
+ },
+ {
+  "url": "https://arxiv.org/abs/2601.20415v1",
+  "title": "arxiv.org",
+  "rank": 12
+ },
+ {
+  "url": "https://arxiv.org/abs/2302.01061v1",
+  "title": "arxiv.org",
+  "rank": 13
+ },
+ {
+  "url": "https://github.com/IsuraNimalasri/awesome-mlops-1",
+  "title": "awesome mlops 1",
+  "rank": 14
+ },
+ {
+  "url": "https://www.scribd.com/document/859727841/MLOps-Notes",
+  "title": "0% found this document useful (0 votes)",
+  "rank": 15
+ },
+ {
+  "url": "https://github.com/elenasamuylova/awesome-open-mlops",
+  "title": "awesome open mlops",
+  "rank": 16
+ },
+ {
+  "url": "https://dev.to/orhillel/mlops-an-end-to-end-solution-with-open-source-tools-52g4",
+  "title": "DEV Community",
+  "rank": 17
+ },
+ {
+  "url": "https://ar5iv.labs.arxiv.org/html/2201.00162",
+  "title": "MLOps - Definitions, Tools and Challenges",
+  "rank": 18
+ },
+ {
+  "url": "https://thehackernews.com/2024/11/security-flaws-in-popular-ml-toolkits.html",
+  "title": "Security Flaws in Popular ML Toolkits Enable Server Hijacks, Privilege Escalation",
+  "rank": 19
+ },
+ {
+  "url": "https://news.ycombinator.com/item?id=30537381",
+  "title": "MLOps is radically overhyped. I've seen two companies in the last year start twi...",
+  "rank": 20
+ },
+ {
+  "url": "https://hn.svelte.dev/item/30529305",
+  "title": "MLOps is a mess but that's to be expected",
+  "rank": 21
+ },
+ {
+  "url": "https://www.mihaileric.com/posts/mlops-is-a-mess/",
+  "title": "MLOps Is a Mess But That's to be Expected - Mihail Eric",
+  "rank": 22
+ },
+ {
+  "url": "https://news.ycombinator.com/item?id=35438192",
+  "title": "MLOps is mostly data engineering",
+  "rank": 23
+ },
+ {
+  "url": "https://bri.so/show/episode/01a0eb52-1c36-74eb-bf49-1a0017e1a61b",
+  "title": "0929",
+  "rank": 24
+ },
+ {
+  "url": "https://en.wikipedia.org/wiki/NewsBreak",
+  "title": "NewsBreak",
+  "rank": 25
+ },
+ {
+  "url": "https://thehackernews.com/2024/08/researchers-identify-over-20-supply.html",
+  "title": "Researchers Identify Over 20 Supply Chain Vulnerabilities in MLOps Platforms",
+  "rank": 26
+ },
+ {
+  "url": "https://home.mlops.community/public/videos/why-is-mlops-hard-in-an-enterprise",
+  "title": "Why is MLOps Hard in an Enterprise? - Video",
+  "rank": 27
+ },
+ {
+  "url": "https://www.confessionsofadataguy.com/what-makes-mlops-so-hard-thoughts-for-data-engineers/",
+  "title": "What makes MLOps so hard? Thoughts for Data Engineers. - Confessions of a Data Guy",
+  "rank": 28
+ },
+ {
+  "url": "https://medium.com/lets-code-future/the-mlops-shock-why-deploying-models-is-10x-harder-than-training-them-4cdb35259509",
+  "title": "The MLOps Shock: Why Deploying Models Is 10x Harder Than Training Them",
+  "rank": 29
+ },
+ {
+  "url": "https://laszlo.substack.com/p/whats-wrong-with-mlops",
+  "title": "What's wrong with MLOps? - Deliberate Machine Learning",
+  "rank": 30
+ },
+ {
+  "url": "https://par.nsf.gov//servlets/purl/10402217",
+  "title": "par.nsf.gov",
+  "rank": 31
+ },
+ {
+  "url": "https://patrickkoss.substack.com/p/why-your-ml-platform-will-fail-at",
+  "title": "Compiling Ideas",
+  "rank": 32
+ },
+ {
+  "url": "https://thesequence.substack.com/p/guest-post-guide-to-building-an-ml",
+  "title": "📝 Guest Post: Guide to Building an ML Platform*",
+  "rank": 33
+ },
+ {
+  "url": "https://databricks.com/resources/webinar/operationalizing-machine-learning-at-scale/thank-you",
+  "title": "MLOps | Virtual Event",
+  "rank": 34
+ },
+ {
+  "url": "https://medium.com/@craftworkai/common-pitfalls-when-implementing-mlops-c6880930ab29",
+  "title": "Common Pitfalls When Implementing MLOps",
+  "rank": 35
+ },
+ {
+  "url": "https://www.addwebsolution.com/blog/the-mlops-consolidation-why-2026-is-killing-bloated-ai-tool-stacks",
+  "title": "Why Enterprises Are Replacing Fragmented AI Tools with Unified MLOps Platforms",
+  "rank": 36
+ },
+ {
+  "url": "https://www.zenml.io/blog/managing-mlops-at-scale-on-kubernetes-when-your-8xh100-server-needs-to-serve-everyone",
+  "title": "Managing MLOps at Scale on Kubernetes: When Your 8×H100 Server Needs to Serve Everyone - ZenML Blog",
+  "rank": 37
+ },
+ {
+  "url": "https://www.teraflow.ai/why-your-mlops-strategy-is-failing-and-how-to-fix-it/",
+  "title": "Why Your MLOps Strategy is Failing (And How to Fix It) - Teraflow.ai",
+  "rank": 38
+ },
+ {
+  "url": "https://en.wikipedia.org/wiki/MLOps",
+  "title": "MLOps",
+  "rank": 39
+ },
+ {
+  "url": "https://digitalfractal.com/mlops-for-enterprises/",
+  "title": "Enterprise MLOps: Architecture First, Metadata for Production in 90 Days",
+  "rank": 40
+ },
+ {
+  "url": "https://stackshare.io/kubeflow",
+  "title": "Kubeflow - StackShare",
+  "rank": 41
+ },
+ {
+  "url": "https://www.buildmvpfast.com/blog/mlops-platforms-compared-wandb-mlflow-kubeflow-2026",
+  "title": "W&B vs MLflow vs Kubeflow: MLOps Platform Comparison",
+  "rank": 42
+ },
+ {
+  "url": "https://aitoolgiant.com/reviews/best-ai-mlops-model-deployment-platforms-2026.html",
+  "title": "Best AI MLOps & Model Deployment Platforms 2026 — MLflow vs Weights & Biases vs Vertex AI vs SageMaker vs Kubeflow Compared — AI Tool Giant",
+  "rank": 43
+ },
+ {
+  "url": "https://stackshare.io/stackups/amazon-sagemaker-vs-kubeflow",
+  "title": "amazon sagemaker vs kubeflow",
+  "rank": 44
+ },
+ {
+  "url": "https://www.g2.com/compare/amazon-sagemaker-vs-kubeflow",
+  "title": "Compare Amazon SageMaker and Kubeflow",
+  "rank": 45
+ },
+ {
+  "url": "https://stackshare.io/kubeflow/vs/mlflow",
+  "title": "stackshare.io",
+  "rank": 46
+ },
+ {
+  "url": "https://mlopsguru.substack.com/p/mlflow-vs-kubeflow",
+  "title": "MLflow vs KubeFlow",
+  "rank": 47
+ },
+ {
+  "url": "https://www.g2.com/compare/charmed-kubeflow-vs-google-vertex-ai",
+  "title": "Introducing G2.ai, the future of software buying.Try now",
+  "rank": 48
+ },
+ {
+  "url": "https://stackshare.io/amazon-sagemaker-pipelines/vs/kubeflow",
+  "title": "stackshare.io",
+  "rank": 49
+ },
+ {
+  "url": "https://dshersh.medium.com/too-many-mlops-tools-c590430ba81b",
+  "title": "Another tool won’t fix your MLOps problems",
+  "rank": 50
+ },
+ {
+  "url": "https://veselinastaneva.medium.com/what-ive-learned-about-mlops-from-speaking-with-100-ml-practitioners-3025e33458ad",
+  "title": "What I’ve learned about MLOps from speaking with 100+ ML practitioners",
+  "rank": 51
+ },
+ {
+  "url": "https://anno-ai.medium.com/navigating-mlops-solutions-c9f2c8ff914d",
+  "title": "navigating mlops solutions c9f2c8ff914d",
+  "rank": 52
+ },
+ {
+  "url": "https://indiaai.gov.in/article/seven-interesting-tools-for-mlops-in-2023",
+  "title": "seven interesting tools for mlops in 2023",
+  "rank": 53
+ },
+ {
+  "url": "https://seattledataguy.substack.com/p/5-great-mlops-tools-to-launch-your",
+  "title": "5 Great MLOps Tools to Launch Your Next Machine Learning Model",
+  "rank": 54
+ },
+ {
+  "url": "https://developer.hpe.com/blog/writing-deep-learning-tools-for-all-data-scientists-not-just-unicorns",
+  "title": "writing deep learning tools for all data scientists not just unicorns",
+  "rank": 55
+ },
+ {
+  "url": "https://www.techrepublic.com/article/how-to-tackle-machine-learnings-mlops-tooling-mess/",
+  "title": "How to tackle machine learning’s MLOps tooling mess - TechRepublic",
+  "rank": 56
+ },
+ {
+  "url": "https://venturebeat.com/business/mlops-making-sense-of-a-hot-mess",
+  "title": "MLops: Making sense of a hot mess",
+  "rank": 57
+ },
+ {
+  "url": "https://dev.to/afrologicinsect/my-full-stack-mlops-journey-from-broken-models-to-actually-working-ai-2ehp",
+  "title": "My \"Full-Stack\" MLOps Journey: From Broken Models to Actually Working AI - DEV Community",
+  "rank": 58
+ },
+ {
+  "url": "https://allyticstechperspectives.com/mlops-tools-overbuilt/",
+  "title": "If Your MLOps Is Overbuilt and Underperforming, Here’s What to Fix - allyticstechperspectives.com",
+  "rank": 59
+ },
+ {
+  "url": "https://hjlabs.in/AIML/blog/post/mlops-production-lessons.html",
+  "title": "MLOps Production Lessons 2026",
+  "rank": 60
+ }
+]

@@ -1,0 +1,297 @@
+[
+ {
+  "url": "https://www.kdnuggets.com/?p=206126",
+  "title": "12 Ways to Reduce LLM Latency and Inference Costs in Production",
+  "rank": 1
+ },
+ {
+  "url": "https://redhat.com/en/blog/strategic-approach-ai-inference-performance",
+  "title": "strategic approach ai inference performance",
+  "rank": 2
+ },
+ {
+  "url": "https://redis.io/blog/machine-learning-inference-cost/",
+  "title": "machine learning inference cost",
+  "rank": 3
+ },
+ {
+  "url": "https://www.kdnuggets.com/12-ways-to-reduce-llm-latency-and-inference-costs-in-production",
+  "title": "12 Ways to Reduce LLM Latency and Inference Costs in Production",
+  "rank": 4
+ },
+ {
+  "url": "https://dev.to/yash_pritwani_07a77613fd6/llm-inference-optimization-batching-quantization-and-speculative-decoding-djp",
+  "title": "DEV Community",
+  "rank": 5
+ },
+ {
+  "url": "https://dev.to/damasosanoja/llm-inference-optimization-techniques-that-actually-reduce-latency-and-cost-3fjg",
+  "title": "DEV Community",
+  "rank": 6
+ },
+ {
+  "url": "https://www.datacamp.com/th/blog/ai-cost-optimization",
+  "title": "ai cost optimization",
+  "rank": 7
+ },
+ {
+  "url": "https://www.datacamp.com/ru/blog/ai-cost-optimization",
+  "title": "Перейти к основному контенту",
+  "rank": 8
+ },
+ {
+  "url": "https://www.datacamp.com/hi/blog/ai-cost-optimization",
+  "title": "मुख्य सामग्री पर जाएं",
+  "rank": 9
+ },
+ {
+  "url": "https://dev.to/dishant_sethi/llm-cost-optimization-cut-ai-inference-costs-47-80-without-sacrificing-quality-6f4",
+  "title": "DEV Community",
+  "rank": 10
+ },
+ {
+  "url": "https://arxiv.org/pdf/2610.13455",
+  "title": "Agentic Large Language Models",
+  "rank": 11
+ },
+ {
+  "url": "https://arxiv.org/pdf/2407.18003",
+  "title": "Keep the Cost Down: A Review on Methods to Optimize LLM' s KV-Cache Consumption",
+  "rank": 12
+ },
+ {
+  "url": "https://arxiv.org/pdf/2404.18057",
+  "title": "Efficient LLM Inference with Kcache",
+  "rank": 13
+ },
+ {
+  "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/?ncid=so-nvsh-234643",
+  "title": "Agentic AI / Generative AI",
+  "rank": 14
+ },
+ {
+  "url": "https://arxiv.org/pdf/2401.18079",
+  "title": "KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization",
+  "rank": 15
+ },
+ {
+  "url": "https://arxiv.org/pdf/2505.16210",
+  "title": "NQKV: A KV Cache Quantization Scheme Based on Normal Distribution Characteristics",
+  "rank": 16
+ },
+ {
+  "url": "https://arxiv.org/pdf/2503.18599",
+  "title": "Oaken: Fast and Efficient LLM Serving with Online-Offline Hybrid KV Cache Quantization",
+  "rank": 17
+ },
+ {
+  "url": "https://arxiv.org/pdf/2504.19720",
+  "title": "Taming the Titans: A Survey of Efficient LLM Inference Serving",
+  "rank": 18
+ },
+ {
+  "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization",
+  "title": "Agentic AI / Generative AI",
+  "rank": 19
+ },
+ {
+  "url": "https://www.datacamp.com/ja/blog/ai-cost-optimization",
+  "title": "ai cost optimization",
+  "rank": 20
+ },
+ {
+  "url": "https://arxiv.org/pdf/2305.09781",
+  "title": "SpecInfer: Accelerating Generative Large Language Model Serving with Tree-based Speculative Inference and Verification",
+  "rank": 21
+ },
+ {
+  "url": "https://arxiv.org/pdf/2512.11920",
+  "title": "CXL-SpecKV: A Disaggregated FPGA Speculative KV-Cache for Datacenter LLM Serving",
+  "rank": 22
+ },
+ {
+  "url": "https://arxiv.org/pdf/2608.01718",
+  "title": "LaCache: Robust Semantic Caching for LLM Serving",
+  "rank": 23
+ },
+ {
+  "url": "https://arxiv.org/pdf/2602.15241",
+  "title": "GenAI for Systems: Recurring Challenges and Design Principles from Software to Silicon",
+  "rank": 24
+ },
+ {
+  "url": "https://arxiv.org/pdf/2609.29364",
+  "title": "NebulaSD: Many-for-Many Speculative Decoding",
+  "rank": 25
+ },
+ {
+  "url": "https://arxiv.org/pdf/2601.21622",
+  "title": "StarSD: One-for-Many Speculative Decoding",
+  "rank": 26
+ },
+ {
+  "url": "https://arxiv.org/pdf/2602.18931",
+  "title": "WANSpec: Leveraging Global Compute Capacity for LLM Inference",
+  "rank": 27
+ },
+ {
+  "url": "https://arxiv.org/pdf/2607.20507",
+  "title": "CacheSpec: Finding the Sweet Spot for Small Models in Large Language Models",
+  "rank": 28
+ },
+ {
+  "url": "https://arxiv.org/pdf/2506.11309",
+  "title": "SwiftSpec: Ultra-Low Latency LLM Decoding by Scaling Asynchronous Speculative Decoding",
+  "rank": 29
+ },
+ {
+  "url": "https://arxiv.org/pdf/2606.22840",
+  "title": "RLM-Cascade: Response-Level Speculative Decoding for Cost-Efficient LLM API Serving",
+  "rank": 30
+ },
+ {
+  "url": "https://towardsdatascience.com/continuous-batching-beats-static-and-dynamic-by-up-to-291-in-vllm",
+  "title": "LLM Applications",
+  "rank": 31
+ },
+ {
+  "url": "https://arxiv.org/pdf/2306.02781",
+  "title": "An Automated Survey of Generative Artificial Intelligence: Large Language Models, Architectures, Protocols, and Applications",
+  "rank": 32
+ },
+ {
+  "url": "https://www.runpod.io/articles/guides/vllm-pagedattention-continuous-batching",
+  "title": "Announcing Runpod Flash",
+  "rank": 33
+ },
+ {
+  "url": "https://escholarship.org/content/qt9mg145cz/qt9mg145cz.pdf",
+  "title": "escholarship.org",
+  "rank": 34
+ },
+ {
+  "url": "https://www.digitalocean.com/community/tutorials/continuous-batching-mechanics",
+  "title": "Report this",
+  "rank": 35
+ },
+ {
+  "url": "https://www.digitalocean.com/community/tutorials/continuous-batching-vs-static-batching",
+  "title": "Report this",
+  "rank": 36
+ },
+ {
+  "url": "https://medium.com/@danushidk507/pagedattention-with-vllm-ii-d9e92f9e8268",
+  "title": "PagedAttention with vLLM — II",
+  "rank": 37
+ },
+ {
+  "url": "https://levelup.gitconnected.com/continuous-batching-measured-why-one-gpu-can-serve-64-users-200b9e0246b6",
+  "title": "What Happens When 64 Users Share One GPU",
+  "rank": 38
+ },
+ {
+  "url": "https://spawn08.github.io/llmbase/04_inference/continuous_batching",
+  "title": "continuous batching",
+  "rank": 39
+ },
+ {
+  "url": "https://anyscale.com/blog/continuous-batching-llm-inference",
+  "title": "continuous batching llm inference",
+  "rank": 40
+ },
+ {
+  "url": "https://arxiv.org/html/2502.14305v2",
+  "title": "Scaling Down, Serving Fast: Compressing and Deploying Efficient LLMs for Recommendation Systems",
+  "rank": 41
+ },
+ {
+  "url": "https://arxiv.org/abs/2502.14305v2",
+  "title": "arxiv.org",
+  "rank": 42
+ },
+ {
+  "url": "https://arxiv.org/pdf/2502.14305v2",
+  "title": "arxiv.org",
+  "rank": 43
+ },
+ {
+  "url": "https://web3.arxiv.org/pdf/2502.14305",
+  "title": "arxiv.org",
+  "rank": 44
+ },
+ {
+  "url": "https://arxiv.org/html/2502.14305v1",
+  "title": "Efficient AI in Practice: Training and Deployment of Efficient LLMs for Industry Applications",
+  "rank": 45
+ },
+ {
+  "url": "https://developers.redhat.com/articles/2025/06/24/hidden-cost-large-language-models",
+  "title": "hidden cost large language models",
+  "rank": 46
+ },
+ {
+  "url": "https://arxiv.org/pdf/2605.29128",
+  "title": "Apertus LLM Family Expansion via Distillation and Quantization",
+  "rank": 47
+ },
+ {
+  "url": "https://dev.to/johalputt/retrospective-how-we-cut-llm-inference-costs-by-50-using-vllm-04-and-graviton4-4d4m",
+  "title": "DEV Community",
+  "rank": 48
+ },
+ {
+  "url": "https://dev.to/charles_walls_0eb2d01b39f/why-your-inference-stack-is-bleeding-money-and-how-to-fix-it-mcc",
+  "title": "DEV Community",
+  "rank": 49
+ },
+ {
+  "url": "https://www.digitalocean.com/blog/llm-inference-tradeoffs",
+  "title": "Staff Engineer",
+  "rank": 50
+ },
+ {
+  "url": "https://dev.to/nickvas/why-your-llm-serving-costs-are-3x-higher-than-they-should-be-1iln",
+  "title": "DEV Community",
+  "rank": 51
+ },
+ {
+  "url": "https://dev.to/ailoitte_sk/token-cost-optimization-in-production-llms3-approaches-with-real-numbers-40hm",
+  "title": "DEV Community",
+  "rank": 52
+ },
+ {
+  "url": "https://dev.to/sidkul2000/building-cost-efficient-llm-pipelines-caching-batching-and-model-routing-308m",
+  "title": "DEV Community",
+  "rank": 53
+ },
+ {
+  "url": "https://www.nops.io/blog/llm-cost-optimization-tips/",
+  "title": "llm cost optimization tips",
+  "rank": 54
+ },
+ {
+  "url": "https://arxiv.org/pdf/2605.18796",
+  "title": "UCCI: Calibrated Uncertainty for Cost-Optimal LLM Cascade Routing",
+  "rank": 55
+ },
+ {
+  "url": "https://arxiv.org/html/2506.04203v2",
+  "title": "arxiv.org",
+  "rank": 56
+ },
+ {
+  "url": "https://iclr.cc/virtual/2026/poster/10006705",
+  "title": "Cascadia: An Efficient Cascade Serving System for Large Language Models",
+  "rank": 57
+ },
+ {
+  "url": "https://arxiv.org/pdf/2409.06857",
+  "title": "What is the Role of Small Models in the LLM Era: A Survey",
+  "rank": 58
+ },
+ {
+  "url": "https://arxiv.org/pdf/2511.06190",
+  "title": "Confidence-Guided Stepwise Model Routing for Cost-Efficient Reasoning",
+  "rank": 59
+ }
+]

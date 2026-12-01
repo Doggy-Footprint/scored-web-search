@@ -1,0 +1,277 @@
+[
+ {
+  "url": "https://launchdarkly.com/blog/ai-agents-in-production/",
+  "title": "Introducing Release Autopilot: Automated release control for AI-built code — Read the announcement",
+  "rank": 1
+ },
+ {
+  "url": "https://blog.jetbrains.com/pycharm/2026/05/llm-evaluation-and-ai-observability-for-agent-monitoring/",
+  "title": "llm evaluation and ai observability for agent monitoring",
+  "rank": 2
+ },
+ {
+  "url": "https://www.langchain.com/resources/llm-monitoring-observability",
+  "title": "LLM observability & monitoring: how to evaluate agent behavior",
+  "rank": 3
+ },
+ {
+  "url": "https://arxiv.org/pdf/2512.04123",
+  "title": "Measuring Agents in Production",
+  "rank": 4
+ },
+ {
+  "url": "https://www.langchain.com/resources/llm-evals",
+  "title": "LLM Evals: The Feedback Loop Behind Reliable AI Agents",
+  "rank": 5
+ },
+ {
+  "url": "https://langchain.com/articles/llm-evals",
+  "title": "LLM Evals: The Feedback Loop Behind Reliable AI Agents",
+  "rank": 6
+ },
+ {
+  "url": "https://www.langchain.com/articles/llm-monitoring-observability",
+  "title": "LLM observability & monitoring: how to evaluate agent behavior",
+  "rank": 7
+ },
+ {
+  "url": "https://www.langchain.com/conceptual-guides/production-monitoring",
+  "title": "Conceptual Guide",
+  "rank": 8
+ },
+ {
+  "url": "https://www.datadoghq.com/blog/llm-evaluation-framework-best-practices.md",
+  "title": "llm evaluation framework best practices",
+  "rank": 9
+ },
+ {
+  "url": "https://langchain.com/blog/production-monitoring",
+  "title": "Conceptual Guide",
+  "rank": 10
+ },
+ {
+  "url": "https://www.telerik.com/blogs/agent-observability-gap-why-ai-agents-need-more-than-traditional-monitoring",
+  "title": "Telerik blogs",
+  "rank": 11
+ },
+ {
+  "url": "https://agentic-ai.readthedocs.io/en/latest/ProductionBestPractices/observability/",
+  "title": "agentic-ai.readthedocs.io",
+  "rank": 12
+ },
+ {
+  "url": "https://dev.to/pockit_tools/llm-observability-deep-dive-how-to-monitor-trace-and-debug-ai-agents-in-production-2mob",
+  "title": "DEV Community",
+  "rank": 13
+ },
+ {
+  "url": "https://dev.to/openobserve/ai-agent-monitoring-how-to-observe-autonomous-ai-agents-in-production-39a8",
+  "title": "DEV Community",
+  "rank": 14
+ },
+ {
+  "url": "https://dev.to/kuldeep_paul/ai-agent-observability-for-llm-applications-a-practical-guide-for-engineers-and-product-managers-1o2m",
+  "title": "ai agent observability for llm applications a practical guide for engineers and product managers 1o2m",
+  "rank": 15
+ },
+ {
+  "url": "https://dev.to/devhelm/agent-observability-how-to-monitor-ai-agents-in-production-4pa9",
+  "title": "DEV Community",
+  "rank": 16
+ },
+ {
+  "url": "https://www.langchain.com/articles/wip-how-to-build-ai-observability-that-captures-domain-failures",
+  "title": "AI Observability in the Agent Development Lifecycle",
+  "rank": 17
+ },
+ {
+  "url": "https://dev.to/kuldeep_paul/llm-monitoring-for-reliable-agents-18ne",
+  "title": "DEV Community",
+  "rank": 18
+ },
+ {
+  "url": "https://infoq.com/articles/evaluating-ai-agents-lessons-learned",
+  "title": "evaluating ai agents lessons learned",
+  "rank": 19
+ },
+ {
+  "url": "https://ke.linkedin.com/in/brian-njiru-888678237",
+  "title": "brian njiru 888678237",
+  "rank": 20
+ },
+ {
+  "url": "https://arxiv.org/pdf/2604.12162",
+  "title": "AlphaEval: Evaluating Agents in Production",
+  "rank": 21
+ },
+ {
+  "url": "https://buttondown.com/pirsquareyash/archive/how-i-evaluate-ai-agents-and-why-most-teams-get/",
+  "title": "How I Evaluate AI Agents (and Why Most Teams Get It Wrong)",
+  "rank": 22
+ },
+ {
+  "url": "https://vn.linkedin.com/in/ben-bui-768870241",
+  "title": "[Part 2] Eval-Driven Development: Less Autonomy, More Measurement",
+  "rank": 23
+ },
+ {
+  "url": "https://app.daily.dev/posts/evaluating-ai-agents-in-practice-benchmarks-frameworks-and-lessons-learned-tohpewvfd",
+  "title": "evaluating ai agents in practice benchmarks frameworks and lessons learned tohpewvfd",
+  "rank": 24
+ },
+ {
+  "url": "https://www.getmaxim.ai/articles/ai-agent-evaluation-top-5-lessons-for-building-production-ready-systems.md",
+  "title": "ai agent evaluation top 5 lessons for building production ready systems",
+  "rank": 25
+ },
+ {
+  "url": "https://www.redhat.com/en/blog/beyond-benchmarks-5-pillars-ai-evaluation-systems",
+  "title": "beyond benchmarks 5 pillars ai evaluation systems",
+  "rank": 26
+ },
+ {
+  "url": "https://www.redhat.com/de/blog/beyond-benchmarks-5-pillars-ai-evaluation-systems",
+  "title": "beyond benchmarks 5 pillars ai evaluation systems",
+  "rank": 27
+ },
+ {
+  "url": "https://www.redhat.com/pt-br/blog/beyond-benchmarks-5-pillars-ai-evaluation-systems",
+  "title": "beyond benchmarks 5 pillars ai evaluation systems",
+  "rank": 28
+ },
+ {
+  "url": "https://www.langchain.com/blog/common-questions-about-agent-evals",
+  "title": "Observability & Evals",
+  "rank": 29
+ },
+ {
+  "url": "https://arxiv.org/pdf/2507.21504",
+  "title": "Evaluation and Benchmarking of LLM Agents: A Survey",
+  "rank": 30
+ },
+ {
+  "url": "https://arxiv.org/pdf/2411.13768",
+  "title": "Evaluation-Driven Development and Operations of LLM Agents: A Process Model and Reference Architecture",
+  "rank": 31
+ },
+ {
+  "url": "https://inngest.com/blog/online-vs-offline-ai-evals-when-to-use-each",
+  "title": "Blog Article",
+  "rank": 32
+ },
+ {
+  "url": "https://www.datadoghq.com/blog/offline-llm-evaluations.md",
+  "title": "offline llm evaluations",
+  "rank": 33
+ },
+ {
+  "url": "https://arize.com/glossary/offline-vs-online-evaluation/",
+  "title": "What Is Offline Vs Online Evaluation?",
+  "rank": 34
+ },
+ {
+  "url": "https://pydantic.dev/logfire/evals",
+  "title": "pydantic.dev",
+  "rank": 35
+ },
+ {
+  "url": "https://posthog.com/learn/ai-observability/live-playground/online-and-offline-evals",
+  "title": "online and offline evals",
+  "rank": 36
+ },
+ {
+  "url": "https://aws.amazon.com/blogs/machine-learning/debugging-production-agents-with-amazon-bedrock-agentcore-observability/",
+  "title": "Artificial Intelligence",
+  "rank": 37
+ },
+ {
+  "url": "https://redis.io/blog/ai-agent-tracing/",
+  "title": "ai agent tracing",
+  "rank": 38
+ },
+ {
+  "url": "https://infoq.com/news/2026/09/observability-ai-agents",
+  "title": "observability ai agents",
+  "rank": 39
+ },
+ {
+  "url": "https://slashdot.org/content/why-ai-agents-fail-in-production-and-how-observability-helps/",
+  "title": "Why AI Agents Fail in Production and How Observability Helps",
+  "rank": 40
+ },
+ {
+  "url": "https://slashdot.org/content/?p=655",
+  "title": "Why AI Agents Fail in Production and How Observability Helps",
+  "rank": 41
+ },
+ {
+  "url": "https://arize.com/glossary/tool-failure/",
+  "title": "What Is Tool Failure?",
+  "rank": 42
+ },
+ {
+  "url": "https://dev.to/tridaai/agent-tracing-in-production-3ako",
+  "title": "DEV Community",
+  "rank": 43
+ },
+ {
+  "url": "https://dev.to/kuldeep_paul/tracing-ai-agent-failures-debugging-multi-step-tool-workflows-44ni",
+  "title": "DEV Community",
+  "rank": 44
+ },
+ {
+  "url": "https://langchain.com/articles/agent-observability",
+  "title": "AI Agent Observability: Tracing, Testing,",
+  "rank": 45
+ },
+ {
+  "url": "https://www.telerik.com/blogs/when-status-ok-still-failure-taxonomy-silent-ai-agent-breakage-how-detect",
+  "title": "Telerik blogs",
+  "rank": 46
+ },
+ {
+  "url": "https://www.getmaxim.ai/articles/tracing-ai-agent-failures-debugging-multi-step-tool-workflows.md",
+  "title": "tracing ai agent failures debugging multi step tool workflows",
+  "rank": 47
+ },
+ {
+  "url": "https://newrelic.com/info/blog/use-case-workflow/we-shipped-an-ai-agent-into-production-and-have-almost-no-visibility-into-what-it-s-actually-doing-w-712ba2",
+  "title": "we shipped an ai agent into production and have almost no visibility into what it s actually doing w 712ba2",
+  "rank": 48
+ },
+ {
+  "url": "https://dev.to/mukundakatta/debug-agent-failures-after-they-happen-with-jsonl-traces-3p57",
+  "title": "DEV Community",
+  "rank": 49
+ },
+ {
+  "url": "https://dev.to/gursharansingh/ai-agents-in-practice-part-7-when-the-loop-goes-wrong-reading-agent-failures-from-the-trace-5bdp",
+  "title": "DEV Community",
+  "rank": 50
+ },
+ {
+  "url": "https://dev.to/utibe_okodi_339fb47a13ef5/your-ai-agent-just-failed-in-production-where-do-you-even-start-debugging-268",
+  "title": "your ai agent just failed in production where do you even start debugging 268",
+  "rank": 51
+ },
+ {
+  "url": "https://arize.com/blog/common-ai-agent-failures/",
+  "title": "Why AI Agents Break: A Field Analysis of Production Failures",
+  "rank": 52
+ },
+ {
+  "url": "https://futureagi.com/blog/why-ai-agents-fail-in-production/",
+  "title": "why ai agents fail in production",
+  "rank": 53
+ },
+ {
+  "url": "https://levelup.gitconnected.com/what-to-log-before-your-agent-fails-in-production-aa594d6d134d",
+  "title": "what to log before your agent fails in production aa594d6d134d",
+  "rank": 54
+ },
+ {
+  "url": "https://arize.com/glossary/agent-failure-modes/",
+  "title": "What Are Agent Failure Modes?",
+  "rank": 55
+ }
+]

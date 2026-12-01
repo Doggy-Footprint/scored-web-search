@@ -1,0 +1,524 @@
+{
+ "id": "co5",
+ "judged_at": "2026-12-01",
+ "question": "What are practitioners' complaints about the current state of MLOps tooling?",
+ "mode": "community-opinion",
+ "field": "opinion",
+ "judged": [
+  {
+   "url": "https://home.mlops.community/public/videos/mlops-critiques-2022-05-27",
+   "title": "MLOps Critiques - Video",
+   "rank": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Podcast/video page with a short summary saying MLOps is too tool-driven; little substance beyond a quote."
+  },
+  {
+   "url": "https://arxiv.org/html/2604.16371",
+   "title": "A Systematic Review of MLOps Tools: Tool Adoption, Lifecycle Coverage, and Critical Insights",
+   "rank": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Peer-reviewed systematic review synthesizing reported limitations and interoperability gaps of MLOps tools."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=30529305",
+   "title": "MLOps is a mess but that's to be expected",
+   "rank": 4,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Hacker News thread of practitioners debating MLOps fragmentation and tooling, first-hand opinion."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2408.00463",
+   "title": "arXiv:2408.00463v2 [cs.SE] 2 Aug 2024 Initial Insights on MLOps: Perception",
+   "rank": 6,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Practitioner survey paper on MLOps adoption, perceived challenges and skepticism (PDF text recovered via pdftotext after WebFetch)."
+  },
+  {
+   "url": "https://www.technolynx.com/post/the-pros-and-cons-of-mlops-tools",
+   "title": "The Pros and Cons of MLOps Tools",
+   "rank": 7,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Consultancy blog on pros and cons of MLOps tools, mostly second-hand survey figures; publisher sells services."
+  },
+  {
+   "url": "https://arxiv.org/html/2406.09737v1",
+   "title": "arxiv.org",
+   "rank": 8,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Multivocal literature review of 150 academic and 48 gray sources covering MLOps challenges and open issues."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2304.03254.pdf",
+   "title": "arxiv.org",
+   "rank": 9,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Multivocal review mapping 84 MLOps tools and incompatibilities; touches on tool confusion but is a catalogue (PDF text via pdftotext)."
+  },
+  {
+   "url": "https://arxiv.org/abs/2201.00162v1",
+   "title": "arxiv.org",
+   "rank": 10,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "arXiv abstract page only; overview of MLOps tools and challenges, thin evidence on practitioner complaints."
+  },
+  {
+   "url": "https://arxiv.org/abs/2202.10169v2",
+   "title": "arxiv.org",
+   "rank": 11,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Abstract-only arXiv page of a 2022 tool survey; notes lack of a fully functional MLOps platform but no practitioner complaints."
+  },
+  {
+   "url": "https://arxiv.org/abs/2601.20415v1",
+   "title": "arxiv.org",
+   "rank": 12,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Abstract of a 2026 empirical comparison of MLflow, Metaflow, Airflow, Kubeflow; evaluation of ease/interoperability is tangential to practitioner complaints."
+  },
+  {
+   "url": "https://arxiv.org/abs/2302.01061v1",
+   "title": "arxiv.org",
+   "rank": 13,
+   "judgment": "junk",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Abstract of a demo promoting the authors' own observability module; little relevance to complaints."
+  },
+  {
+   "url": "https://github.com/IsuraNimalasri/awesome-mlops-1",
+   "title": "awesome mlops 1",
+   "rank": 14,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Awesome-list of MLOps tool links without any discussion of problems."
+  },
+  {
+   "url": "https://www.scribd.com/document/859727841/MLOps-Notes",
+   "title": "0% found this document useful (0 votes)",
+   "rank": 15,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Scribd stub for a two-page MLOps notes PDF; only generic mention of tool integration and drift challenges."
+  },
+  {
+   "url": "https://github.com/elenasamuylova/awesome-open-mlops",
+   "title": "awesome open mlops",
+   "rank": 16,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Fuzzy Labs open-source MLOps tool overview; descriptive guide, no complaints, consultancy publisher."
+  },
+  {
+   "url": "https://dev.to/orhillel/mlops-an-end-to-end-solution-with-open-source-tools-52g4",
+   "title": "DEV Community",
+   "rank": 17,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic AI-sounding DEV post on MLOps open-source tools with no substance on complaints."
+  },
+  {
+   "url": "https://ar5iv.labs.arxiv.org/html/2201.00162",
+   "title": "MLOps - Definitions, Tools and Challenges",
+   "rank": 18,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Academic overview including an MLOps challenges section on tool compatibility, flexibility vs. robustness and tool choice; second-hand but on topic."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=30537381",
+   "title": "MLOps is radically overhyped. I've seen two companies in the last year start twi...",
+   "rank": 20,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Hacker News thread with first-hand practitioner views (overhyped, platform efforts becoming cost pits, divergent tooling, internal tools being garbage)."
+  },
+  {
+   "url": "https://hn.svelte.dev/item/30529305",
+   "title": "MLOps is a mess but that's to be expected",
+   "rank": 21,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread of practitioners debating MLOps tool sprawl and overlap with existing tools."
+  },
+  {
+   "url": "https://www.mihaileric.com/posts/mlops-is-a-mess/",
+   "title": "MLOps Is a Mess But That's to be Expected - Mihail Eric",
+   "rank": 22,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand essay on MLOps ecosystem fragmentation and overwhelm for practitioners."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=35438192",
+   "title": "MLOps is mostly data engineering",
+   "rank": 23,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "HN thread with MLOps engineers discussing where ML-specific tools overlap with data engineering tools and where they fall short."
+  },
+  {
+   "url": "https://bri.so/show/episode/01a0eb52-1c36-74eb-bf49-1a0017e1a61b",
+   "title": "0929",
+   "rank": 24,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Generic Hacker News daily podcast summary with no MLOps content."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/NewsBreak",
+   "title": "NewsBreak",
+   "rank": 25,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Wikipedia article on NewsBreak, unrelated to MLOps."
+  },
+  {
+   "url": "https://home.mlops.community/public/videos/why-is-mlops-hard-in-an-enterprise",
+   "title": "Why is MLOps Hard in an Enterprise? - Video",
+   "rank": 27,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Practitioner panel transcript on enterprise MLOps difficulties including lack of tooling standardization."
+  },
+  {
+   "url": "https://www.confessionsofadataguy.com/what-makes-mlops-so-hard-thoughts-for-data-engineers/",
+   "title": "What makes MLOps so hard? Thoughts for Data Engineers. - Confessions of a Data Guy",
+   "rank": 28,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Data engineer blog on why MLOps is hard; mostly process and scale issues, only indirectly tooling complaints."
+  },
+  {
+   "url": "https://laszlo.substack.com/p/whats-wrong-with-mlops",
+   "title": "What's wrong with MLOps? - Deliberate Machine Learning",
+   "rank": 30,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Practitioner critique of the state of MLOps, hype and tooling market."
+  },
+  {
+   "url": "https://par.nsf.gov//servlets/purl/10402217",
+   "title": "par.nsf.gov",
+   "rank": 31,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Berkeley interview study of 18 ML engineers with explicit pain points and anti-patterns for MLOps tooling."
+  },
+  {
+   "url": "https://patrickkoss.substack.com/p/why-your-ml-platform-will-fail-at",
+   "title": "Compiling Ideas",
+   "rank": 32,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Podcast episode blurb on building ML platforms at Netflix/Uber/Airbnb; architecture-oriented, not practitioner complaints, and only a summary."
+  },
+  {
+   "url": "https://thesequence.substack.com/p/guest-post-guide-to-building-an-ml",
+   "title": "📝 Guest Post: Guide to Building an ML Platform*",
+   "rank": 33,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "neptune.ai guest post on ML platform best practices with some practitioner quotes; vendor content, not complaint-focused."
+  },
+  {
+   "url": "https://databricks.com/resources/webinar/operationalizing-machine-learning-at-scale/thank-you",
+   "title": "MLOps | Virtual Event",
+   "rank": 34,
+   "judgment": "junk",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Databricks webinar thank-you page with no substantive content, only promotion."
+  },
+  {
+   "url": "https://www.addwebsolution.com/blog/the-mlops-consolidation-why-2026-is-killing-bloated-ai-tool-stacks",
+   "title": "Why Enterprises Are Replacing Fragmented AI Tools with Unified MLOps Platforms",
+   "rank": 36,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Consultancy blog arguing tool sprawl drives consolidation; touches on the complaint but generic and promotional with weak sourcing."
+  },
+  {
+   "url": "https://www.zenml.io/blog/managing-mlops-at-scale-on-kubernetes-when-your-8xh100-server-needs-to-serve-everyone",
+   "title": "Managing MLOps at Scale on Kubernetes: When Your 8×H100 Server Needs to Serve Everyone - ZenML Blog",
+   "rank": 37,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "ZenML blog on Kubernetes friction for data scientists; relevant pain points but written to promote ZenML."
+  },
+  {
+   "url": "https://www.teraflow.ai/why-your-mlops-strategy-is-failing-and-how-to-fix-it/",
+   "title": "Why Your MLOps Strategy is Failing (And How to Fix It) - Teraflow.ai",
+   "rank": 38,
+   "judgment": "junk",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Consultancy listicle with unsourced, suspiciously precise statistics and sales intent."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/MLOps",
+   "title": "MLOps",
+   "rank": 39,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Wikipedia overview of MLOps; neutral definition and history, little on practitioner complaints."
+  },
+  {
+   "url": "https://digitalfractal.com/mlops-for-enterprises/",
+   "title": "Enterprise MLOps: Architecture First, Metadata for Production in 90 Days",
+   "rank": 40,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Consultancy blog on enterprise MLOps architecture and rollout; generic advice, little on tooling complaints."
+  },
+  {
+   "url": "https://www.buildmvpfast.com/blog/mlops-platforms-compared-wandb-mlflow-kubeflow-2026",
+   "title": "W&B vs MLflow vs Kubeflow: MLOps Platform Comparison",
+   "rank": 42,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Ad-supported comparison of W&B, MLflow and Kubeflow that quotes a few r/mlops practitioner complaints (Kubeflow setup burden) but is mostly second-hand feature and pricing comparison."
+  },
+  {
+   "url": "https://mlopsguru.substack.com/p/mlflow-vs-kubeflow",
+   "title": "MLflow vs KubeFlow",
+   "rank": 47,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2024 generic MLflow vs Kubeflow explainer reposted from a vendor-style article series; describes components and complexity, with no practitioner complaints or first-hand evidence."
+  },
+  {
+   "url": "https://indiaai.gov.in/article/seven-interesting-tools-for-mlops-in-2023",
+   "title": "seven interesting tools for mlops in 2023",
+   "rank": 53,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Government-portal listicle of seven MLOps tools with generic descriptions and no practitioner complaints."
+  },
+  {
+   "url": "https://seattledataguy.substack.com/p/5-great-mlops-tools-to-launch-your",
+   "title": "5 Great MLOps Tools to Launch Your Next Machine Learning Model",
+   "rank": 54,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2021 newsletter listing five MLOps tools with descriptions; thin and promotional-leaning, little on complaints."
+  },
+  {
+   "url": "https://developer.hpe.com/blog/writing-deep-learning-tools-for-all-data-scientists-not-just-unicorns",
+   "title": "writing deep learning tools for all data scientists not just unicorns",
+   "rank": 55,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "HPE (Determined AI) engineers argue ML tooling like Kubeflow demands Kubernetes expertise from data scientists; first-hand complaint but the publisher sells a competing product."
+  },
+  {
+   "url": "https://www.techrepublic.com/article/how-to-tackle-machine-learnings-mlops-tooling-mess/",
+   "title": "How to tackle machine learning’s MLOps tooling mess - TechRepublic",
+   "rank": 56,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2022 journalist piece relaying one practitioner's view that the MLOps tooling landscape is a fragmented mess; on topic but second-hand."
+  },
+  {
+   "url": "https://venturebeat.com/business/mlops-making-sense-of-a-hot-mess",
+   "title": "MLops: Making sense of a hot mess",
+   "rank": 57,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "2022 VentureBeat article citing a single Gartner analyst on fragmentation of about 300 MLOps vendors; on topic but analyst view, not practitioners."
+  },
+  {
+   "url": "https://dev.to/afrologicinsect/my-full-stack-mlops-journey-from-broken-models-to-actually-working-ai-2ehp",
+   "title": "My \"Full-Stack\" MLOps Journey: From Broken Models to Actually Working AI - DEV Community",
+   "rank": 58,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Beginner's personal sentiment-model project debugging story with little about MLOps tooling complaints."
+  },
+  {
+   "url": "https://allyticstechperspectives.com/mlops-tools-overbuilt/",
+   "title": "If Your MLOps Is Overbuilt and Underperforming, Here’s What to Fix - allyticstechperspectives.com",
+   "rank": 59,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short 2025 consultancy blog on MLOps tool sprawl and integration pain; relevant but generic and it promotes the firm's services."
+  },
+  {
+   "url": "https://hjlabs.in/AIML/blog/post/mlops-production-lessons.html",
+   "title": "MLOps Production Lessons 2026",
+   "rank": 60,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Consultancy guide on production MLOps (CI/CD, drift, observability) that is mostly best practice rather than tooling complaints, and it markets the firm's services."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://mlops.community/blog/mlops-is-a-mess-but-thats-to-be-expected",
+   "reason": "Raw text is a 404 page; WebFetch redirected to aaif.io which returned 404."
+  },
+  {
+   "url": "https://medium.com/@jasoncorso/observations-on-mlops-a-fragmented-mosaic-of-mismatched-expectations-3488685ec0b6",
+   "reason": "Raw text is a Cloudflare challenge; WebFetch returned HTTP 403."
+  },
+  {
+   "url": "https://thehackernews.com/2024/11/security-flaws-in-popular-ml-toolkits.html",
+   "reason": "Cloudflare challenge page via pagetext and HTTP 403 via WebFetch"
+  },
+  {
+   "url": "https://thehackernews.com/2024/08/researchers-identify-over-20-supply.html",
+   "reason": "Cloudflare block page from pagetext and HTTP 403 from WebFetch."
+  },
+  {
+   "url": "https://medium.com/lets-code-future/the-mlops-shock-why-deploying-models-is-10x-harder-than-training-them-4cdb35259509",
+   "reason": "Cloudflare block page from pagetext and HTTP 403 from WebFetch."
+  },
+  {
+   "url": "https://medium.com/@craftworkai/common-pitfalls-when-implementing-mlops-c6880930ab29",
+   "reason": "Cloudflare block page from pagetext and HTTP 403 from WebFetch"
+  },
+  {
+   "url": "https://stackshare.io/kubeflow",
+   "reason": "pagetext got Vercel checkpoint; WebFetch 429"
+  },
+  {
+   "url": "https://aitoolgiant.com/reviews/best-ai-mlops-model-deployment-platforms-2026.html",
+   "reason": "pagetext error 522; WebFetch 522"
+  },
+  {
+   "url": "https://stackshare.io/stackups/amazon-sagemaker-vs-kubeflow",
+   "reason": "pagetext got Vercel checkpoint; WebFetch 429"
+  },
+  {
+   "url": "https://www.g2.com/compare/amazon-sagemaker-vs-kubeflow",
+   "reason": "JS wall; WebFetch 403"
+  },
+  {
+   "url": "https://stackshare.io/kubeflow/vs/mlflow",
+   "reason": "Vercel checkpoint; WebFetch 429"
+  },
+  {
+   "url": "https://www.g2.com/compare/charmed-kubeflow-vs-google-vertex-ai",
+   "reason": "JS wall; WebFetch 403"
+  },
+  {
+   "url": "https://stackshare.io/amazon-sagemaker-pipelines/vs/kubeflow",
+   "reason": "Vercel checkpoint; WebFetch 429"
+  },
+  {
+   "url": "https://dshersh.medium.com/too-many-mlops-tools-c590430ba81b",
+   "reason": "Cloudflare challenge; WebFetch 403"
+  },
+  {
+   "url": "https://veselinastaneva.medium.com/what-ive-learned-about-mlops-from-speaking-with-100-ml-practitioners-3025e33458ad",
+   "reason": "Cloudflare challenge via pagetext and HTTP 403 via WebFetch"
+  },
+  {
+   "url": "https://anno-ai.medium.com/navigating-mlops-solutions-c9f2c8ff914d",
+   "reason": "Cloudflare challenge via pagetext and HTTP 403 via WebFetch"
+  }
+ ]
+}
