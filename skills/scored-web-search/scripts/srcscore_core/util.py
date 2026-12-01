@@ -5,7 +5,7 @@ from __future__ import annotations
 import functools
 import re
 import urllib.parse
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 __all__ = ["now_year_frac", "age_years", "date_age_years", "norm_host", "host_path", "host_matches", "wildcard_regex", "human"]
 
@@ -31,15 +31,30 @@ def age_years(date_str, year) -> float:
     return 3.0
 
 
+_DATE_ONLY_RE = re.compile(r"^(\d{4})(?:-(\d{2})(?:-(\d{2}))?)?$")
+_YEAR_SECONDS = 365.25 * 86400
+
+
 def date_age_years(date_str):
-    """Known ISO date age in UTC; invalid and future dates are not evidence."""
+    """Known ISO date age in UTC; invalid and future dates are not evidence.
+
+    `YYYY` and `YYYY-MM` read as the first day of the period. A date with no time part
+    is today somewhere on Earth until it is past today in UTC+14, so up to then it is
+    age 0, not future."""
     if not isinstance(date_str, str) or not date_str.strip():
         return None
+    now = datetime.now(timezone.utc)
     try:
+        m = _DATE_ONLY_RE.match(date_str.strip())
+        if m:
+            d = datetime(int(m.group(1)), int(m.group(2) or 1), int(m.group(3) or 1), tzinfo=timezone.utc)
+            if d.date() > (now + timedelta(hours=14)).date():
+                return None
+            return max(0.0, (now - d).total_seconds()) / _YEAR_SECONDS
         d = datetime.fromisoformat(date_str.strip().replace("Z", "+00:00"))
         d = d.replace(tzinfo=timezone.utc) if d.tzinfo is None else d.astimezone(timezone.utc)
-        seconds = (datetime.now(timezone.utc) - d).total_seconds()
-        return seconds / (365.25 * 86400) if seconds >= 0 else None
+        seconds = (now - d).total_seconds()
+        return seconds / _YEAR_SECONDS if seconds >= 0 else None
     except (ValueError, OverflowError):
         return None
 

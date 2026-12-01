@@ -16,7 +16,10 @@ __all__ = [
 ARXIV_RE = re.compile(
     r"arxiv\.org/(?:abs|pdf|html)/([0-9]{4}\.[0-9]{4,5}|[a-z\-]+(?:\.[A-Z]{2})?/[0-9]{7})", re.I)
 DOI_RE = re.compile(r"\b(10\.\d{4,9}/[-._;()/:A-Za-z0-9]+)", re.I)
-GITHUB_RE = re.compile(r"github\.com/([A-Za-z0-9_.\-]+)/([A-Za-z0-9_.\-]+)")
+# A publisher's landing-page or file token after the DOI, which DOI_RE cannot tell from the suffix.
+# Looked up with it, OpenAlex answers 404 and the paper loses its citation signals.
+DOI_TAIL_RE = re.compile(r"(?:/(?:full|abstract|pdf|epdf|html|fulltext(?:\.html)?)|(?:\.full)?\.pdf|\.html|\.full)$", re.I)
+GITHUB_RE = re.compile(r"^https?://(?:www\.)?github\.com/([A-Za-z0-9_.\-]+)/([A-Za-z0-9_.\-]+)", re.I)
 PUBMED_RE = re.compile(r"(?:pubmed\.ncbi\.nlm\.nih\.gov|ncbi\.nlm\.nih\.gov/pubmed)/(\d+)")
 OPENREVIEW_RE = re.compile(r"openreview\.net/(?:forum|pdf)\?id=([A-Za-z0-9_\-]+)")
 BIORXIV_RE = re.compile(
@@ -24,7 +27,9 @@ BIORXIV_RE = re.compile(
 
 HN_ITEM_RE = re.compile(r"news\.ycombinator\.com/item\?(?:[^#]*&)?id=(\d+)")
 
-GITHUB_NON_REPO = ("orgs", "features", "about", "topics", "collections", "sponsors")
+GITHUB_NON_REPO = ("orgs", "features", "about", "topics", "collections", "sponsors", "marketplace",
+                   "settings", "apps", "enterprise", "enterprises", "organizations", "site",
+                   "solutions", "resources", "security", "customer-stories", "readme", "events")
 
 
 def extract_hn_item_id(url: str):
@@ -51,7 +56,7 @@ def extract_ids(url: str) -> dict:
     if "doi" not in ids:
         m = DOI_RE.search(urllib.parse.unquote(url))
         if m:
-            ids["doi"] = m.group(1).rstrip(").,;")
+            ids["doi"] = DOI_TAIL_RE.sub("", m.group(1).rstrip(").,;"))
     m = GITHUB_RE.search(url)
     if m and m.group(1).lower() not in GITHUB_NON_REPO:
         ids["github"] = (m.group(1), m.group(2).removesuffix(".git"))

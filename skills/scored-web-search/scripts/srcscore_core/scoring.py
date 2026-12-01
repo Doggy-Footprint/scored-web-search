@@ -12,7 +12,7 @@ from .fetchers import FETCH_FAILED, arxiv_lookup, doi_target, github_repo, hn_it
 from .identifiers import arxiv_id_age_years, extract_hn_item_id, extract_ids, fetch_url, \
     extract_person_handle, paper_key
 from .policy import blocked_name, signal_enabled, tier_base, verdict_for
-from .util import age_years, date_age_years, now_year_frac, host_matches, host_path, human, norm_host, wildcard_regex
+from .util import date_age_years, now_year_frac, host_matches, host_path, human, norm_host, wildcard_regex
 
 __all__ = [
     "match_tier", "citation_points", "recency_points", "engagement_points",
@@ -66,13 +66,18 @@ def official_claim(policy: dict, url: str, matched):
     return None
 
 
-def citation_points(policy: dict, citations: int, age: float):
-    """(cumulative points, velocity points)"""
+# Velocity of a paper whose age is unknown is read at this age. Only velocity uses it;
+# the age-gated flags (uncited, unvetted) do not fire on an unknown age.
+UNKNOWN_AGE_YEARS = 3.0
+
+
+def citation_points(policy: dict, citations: int, age):
+    """(cumulative points, velocity points); `age` is None when unknown."""
     cfg = policy["citations"]
     c = max(0, int(citations or 0))
     cum = cfg["cumulative"]
     vel = cfg["velocity"]
-    a = max(float(vel["min_age_years"]), age)
+    a = max(float(vel["min_age_years"]), UNKNOWN_AGE_YEARS if age is None else age)
     cum_pts = min(float(cum["cap"]), float(cum["coefficient"]) * math.log10(1 + c))
     vel_pts = min(float(vel["cap"]), float(vel["coefficient"]) * math.log10(1 + c / a))
     return cum_pts, vel_pts
@@ -169,10 +174,10 @@ def version_penalty(policy: dict, url: str, doc_versions: dict = None):
     Two readings of the same captured version segment:
 
     * The reader pinned this domain with `--doc-version <domain>=<v>`: anything
-      that is not that version is the wrong manual, older or newer. That is the
-      only reading that can be right in general -- which release is current is a
-      fact about the world on the day you ask, and the policy has no business
-      asserting it.
+      that is not that version, or a release under it, is the wrong manual,
+      older or newer. That is the only reading that can be right in general --
+      which release is current is a fact about the world on the day you ask,
+      and the policy has no business asserting it.
     * Nothing pinned: fall back to the shape that reads as superseded on its own,
       a bare major line (`/docs/13/`, `/docs/v2/`) kept alongside a newer one. A
       precise release (`/doc/2.1/`, `/docs/1.7.0/`) is left alone, because that is
@@ -212,7 +217,7 @@ def version_penalty(policy: dict, url: str, doc_versions: dict = None):
             pinned = str(want).lstrip("vV")
             break
     if pinned is not None:
-        if found == pinned:
+        if found == pinned or found.startswith(pinned + "."):  # =8 pins the 8 line: /8.11/ is on it
             return 0.0, None
         return float(cfg["points"]), cfg.get("flag")
     if "." in found and not release:  # a precise release is usually the current one
@@ -310,7 +315,8 @@ def _result(item, score, verdict, tier, pat, flags, meta, notes=None):
     }
 
 
-def _recency_date(item, sch, gh, hn, repo_url, hn_url):
+def _recency_date(item, sch, gh, hn, repo_url, hn_url, arxiv_id=None):
+    """(date, source, age in years) of the one date both recency and the citation rules use."""
     if sch:
         fixture = sch.get("age_years")
         if fixture is not None:
@@ -330,6 +336,9 @@ def _recency_date(item, sch, gh, hn, repo_url, hn_url):
                 return str(year), "scholar", age
         except (TypeError, ValueError, OverflowError):
             pass
+        age = arxiv_id_age_years(arxiv_id)
+        if age is not None:
+            return None, "arxiv-id", age
     for date, source in (
             ((gh or {}).get("pushed_at") if repo_url else None, "github"),
             ((hn or {}).get("created_at") if hn_url else None, "hn"),
@@ -429,16 +438,13 @@ def score_one(item: dict, policy: dict, cache, field: str,
     elif not injected:
         flags.append("net:off")
 
+    date, date_source, age = _recency_date(item, sch, gh, hn, repo_url, hn_id, ids.get("arxiv"))
     if sch:
         meta["title"] = sch.get("title")
         if sch.get("is_retracted"):
             return _result(item, 0.0, blocked_name(policy), tier, pat, ["RETRACTED"], meta)
 
         yr = sch.get("year")
-        # `age_years` is only ever set by an injected record (unit tests), so
-        # test fixtures stay stable as the calendar moves.
-        age = (float(sch["age_years"]) if sch.get("age_years") is not None
-               else age_years(sch.get("date"), yr))
         c = int(sch.get("citations") or 0)
         cum_pts, vel_pts = citation_points(policy, c, age)
         adj += cum_pts + vel_pts
@@ -458,12 +464,12 @@ def score_one(item: dict, policy: dict, cache, field: str,
                 adj += float(pr["preprint_penalty"])
                 flags.append("preprint")
                 uv = pr["unvetted"]
-                if age < float(uv["max_age_years"]) and c < int(uv["max_citations"]):
+                if age is not None and age < float(uv["max_age_years"]) and c < int(uv["max_citations"]):
                     adj += float(uv["penalty"])
                     flags.append("unvetted")
 
         for rule in policy["citation_gap"]:
-            if c <= int(rule["max_citations"]) and age > float(rule["min_age_years"]):
+            if age is not None and c <= int(rule["max_citations"]) and age > float(rule["min_age_years"]):
                 adj += float(rule["penalty"])
                 flags.append(rule["flag"])
                 break
@@ -476,7 +482,7 @@ def score_one(item: dict, policy: dict, cache, field: str,
         arxiv_age = None
         if arxiv_id:
             # override lets unit tests pin a deterministic age, same
-            # convention as sch["age_years"] above.
+            # convention as sch["age_years"] in _recency_date.
             arxiv_age = injected.get("arxiv_age_years")
             if arxiv_age is None:
                 arxiv_age = arxiv_id_age_years(arxiv_id)
@@ -488,17 +494,16 @@ def score_one(item: dict, policy: dict, cache, field: str,
             flags.append(ni["flag"])  # an academic ID in no academic database is suspicious
 
     if recency_on:
-        date, source, recency_age = _recency_date(item, sch, gh, hn, repo_url, hn_id)
-        if recency_age is None:
+        if age is None:
             flags.append("date-unknown")
             meta.update({"date": None, "date_source": None,
                          "age_years": None, "recency_points": 0.0})
         else:
-            rp = recency_points(policy, recency_age, field,
+            rp = recency_points(policy, age, field,
                                 int((sch or {}).get("citations") or 0))
             adj += rp
-            meta.update({"date": date, "date_source": source,
-                         "age_years": recency_age, "recency_points": rp})
+            meta.update({"date": date, "date_source": date_source,
+                         "age_years": age, "recency_points": rp})
 
     if engagement_on:
         ep, enotes = engagement_points(policy, gh, hn)
