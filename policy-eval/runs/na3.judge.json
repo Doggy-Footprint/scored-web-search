@@ -1,0 +1,391 @@
+{
+ "id": "na3",
+ "judged_at": "2026-12-01",
+ "question": "What are the practical failure modes of Kubernetes autoscaling?",
+ "mode": "non-academic",
+ "field": "cs",
+ "judged": [
+  {
+   "url": "https://yennj12.js.org/yennj12_blog_V4/posts/kubernetes-autoscaling-complete-guide-part7-troubleshooting-war-stories/",
+   "title": "Kubernetes Autoscaling Complete Guide (Part 7): Production Troubleshooting & War Stories",
+   "rank": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Detailed failure-mechanics timelines (HPA thrash, scheduler, metrics-server) but explicitly composite illustrative scenarios, not real postmortems."
+  },
+  {
+   "url": "https://docs.cloud.google.com/kubernetes-engine/docs/troubleshooting/horizontal-pod-autoscaling?hl=en",
+   "title": "Troubleshoot horizontal Pod autoscaling",
+   "rank": 6,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official GKE troubleshooting doc covering concrete HPA failure causes such as unknown metrics and non-scaling."
+  },
+  {
+   "url": "https://dev.to/muj18/how-a-kubernetes-autoscaling-incident-took-down-our-api-and-how-i-now-debug-it-in-minutes-27m9",
+   "title": "How a Kubernetes autoscaling incident took down our API and how I now debug it in minutes",
+   "rank": 8,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Single real-looking incident (HPA scaling exhausts DB connections) with useful math, but thin and promotes the author's CodeWeave product."
+  },
+  {
+   "url": "https://dev.to/alexandrev/kubernetes-hpa-best-practices-when-cpu-works-why-memory-almost-never-does-319a",
+   "title": "Kubernetes HPA best practices: when CPU works, why memory almost never does",
+   "rank": 9,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Technical analysis of why CPU/memory HPA configurations fail, with mechanics and conditions."
+  },
+  {
+   "url": "https://sia.hackernoon.com/hidden-kubernetes-bad-practices-learned-the-hard-way-during-incidents",
+   "title": "Hidden Kubernetes bad practices learned the hard way during incidents",
+   "rank": 13,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand SRE incident notes on general Kubernetes bad practices; only the ArgoCD/HPA replica-ownership conflict and CPU throttling touch autoscaling."
+  },
+  {
+   "url": "https://gitlab.com/gitlab-com/gl-infra/production/-/issues/6772",
+   "title": "2022-04-06: uncontrolled HPA resizing caused by a GCP incident",
+   "rank": 18,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Public GitLab incident issue on uncontrolled HPA pod growth after a GCP event; real timeline but root cause is external and analysis sections are mostly empty template."
+  },
+  {
+   "url": "https://docs.cloud.google.com/kubernetes-engine/docs/troubleshooting/cluster-autoscaler-scale-down?hl=en",
+   "title": "Cluster autoscaler scale down troubleshooting",
+   "rank": 22,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "GKE docs diagnosing why cluster autoscaler fails to scale down (PDBs, annotations, etc.); primary documentation."
+  },
+  {
+   "url": "https://gitlab.com/gitlab-com/gl-infra/production/-/issues/4940",
+   "title": "2021-06-21: GKE unable to scale due to lack of SSD availability",
+   "rank": 25,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "GitLab production incident timeline where GKE cluster-autoscaler could not add nodes due to SSD stock exhaustion; first-hand."
+  },
+  {
+   "url": "https://docs.cloud.google.com/kubernetes-engine/docs/troubleshooting/cluster-autoscaler-scale-up",
+   "title": "When your Pods in Google Kubernetes Engine (GKE) are stuck in a Pending state",
+   "rank": 26,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "GKE docs on why cluster autoscaler fails to scale up and Pods stay Pending; primary documentation."
+  },
+  {
+   "url": "https://learn.microsoft.com/th-th/troubleshoot/azure/azure-kubernetes/cluster-autoscaler-fails-to-scale",
+   "title": "Cluster autoscaler fails to scale",
+   "rank": 28,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short AKS note on the 'failed to fix node group sizes' autoscaler deadlock; real failure mode but thin."
+  },
+  {
+   "url": "https://status.linode.com/incidents/v5gmz6wzn55y",
+   "title": "Linode Status incident",
+   "rank": 29,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Linode status page for an LKE autoscaling failure with IP ACL enabled; real incident but little detail."
+  },
+  {
+   "url": "https://docs.datahub.berkeley.edu/incidents/2017-04-03-cluster-full-incident.html",
+   "title": "Custom autoscaler does not scale up when it should",
+   "rank": 30,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Berkeley DataHub 2017 incident report of a custom autoscaler stuck and failing to scale up; first-hand postmortem, dated."
+  },
+  {
+   "url": "https://www.cncf.io/blog/2025/11/18/top-5-hard-earned-lessons-from-the-experts-on-managing-kubernetes/",
+   "title": "Top 5 hard-earned lessons from the experts on managing Kubernetes",
+   "rank": 31,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Fairwinds-authored CNCF post of general Kubernetes lessons; only a short section covers autoscaler cost/config pitfalls."
+  },
+  {
+   "url": "https://cybelangel.com/blog/pitfalls-of-horizontal-and-vertical-scaling-in-kubernetes-clusters/",
+   "title": "Pitfalls of Horizontal and Vertical Scaling in Kubernetes Clusters",
+   "rank": 35,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Practitioner write-up of VPA/HPA failure modes (percentile over-provisioning, HPA oscillation from delayed backlog metrics) with mitigations, though without hard data."
+  },
+  {
+   "url": "https://aws.amazon.com/blogs/architecture/how-salesforce-migrated-from-cluster-autoscaler-to-karpenter-across-their-fleet-of-1000-eks-clusters",
+   "title": "How Salesforce migrated from Cluster Autoscaler to Karpenter across their fleet of 1000 EKS clusters",
+   "rank": 36,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "AWS-hosted Salesforce case study of Cluster Autoscaler limits and Karpenter migration pitfalls (PDBs, cordoning, label limits), but favourable to Karpenter/EKS."
+  },
+  {
+   "url": "https://grafana.com/blog/2023/11/09/how-grafana-labs-switched-to-karpenter-to-reduce-costs-and-complexities-in-amazon-eks",
+   "title": "How Grafana Labs switched to Karpenter to reduce costs and complexities in Amazon EKS",
+   "rank": 37,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Grafana Labs first-hand account of Cluster Autoscaler shortcomings on EKS and Karpenter trade-offs."
+  },
+  {
+   "url": "https://status.astronomer.io/incidents/01KWVKCDM7BXXGN6JQHY1D8S4D",
+   "title": "status.astronomer.io incident",
+   "rank": 39,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short vendor status incident about node scaling failing during an AWS EC2 launch-template outage; real incident but thin detail."
+  },
+  {
+   "url": "https://www.repost.aws/knowledge-center/eks-troubleshoot-cluster-scaling-with-karpenter",
+   "title": "EKS troubleshoot cluster scaling with Karpenter",
+   "rank": 40,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "AWS re:Post troubleshooting guide listing concrete Karpenter scaling errors and fixes."
+  },
+  {
+   "url": "https://cast.ai/blog/karpenter-best-practices-10-tips-for-production-clusters/",
+   "title": "Karpenter best practices: 10 tips for production clusters",
+   "rank": 41,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Vendor blog of Karpenter best practices that cites some failures (consolidation disruption, missing SQS handling) but is a config guide, not a failure analysis."
+  },
+  {
+   "url": "https://oneuptime.com/blog/post/2026-02-09-hpa-stabilization-window-prevent-thrashing/markdown",
+   "title": "How to Use HPA stabilizationWindowSeconds to Prevent Scaling Thrashing",
+   "rank": 42,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Explains HPA thrashing and the stabilization-window fix with config examples, but is generic how-to from an observability vendor with no real incident."
+  },
+  {
+   "url": "https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale",
+   "title": "Horizontal Pod Autoscaling",
+   "rank": 44,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Primary HPA documentation covering algorithm, flapping and stabilization, and metric caveats that explain autoscaler failure modes."
+  },
+  {
+   "url": "https://www.tinybird.co/blog-posts/scaling-with-keda-and-tinybird",
+   "title": "scaling with keda and tinybird",
+   "rank": 46,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Company blog on building KEDA autoscaling on Kafka lag, noting why CPU scaling and multi-hop metric delays fail, but largely a product showcase."
+  },
+  {
+   "url": "https://wso2.com/choreo/resources/kubernetes-autoscaling-in-the-real-world/",
+   "title": "Kubernetes autoscaling in the real world",
+   "rank": 47,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Single experiment where CPU-based HPA scaled out too early near CPU limits versus KEDA-HTTP; one failure mode, thin, ends with a Choreo pitch."
+  },
+  {
+   "url": "https://azureossd.github.io/2024/08/23/Troubleshooting-general-KEDA-scaling-scenarios",
+   "title": "Troubleshooting general KEDA scaling scenarios",
+   "rank": 49,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Azure Container Apps support-engineer troubleshooting guide for KEDA scalers not scaling; practical but platform-specific and general guidance."
+  },
+  {
+   "url": "https://keda.sh/docs/2.7/troubleshooting/",
+   "title": "Troubleshooting Click here for latest",
+   "rank": 50,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Outdated (v2.7) KEDA troubleshooting doc with a few concrete failure cases such as Istio sidecar breaking the metrics API service."
+  },
+  {
+   "url": "https://cloud.google.com/blog/products/containers-kubernetes/gke-adds-native-scale-to-zero-capabilities/",
+   "title": "GKE adds native scale to zero capabilities",
+   "rank": 51,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Vendor product announcement for GKE scale-to-zero that favours its own feature over KEDA; covers config and cold-start but not failure modes."
+  },
+  {
+   "url": "https://kubernetes.io/blog/2026/09/02/kubernetes-v1-37-hpa-scale-to-zero-beta/",
+   "title": "Kubernetes v1.37: Scale Workloads to Zero with HorizontalPodAutoscaler",
+   "rank": 52,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Primary project documentation on HPA scale-to-zero, naming concrete pitfalls (cold start, no request buffering, metric unavailability, paused-vs-zero ambiguity, version skew)."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://dzone.com/articles/kubernetes-autoscaling-what-breaks-under",
+   "reason": "Cloudflare block; WebFetch 403"
+  },
+  {
+   "url": "https://dev.to/johalputt/production-outage-how-a-kubernetes-136-hpa-misconfiguration-took-down-our-2026-saas-1n00",
+   "reason": "404 page not found"
+  },
+  {
+   "url": "https://thenewstack.io/why-kubernetes-autoscalers-fight/",
+   "reason": "Cloudflare challenge; WebFetch 403"
+  },
+  {
+   "url": "https://dev.to/johalputt/retrospective-how-we-survived-a-kubernetes-136-hpa-outage-on-eks-with-keda-and-prometheus-mcl",
+   "reason": "404 page not found"
+  },
+  {
+   "url": "https://dzone.com/articles/the-hidden-latency-of-autoscaling",
+   "reason": "Cloudflare block; WebFetch 403"
+  },
+  {
+   "url": "https://dev.to/zop_8abedcc7e12/karpenter-keda-31k-saved-3-foot-guns-found-7kf",
+   "reason": "404 page not found"
+  },
+  {
+   "url": "https://medium.com/expedia-group-tech/autoscaling-in-kubernetes-why-doesnt-the-horizontal-pod-autoscaler-work-for-me-5f0094694054",
+   "reason": "Blocked (Cloudflare challenge/403 on WebFetch)"
+  },
+  {
+   "url": "https://dev.to/liquid_chickens/kubernetes-ec2-autoscaling-for-fun-and-profit-1mic",
+   "reason": "404 page not found; WebFetch not attempted"
+  },
+  {
+   "url": "https://itnext.io/kubernetes-off-the-beaten-path-production-scenarios-ive-met-in-technical-challenges-95ac39c8d585",
+   "reason": "Blocked (Cloudflare challenge/403 on WebFetch)"
+  },
+  {
+   "url": "https://aws.plainenglish.io/that-time-our-kubernetes-auto-scaling-cost-us-15-000-in-one-weekend-d6ede12d30bd",
+   "reason": "Blocked (Cloudflare challenge/403 on WebFetch)"
+  },
+  {
+   "url": "https://aws.plainenglish.io/when-kubernetes-autoscaling-betrayed-us-what-we-learned-the-hard-way-9e46241f42c0",
+   "reason": "Blocked (Cloudflare challenge/403 on WebFetch)"
+  },
+  {
+   "url": "https://dev.to/johalputt/incident-report-how-a-kubernetes-136-node-oom-and-keda-215-scaling-flaw-caused-our-api-to-crash-2c7n",
+   "reason": "404 page not found; WebFetch not attempted"
+  },
+  {
+   "url": "https://aws.plainenglish.io/kubernetes-autoscaling-almost-bankrupted-us-and-nobody-noticed-for-6-weeks-fed9c52dd3d5",
+   "reason": "Blocked (Cloudflare challenge/403 on WebFetch)"
+  },
+  {
+   "url": "https://dev.to/johalputt/postmortem-how-a-keda-configuration-error-caused-cascading-failures-in-our-event-driven-stack-3gkm",
+   "reason": "404 page not found; WebFetch not attempted"
+  },
+  {
+   "url": "https://dev.to/johalputt/war-story-a-keda-216-autoscaling-bug-caused-our-pods-to-scale-to-1000-unnecessarily-heres-the-4hnm",
+   "reason": "404 page"
+  },
+  {
+   "url": "https://runbooks.gitlab.com/kube/alerts/KubeServiceClusterScaleupsErrorSLOViolation/",
+   "reason": "404 page"
+  },
+  {
+   "url": "https://dev.to/johalputt/postmortem-how-a-karpenter-10-node-provisioning-bug-caused-a-1-hour-outage-5b2k",
+   "reason": "404 page"
+  },
+  {
+   "url": "https://hashnode.com/posts/kubernetes-outage-postmortem-nodes-stuck-in-notready-due-to-cni-failure/6836e5b44a0e542b310b48ad",
+   "reason": "Hashnode stub with only discussion metadata; article body not available via raw or WebFetch"
+  },
+  {
+   "url": "https://research.spec.org/icpe_proceedings/2022/proceedings/p105.pdf",
+   "reason": "PDF not extracted by pagetext or WebFetch"
+  },
+  {
+   "url": "https://dev.to/zop_8abedcc7e12/cluster-autoscaler-vs-keda-which-one-cuts-your-kubernetes-bill-at-scale-349b",
+   "reason": "404 page not found"
+  },
+  {
+   "url": "https://dev.to/zop_8abedcc7e12/when-autoscaling-makes-your-bill-worse-not-better-285j",
+   "reason": "404 page not found"
+  },
+  {
+   "url": "https://dev.to/zop_8abedcc7e12/why-kubernetes-cluster-autoscaler-loses-to-karpenter-after-6-months-in-production-49k0",
+   "reason": "404 page not found"
+  },
+  {
+   "url": "https://grokdatum.github.io/grokdevops-wiki/library/runbooks/kubernetes/hpa-thrashing",
+   "reason": "GitHub Pages 404 via pagetext and WebFetch"
+  },
+  {
+   "url": "https://grokdatum.github.io/grokdevops-wiki/library/case-studies/cross-domain/hpa-flapping-clock-skew-ntp/symptoms",
+   "reason": "GitHub Pages 404"
+  },
+  {
+   "url": "https://blogs.perficient.com/2023/01/06/6-steps-to-successful-autoscaling-on-kubernetes",
+   "reason": "Only blog listing page content, no article text from pagetext or WebFetch"
+  }
+ ]
+}

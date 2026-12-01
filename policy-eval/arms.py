@@ -72,11 +72,14 @@ SCORE_INPUT_RE = re.compile(r"srcscore\.py\b[^;&|\n]*\s(?:--in|-u|--url)[\s=]")
 FULL_OUT_RE = re.compile(r"""--full-out[\s=]+["']?([^\s"';&|]+)""")
 TABLE_COUNTS_RE = re.compile(r"^-- (\d+) sources \| (.+)$", re.M)
 LOOKUPS_RE = re.compile(r"srcscore: (\d+) of (\d+) external lookups could not be reached")
+LOOKUPS_BY_RE = re.compile(r"^srcscore: failed lookups: (.+)$", re.M)
+LOOKUP_ITEM_RE = re.compile(r"(\S+) (\S+) x(\d+)")
 EXIT_RE = re.compile(r"^Exit code (\d+)", re.M)
 JUDGE_LINE_RE = re.compile(r"^\W*(https?://\S+?)\W*\s*\|\s*(USE|SKIP|UNJUDGED)\s*\|\s*(.*?)\s*$", re.M)
 FILE_REPLY_RE = re.compile(r"^\s*`?(/\S+\.json)`?\s+(\d+)\s*$", re.M)
 SUMMARY_RE = re.compile(r"(\d+) sources collected → (\d+) passed → (\d+) judged-out → (\d+) read")
 DEGRADED_RE = re.compile(r"^[\s`*>_-]*Degraded:[\s`*_]*(.*?)[\s`*_]*$", re.M)
+KEYWORDS_RE = re.compile(r"^[\s`*>_-]*Keywords:[\s`*_]*(.*?)[\s`*_]*$", re.M)
 # What main asked a subagent to do, from the instructions SKILL.md has it pass on: the judge rubric's reply format
 # (Step 2.5), the Verify reply format (Step 5).
 JUDGE_PROMPT_RE = re.compile(r"USE\s*/\s*SKIP\s*/\s*UNJUDGED")
@@ -97,8 +100,12 @@ def score_output(text, is_error):
             if n.strip().isdigit():
                 counts[k] = int(n)
     lk = LOOKUPS_RE.search(text)
+    by = LOOKUPS_BY_RE.search(text)
     return {"exit": int(m.group(1)) if m else (1 if is_error else 0), "rows": rows, "counts": counts,
-            "lookups_failed": [int(lk.group(1)), int(lk.group(2))] if lk else None, "chars": len(text)}
+            "lookups_failed": [int(lk.group(1)), int(lk.group(2))] if lk else None,
+            "lookups_failed_by": [{"host": h, "reason": r, "n": int(n)} for h, r, n in LOOKUP_ITEM_RE.findall(by.group(1))]
+                                 if by else [],
+            "chars": len(text)}
 
 
 def url_records(text):
@@ -153,12 +160,25 @@ def agent_return(text):
     return {"kind": "other"}
 
 
+def keyword_rounds(raw):
+    """`Keywords: <round>: q1, q2 / <round>: q3` (SKILL.md Step 6) as [{round, keywords}], in report order. The
+    round label is the agent's own words (`1`, `re-search`, `follow-up`, `trace`), so it is kept as written."""
+    out = []
+    for part in raw.split(" / "):
+        label, sep, kws = part.partition(":")
+        if not sep:
+            label, kws = "", part
+        out.append({"round": label.strip(), "keywords": [q.strip() for q in kws.split(",") if q.strip()]})
+    return out
+
+
 def closing_lines(report):
     """The report's closing summary and `Degraded:` line (SKILL.md Step 6), parsed; None where absent."""
     s = SUMMARY_RE.search(report)
     d = DEGRADED_RE.findall(report)
+    k = KEYWORDS_RE.findall(report)
     out = {"summary": dict(zip(("collected", "passed", "judged_out", "read"), map(int, s.groups()))) if s else None,
-           "degraded": None}
+           "degraded": None, "keyword_rounds": keyword_rounds(k[-1]) if k else None}
     if d:
         raw = d[-1]
         # Per-round items are summed, and the unjudged split is read in any order, as long as the counts are there.
@@ -360,7 +380,9 @@ def cmd_ingest(result_path):
                 if i:
                     print(f"{cid} {arm}: only the first run is analysed", file=sys.stderr)
         jp = RUNS / f"{cid}.judge.json"
-        labelled = {norm(j["url"]) for j in json.loads(jp.read_text())["judged"]} if jp.exists() else set()
+        # A URL the blind judge found unreachable was already tried with both text sources; it stays unmeasured.
+        jd = json.loads(jp.read_text()) if jp.exists() else {}
+        labelled = {norm(j["url"]) for j in jd.get("judged", []) + jd.get("unreachable", [])}
         # A score-table row names a doi.org link by its target; analyze joins the two, so a target whose link
         # the blind judge already labelled needs no label of its own.
         dois = {u: None for u in labelled if is_doi_link(u)}
@@ -603,6 +625,11 @@ def analyze_arm(ev, labels, scores, q):
         "support_without_verdict": len(support), "support_judged": len(judged),
         "peeks": ev.get("peeks", []),
         "degraded": degraded_check(ev, q["mode"]), "closing_summary": (ev.get("closing") or {}).get("summary"),
+        "keyword_rounds": (ev.get("closing") or {}).get("keyword_rounds"),
+        "trace_rounds": sum("trace" in r["round"].lower() for r in (ev.get("closing") or {}).get("keyword_rounds") or []),
+        "lookups_failed_by": dict(sum((Counter({f"{x['host']} {x['reason']}": x["n"]})
+                                       for r in ev.get("score_runs", []) for x in r.get("lookups_failed_by", [])),
+                                      Counter())),
         "score_exits": [r["exit"] for r in ev.get("score_runs", [])],
         "main_context_chars": {"score_tables": sum(r["chars"] for r in ev.get("score_runs", []) if r["role"] == "main"),
                                **{"agent_" + k: sum(r["chars"] for r in rets if r["kind"] == k)

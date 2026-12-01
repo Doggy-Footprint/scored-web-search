@@ -1,0 +1,302 @@
+[
+ {
+  "url": "https://medium.com/nttlabs/rust-async-runtime-comparison-7a79a4477fed",
+  "title": "rust async runtime comparison 7a79a4477fed",
+  "rank": 1
+ },
+ {
+  "url": "https://github.com/ytakano/async_bench",
+  "title": "- Author: Yuuki Takano",
+  "rank": 2
+ },
+ {
+  "url": "https://ithelp.ithome.com.tw/articles/10381523",
+  "title": "ithelp.ithome.com.tw",
+  "rank": 3
+ },
+ {
+  "url": "https://reintech.io/blog/tokio-vs-async-std-vs-smol-rust-async-runtime-comparison-2026",
+  "title": "← All posts",
+  "rank": 4
+ },
+ {
+  "url": "https://lucaberton.com/blog/rust-async-runtimes-tokio-2026",
+  "title": "rust async runtimes tokio 2026",
+  "rank": 5
+ },
+ {
+  "url": "https://github.com/cojuer/go-rust-channel-benchmark",
+  "title": "go rust channel benchmark",
+  "rank": 6
+ },
+ {
+  "url": "https://microsoft.github.io/RustTraining/async-book/ch07-executors-and-runtimes.html",
+  "title": "Keyboard shortcuts",
+  "rank": 7
+ },
+ {
+  "url": "https://gitcode.csdn.net/69afd7550a2f6a37c5964c4e.html",
+  "title": "gitcode.csdn.net",
+  "rank": 8
+ },
+ {
+  "url": "https://gitcode.csdn.net/69afd90454b52172bc603ea3.html",
+  "title": "gitcode.csdn.net",
+  "rank": 9
+ },
+ {
+  "url": "https://www.github.com/jkarneges/rust-async-bench",
+  "title": "rust async bench",
+  "rank": 10
+ },
+ {
+  "url": "https://awesome.ecosyste.ms/projects/github.com%2Fytakano%2Fasync_bench",
+  "title": "github.com%2Fytakano%2Fasync bench",
+  "rank": 11
+ },
+ {
+  "url": "https://dev.to/myroslavmokhammadabd/unveiled-tokio-20-dominates-rust-async-runtimes-in-2026-5ci8",
+  "title": "Unveiled: Tokio 2.0 Dominates Rust Async Runtimes in 2026",
+  "rank": 12
+ },
+ {
+  "url": "https://vorner.github.io/async-bench.html",
+  "title": "Benchmark of different Async approaches in Rust",
+  "rank": 13
+ },
+ {
+  "url": "https://github.com/jebrosen/async-file-benchmark",
+  "title": "async file benchmark",
+  "rank": 14
+ },
+ {
+  "url": "https://dev.to/johalputt/deep-dive-the-internals-of-rust-185-async-runtime-and-tokio-140-for-low-latency-apps-38bi",
+  "title": "DEV Community",
+  "rank": 15
+ },
+ {
+  "url": "https://dev.to/ashish_sharda_a540db2e50e/choosing-your-async-runtime-in-rust-tokio-vs-async-std-2025-edition-12j9",
+  "title": "DEV Community",
+  "rank": 16
+ },
+ {
+  "url": "https://google.github.io/comprehensive-rust/zh-CN/async/runtimes.html",
+  "title": "Keyboard shortcuts",
+  "rank": 17
+ },
+ {
+  "url": "https://github.com/asynchronics/tachyobench",
+  "title": "This is a small benchmarking suite for async",
+  "rank": 18
+ },
+ {
+  "url": "https://zenoh.io/blog/2022-04-14-rust-async-eval/",
+  "title": "2022 04 14 rust async eval",
+  "rank": 19
+ },
+ {
+  "url": "https://fuchsia.googlesource.com/fuchsia/+/661b8fb/third_party/rust_crates/vendor/piper/benches/foo.rs",
+  "title": "fuchsia.googlesource.com",
+  "rank": 20
+ },
+ {
+  "url": "https://docs.rs/criterion2/3.0.0/src/criterion/async_executor.rs.html",
+  "title": "async executor.rs",
+  "rank": 21
+ },
+ {
+  "url": "https://docs.rs/crate/thingbuf/latest/source/mpsc_perf_comparison.md",
+  "title": "# Comparing MPSC Channel Performance",
+  "rank": 22
+ },
+ {
+  "url": "https://github.imc.re/smol-rs/smol/issues/210",
+  "title": "github.imc.re",
+  "rank": 23
+ },
+ {
+  "url": "https://gist.github.com/esemeniuc/2a555c324903410bc3323bb34749e834",
+  "title": "github.com",
+  "rank": 24
+ },
+ {
+  "url": "https://corrode.dev/blog/async/",
+  "title": "Rust Insights",
+  "rank": 25
+ },
+ {
+  "url": "https://gitlab.torproject.org/tpo/core/arti/-/issues/1901",
+  "title": "async-std is discontinued, switch to smol",
+  "rank": 26
+ },
+ {
+  "url": "https://best-of-web.builder.io/library/smol-rs/smol",
+  "title": "Top Related Projects",
+  "rank": 27
+ },
+ {
+  "url": "https://fuchsia.googlesource.com/fuchsia/+/5e9ebe22503f55d5c9c0cf1a17881a4f130d2c22/third_party/rust_crates/vendor/smol",
+  "title": "fuchsia.googlesource.com",
+  "rank": 28
+ },
+ {
+  "url": "https://github.com/byron/smol",
+  "title": "github.com",
+  "rank": 29
+ },
+ {
+  "url": "https://github.com/hwchen/smol",
+  "title": "github.com",
+  "rank": 30
+ },
+ {
+  "url": "https://docs.rs/crate/smol/= 0.1.7",
+  "title": "= 0.1.7",
+  "rank": 31
+ },
+ {
+  "url": "https://github.com/creativcoder/smol",
+  "title": "github.com",
+  "rank": 32
+ },
+ {
+  "url": "https://docs.rs/crate/smol/0.3.3/source/README.md",
+  "title": "docs.rs",
+  "rank": 33
+ },
+ {
+  "url": "https://docs.rs/crate/smol/^0.2.0",
+  "title": "docs.rs",
+  "rank": 34
+ },
+ {
+  "url": "https://gist.github.com/turkerali/442be3433309e2e057921aae629fc8d5",
+  "title": "gist.github.com",
+  "rank": 35
+ },
+ {
+  "url": "https://github.com/Byron/smol",
+  "title": "github.com",
+  "rank": 36
+ },
+ {
+  "url": "https://www.github.com/delta-io/delta-rs/discussions/2359",
+  "title": "Why Tokio over other async runtimes? #2359",
+  "rank": 37
+ },
+ {
+  "url": "https://docs.rs/crate/smol/0.3.0/source/README.md",
+  "title": "smol 0.3.0",
+  "rank": 38
+ },
+ {
+  "url": "https://docs.rs/crate/smol/1.2.5/source/README.md",
+  "title": "smol 1.2.5",
+  "rank": 39
+ },
+ {
+  "url": "https://github.com/smol-rs/smol",
+  "title": "github.com",
+  "rank": 40
+ },
+ {
+  "url": "https://docs.rs/crate/smol/2.0.0/source/README.md",
+  "title": "docs.rs",
+  "rank": 41
+ },
+ {
+  "url": "https://docs.rs/crate/smol/0.3.0/target-redirect/src/smol/lib.rs.html",
+  "title": "docs.rs",
+  "rank": 42
+ },
+ {
+  "url": "https://leapcell.io/blog/navigating-the-asynchronous-landscape-a-deep-dive-into-async-std-and-tokio",
+  "title": "Navigating the Asynchronous Landscape - A Deep Dive into async-std and Tokio",
+  "rank": 43
+ },
+ {
+  "url": "https://users.rust-lang.org/t/getting-tokio-to-match-actix-web-performance/18659",
+  "title": "Getting tokio to match actix-web performance",
+  "rank": 44
+ },
+ {
+  "url": "https://docs.rs/crate/dtact/latest/source/Benchmark Analysis Report.pdf",
+  "title": "Benchmark Analysis Report",
+  "rank": 45
+ },
+ {
+  "url": "https://users.rust-lang.org/t/tokio-is-faster-than-async-std-but-can-i-reduce-overhead/58967",
+  "title": "Tokio is faster than async-std, but can I reduce overhead?",
+  "rank": 46
+ },
+ {
+  "url": "https://medium.com/@AlexanderObregon/async-programming-in-rust-exploring-tokio-and-async-std-97d4b524cef0",
+  "title": "async programming in rust exploring tokio and async std 97d4b524cef0",
+  "rank": 47
+ },
+ {
+  "url": "https://dev.to/speed_engineer/tokio-versus-goroutines-latency-under-adversarial-load-5ll",
+  "title": "DEV Community",
+  "rank": 48
+ },
+ {
+  "url": "https://github.xiaohuzi123231346.workers.dev/ytakano/async_bench",
+  "title": "async bench",
+  "rank": 49
+ },
+ {
+  "url": "https://android.googlesource.com/platform/external/rust/crates/criterion/+/d9e2661bbdf97b23123613e9b13b321162baeb1c/src/async_executor.rs",
+  "title": "async executor",
+  "rank": 50
+ },
+ {
+  "url": "https://docs.rs/criterion2/1.1.0/src/criterion/async_executor.rs.html",
+  "title": "async executor.rs",
+  "rank": 51
+ },
+ {
+  "url": "https://docs.rs/crate/criterion/0.5.1/source/src/async_executor.rs",
+  "title": "criterion 0.5.1",
+  "rank": 52
+ },
+ {
+  "url": "https://docs.rs/crate/criterion/0.6.0/source/src/async_executor.rs",
+  "title": "criterion 0.6.0",
+  "rank": 53
+ },
+ {
+  "url": "https://sources.debian.org/src/rust-async-executor/1.13.3-1/benches/executor.rs",
+  "title": "File: executor.rs",
+  "rank": 54
+ },
+ {
+  "url": "https://docs.rs/criterion/0.3.6/criterion/async_executor/",
+  "title": "Module criterion::async_executor",
+  "rank": 55
+ },
+ {
+  "url": "https://docs.rs/criterion2/0.6.0/criterion2/async_executor",
+  "title": "Module criterion2::async_executor",
+  "rank": 56
+ },
+ {
+  "url": "https://docs.rs/criterion2/3.0.2/criterion/async_executor",
+  "title": "Module async_executor",
+  "rank": 57
+ },
+ {
+  "url": "https://www.fedoraproject.org/wiki/Changes/Deprecate_async-std",
+  "title": "Deprecate the async-std Rust crate",
+  "rank": 58
+ },
+ {
+  "url": "https://github.com/async-rs/async-std/releases",
+  "title": "github.com",
+  "rank": 59
+ },
+ {
+  "url": "https://github.com/async-rs/async-std/pull/1099/files",
+  "title": "github.com",
+  "rank": 60
+ }
+]

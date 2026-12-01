@@ -1,0 +1,559 @@
+{
+ "id": "od2",
+ "judged_at": "2026-12-01",
+ "question": "What are the rate limits and retry semantics of the Anthropic Messages API?",
+ "mode": "official-docs",
+ "field": "ai",
+ "judged": [
+  {
+   "url": "https://docs.anthropic.com/claude/reference/rate-limits",
+   "title": "We have two types of limits:",
+   "rank": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Anthropic rate-limits documentation (English) covering tiers, RPM/ITPM/OTPM, 429 errors and retry-after header guidance."
+  },
+  {
+   "url": "https://docs.anthropic.com/en/api/rate-limits",
+   "title": "Rate limits",
+   "rank": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Anthropic rate-limits documentation (English) covering tiers, RPM/ITPM/OTPM, 429 errors and retry-after header guidance."
+  },
+  {
+   "url": "https://docs.claude.com/en/api/rate-limits",
+   "title": "Rate limits",
+   "rank": 3,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Anthropic rate-limits documentation (English) covering tiers, RPM/ITPM/OTPM, 429 errors and retry-after header guidance."
+  },
+  {
+   "url": "https://docs.anthropic.com/zh-TW/api/rate-limits",
+   "title": "rate limits",
+   "rank": 4,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Anthropic rate-limits documentation (Traditional Chinese) covering tiers, RPM/ITPM/OTPM, 429 errors and retry-after header guidance."
+  },
+  {
+   "url": "https://platform.claude.com/docs/de/api/rate-limits",
+   "title": "rate limits",
+   "rank": 5,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Anthropic rate-limits documentation (German) covering tiers, RPM/ITPM/OTPM, 429 errors and retry-after header guidance."
+  },
+  {
+   "url": "https://platform.claude.com/docs/ja/api/rate-limits",
+   "title": "Claude Platform Docs",
+   "rank": 6,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Anthropic rate-limits documentation (Japanese) covering tiers, RPM/ITPM/OTPM, 429 errors and retry-after header guidance."
+  },
+  {
+   "url": "https://docs.anthropic.com/zh-CN/api/rate-limits",
+   "title": "rate limits",
+   "rank": 7,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Anthropic rate-limits documentation (Simplified Chinese) covering tiers, RPM/ITPM/OTPM, 429 errors and retry-after header guidance."
+  },
+  {
+   "url": "https://platform.claude.com/docs/pt/api/rate-limits",
+   "title": "Claude Platform Docs",
+   "rank": 8,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Anthropic rate-limits documentation (Portuguese) covering tiers, RPM/ITPM/OTPM, 429 errors and retry-after header guidance."
+  },
+  {
+   "url": "https://platform.claude.com/docs/es/api/rate-limits",
+   "title": "rate limits",
+   "rank": 9,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Anthropic rate-limits documentation (Spanish) covering tiers, RPM/ITPM/OTPM, 429 errors and retry-after header guidance."
+  },
+  {
+   "url": "https://platform.claude.com/docs/pt-BR/api/rate-limits",
+   "title": "Claude Platform Docs",
+   "rank": 10,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Anthropic rate-limits documentation (Brazilian Portuguese) covering tiers, RPM/ITPM/OTPM, 429 errors and retry-after header guidance."
+  },
+  {
+   "url": "https://platform.claude.com/docs/zh-CN/api/rate-limits",
+   "title": "rate limits",
+   "rank": 11,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Anthropic rate-limits page (Chinese translation) with 429, retry-after and token-bucket details."
+  },
+  {
+   "url": "https://platform.claude.com/docs/ko/api/rate-limits.md",
+   "title": "rate limits",
+   "rank": 12,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Anthropic rate-limits page (Korean translation) with 429, retry-after and token-bucket details."
+  },
+  {
+   "url": "https://platform.claude.com/docs/it/api/rate-limits",
+   "title": "rate limits",
+   "rank": 13,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Anthropic rate-limits page (Italian translation) with 429, retry-after and token-bucket details."
+  },
+  {
+   "url": "https://platform.claude.com/docs/zh-TW/api/rate-limits",
+   "title": "Was this page helpful?",
+   "rank": 15,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Anthropic rate-limits page (Traditional Chinese translation) with 429, retry-after and token-bucket details."
+  },
+  {
+   "url": "https://platform.claude.com/docs/manage-claude/rate-limits-api",
+   "title": "Claude Platform Docs",
+   "rank": 14,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Admin Rate Limits API docs for reading/setting org limits; related but not the Messages API limits or retry semantics."
+  },
+  {
+   "url": "https://platform.claude.com/docs/en/manage-claude/rate-limits-api",
+   "title": "Claude Platform Docs",
+   "rank": 16,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Admin Rate Limits API docs (English); related but not the Messages API limits or retry semantics."
+  },
+  {
+   "url": "https://platform.claude.com/docs/en/build-with-claude/rate-limits-api",
+   "title": "Claude Platform Docs",
+   "rank": 17,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Admin Rate Limits API docs (alternate path); related but not retry semantics."
+  },
+  {
+   "url": "https://platform.claude.com/docs/en/manage-claude/rate-limits-api.md",
+   "title": "# Rate Limits API",
+   "rank": 18,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Markdown of the Admin Rate Limits API doc; programmatic limit management, only tangential."
+  },
+  {
+   "url": "https://docs.aws.amazon.com/claude-platform/latest/userguide/rate-limits.md",
+   "title": "rate limits",
+   "rank": 19,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short AWS page on Claude Platform on AWS limits, listing headers but deferring to Anthropic's docs."
+  },
+  {
+   "url": "https://dev.to/claudeguide/claude-api-rate-limits-tiers-headers-and-retry-strategies-2026-542d",
+   "title": "DEV Community",
+   "rank": 20,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Third-party tutorial on tiers and backoff using outdated model names and promoting a paid guide; restates official info."
+  },
+  {
+   "url": "https://platform.claude.com/docs/en/api/rate-limits.md",
+   "title": "rate limits",
+   "rank": 22,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Anthropic rate limits page (markdown) with tiers, token bucket, limits and 429 behavior."
+  },
+  {
+   "url": "https://platform.claude.com/docs/en/api/rate-limits",
+   "title": "Rate limits",
+   "rank": 23,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Anthropic rate limits docs, primary source."
+  },
+  {
+   "url": "https://platform.claude.com/docs/api/rate-limits",
+   "title": "Rate limits",
+   "rank": 24,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Anthropic rate limits docs, duplicate path of primary source."
+  },
+  {
+   "url": "https://dev.to/claudeguide/claude-api-rate-limits-tier-1-4-429-recovery-2026-3oae",
+   "title": "DEV Community",
+   "rank": 25,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Third-party guide restating tiers and 429 recovery; some figures unverifiable and second-hand."
+  },
+  {
+   "url": "https://cdn.jsdelivr.net/npm/@intentsolutionsio/anthropic-pack@1.0.3/skills/anth-rate-limits/SKILL.md",
+   "title": "cdn.jsdelivr.net",
+   "rank": 26,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Community skill file with generic backoff advice and tier table that is partly inaccurate."
+  },
+  {
+   "url": "https://cdn.jsdelivr.net/npm/@intentsolutionsio/claude-pack@1.0.3/skills/clade-rate-limits/SKILL.md",
+   "title": "cdn.jsdelivr.net",
+   "rank": 27,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Auto-generated skill with wrong header names (claude-ratelimit) and fake SDK package; misleading."
+  },
+  {
+   "url": "https://platform.claude.com/docs/en/api/errors",
+   "title": "Claude Platform Docs",
+   "rank": 28,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Anthropic API errors docs covering 429/529 and error semantics."
+  },
+  {
+   "url": "https://www.ssdnodes.com/learn/claude-api-rate-limit-headers-explained",
+   "title": "SSD Nodes Learn Hosting plans →",
+   "rank": 29,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Hosting vendor explainer of rate limit headers, mostly accurate restatement of official docs."
+  },
+  {
+   "url": "https://buttondown.com/redpen/archive/http-error-codes-429-529-and-400-what-they-mean/",
+   "title": "HTTP Error Codes 429, 529, and 400 — What They Mean and What to Do",
+   "rank": 30,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Newsletter beginner lesson on 429/529/400 retry decisions; thin and second-hand."
+  },
+  {
+   "url": "https://docs.aws.amazon.com/claude-platform/latest/userguide/rate-limits.html",
+   "title": "View a markdown version of this page",
+   "rank": 31,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "AWS page on Claude Platform rate limits; useful headers info but defers to Anthropic docs for values."
+  },
+  {
+   "url": "https://platform.claude.com/docs/api/errors",
+   "title": "Claude Platform Docs",
+   "rank": 32,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Anthropic API errors documentation with status codes and error types."
+  },
+  {
+   "url": "https://docs.rs/crate/anthropic-async/0.5.2/source/src/retry.rs",
+   "title": "anthropic-async 0.5.2",
+   "rank": 33,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Rust client retry.rs source showing which statuses are retried and backoff defaults; primary code but third-party client."
+  },
+  {
+   "url": "https://dev.to/gabrielanhaia/the-7-anthropic-api-errors-that-mean-different-things-in-production-57ok",
+   "title": "DEV Community",
+   "rank": 34,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand analysis of Anthropic error types and which to retry, citing official docs."
+  },
+  {
+   "url": "https://dev.to/claudeguide/claude-api-error-handling-rate-limits-retries-patterns-4nbc",
+   "title": "Originally published at claudeguide.io/claude-api-error-handling",
+   "rank": 35,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Second-hand restatement of error codes and retry guidance, promotes a paid guide."
+  },
+  {
+   "url": "https://cdn.jsdelivr.net/npm/ncbi-database-skill@1.0.6/skills-main/skills/claude-api/shared/error-codes.md",
+   "title": "# HTTP Error Codes Reference",
+   "rank": 36,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Skill reference file listing error codes and retryability; thin, second-hand."
+  },
+  {
+   "url": "https://dev.to/claudeguide/claude-api-error-handling-production-patterns-with-retry-logic-1i83",
+   "title": "DEV Community",
+   "rank": 37,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Tutorial on retry patterns; restates docs and promotes a $49 cookbook."
+  },
+  {
+   "url": "https://cdn.jsdelivr.net/npm/claude-code-skills@0.5.0/data/skills/claude-api/shared/error-codes.md",
+   "title": "# HTTP Error Codes Reference",
+   "rank": 38,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Duplicate skill reference of HTTP error codes and retryability; thin, second-hand."
+  },
+  {
+   "url": "https://dev.to/claudeguide/claude-api-error-handling-python-typescript-production-ie7",
+   "title": "DEV Community",
+   "rank": 40,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Tutorial restating error types and retry advice, from a vendor guide site."
+  },
+  {
+   "url": "https://tessl.io/registry/tessl/maven-com-anthropic--anthropic-java/2.11.0/files/docs/errors.md",
+   "title": "tessl.io",
+   "rank": 41,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Tessl-hosted copy of Anthropic Java SDK error docs (archived plugin); covers 429 and retry-after but is second-hand, SDK-specific."
+  },
+  {
+   "url": "https://platform.claude.com/docs/zh-TW/api/errors",
+   "title": "Claude Platform Docs",
+   "rank": 43,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Anthropic API errors page (zh-TW) with 429 semantics, retry-after absence on spend caps, x-should-retry; primary documentation."
+  },
+  {
+   "url": "https://docs.anthropic.com/en/api/service-tiers",
+   "title": "We offer three service tiers:",
+   "rank": 44,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Anthropic service tiers page; primary but about Priority Tier capacity, only tangential to rate limits and retries."
+  },
+  {
+   "url": "https://dev.to/hassann/claude-fable-5-rate-limits-explained-3fa8",
+   "title": "DEV Community",
+   "rank": 46,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "DEV Community post on Fable 5 rate limits restating Anthropic headers and SDK retry; accurate but second-hand, and promotes Apidog."
+  },
+  {
+   "url": "https://support.anthropic.com/en/articles/8243635-our-approach-to-api-rate-limits",
+   "title": "8243635 our approach to api rate limits",
+   "rank": 47,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Anthropic help article on rate limit metrics, 429 and retry-after header; short but primary."
+  },
+  {
+   "url": "https://dev.to/claudeguide/claude-api-rate-limits-complete-production-guide-379n",
+   "title": "DEV Community",
+   "rank": 48,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "DEV post restating rate limit tiers with unverifiable figures; ends with a paid cookbook promo."
+  },
+  {
+   "url": "https://fast.io/resources/anthropic-rate-limits/",
+   "title": "AI & Agents",
+   "rank": 49,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Fast.io article explaining RPM/ITPM/OTPM, token bucket and 429 behavior, but second-hand and promotes its own product."
+  },
+  {
+   "url": "https://fast.io/resources/anthropic-rate-limits.md",
+   "title": "# Anthropic Rate Limits: Claude API Tiers, TPM Caps, and Document Processing",
+   "rank": 50,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Markdown variant of the Fast.io article; same second-hand content with product promotion."
+  },
+  {
+   "url": "https://docs.rs/crate/aigw-anthropic/latest/source/src/rate_limit.rs",
+   "title": "aigw-anthropic 0.5.0",
+   "rank": 51,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Third-party Rust source file parsing anthropic-ratelimit-* headers; links to official docs but gives no retry semantics.",
+   "truncated": false
+  },
+  {
+   "url": "https://github.com/anthropics/claude-code/issues/33820",
+   "title": "github.com",
+   "rank": 52,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Claude Code feature request to expose rate-limit headers to hooks; mentions header names but is about the CLI, not the API's limits or retries.",
+   "truncated": false
+  },
+  {
+   "url": "https://dev.to/kevinzy189/claude-status-why-your-claude-api-keeps-returning-529-overloadederror-a-production-debugging-61i",
+   "title": "DEV Community",
+   "rank": 54,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand field notes on 529 vs 429, retry-after and backoff; practical but anecdotal and not authoritative.",
+   "truncated": false
+  },
+  {
+   "url": "https://www.requesty.ai/blog/claude-api-errors",
+   "title": "claude api errors",
+   "rank": 55,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Detailed error-code table, 429 retry-after vs spend-cap behaviour, backoff and streaming-error guidance, though published by an LLM gateway that promotes its own fallback.",
+   "truncated": false
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://www.sitepoint.com/claude-api-429-error-handling-python/",
+   "reason": "pagetext returned Cloudflare 'Just a moment' block page and WebFetch returned HTTP 403"
+  },
+  {
+   "url": "https://deepwiki.com/anthropics/anthropic-sdk-go/3.4-error-handling",
+   "reason": "Vercel checkpoint page; WebFetch returned 429"
+  },
+  {
+   "url": "https://tessl.io/registry/tessl/npm-anthropic-ai--sdk/files/docs/errors.md",
+   "reason": "Tessl page not found (private or missing plugin)"
+  },
+  {
+   "url": "https://www.sitepoint.com/claude-code-rate-limits-explained/",
+   "reason": "pagetext returned only a Cloudflare 'Just a moment' block page"
+  },
+  {
+   "url": "https://medium.com/@reshtei/anthropic-529-overloaded-error-what-it-means-and-how-to-handle-it-in-production-98f476b2e69e",
+   "reason": "pagetext returned a Cloudflare 'Just a moment' block page and WebFetch got HTTP 403."
+  }
+ ]
+}

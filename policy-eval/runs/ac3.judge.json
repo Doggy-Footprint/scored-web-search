@@ -1,0 +1,360 @@
+{
+ "id": "ac3",
+ "judged_at": "2026-12-01",
+ "question": "How reproducible are organoid models of human brain development?",
+ "mode": "academic",
+ "field": "bio",
+ "judged": [
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/6906116",
+   "title": "Summary Paragraph",
+   "rank": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Velasco et al. Nature 2019 full text: scRNA-seq of 21 organoids shows 95% reproducible cell-type composition."
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6906116",
+   "title": "Summary Paragraph",
+   "rank": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Same Velasco et al. full text on PMC with direct data on organoid-to-organoid reproducibility."
+  },
+  {
+   "url": "https://www.nature.com/articles/s41592-018-0255-0.pdf",
+   "title": "s41592 018 0255 0",
+   "rank": 6,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Nature Methods paper (Yoon et al. 2019) abstract showing cortical spheroids are reliable across multiple lines; paywalled preview only."
+  },
+  {
+   "url": "https://www.biorxiv.org/content/10.1101/2023.07.28.550873.full.pdf",
+   "title": "Cross-site reproducibility of human cortical organoids reveals consistent cell type composition and architecture",
+   "rank": 8,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Glass et al. bioRxiv preprint on cross-site reproducibility of cortical organoids across three labs with one iPSC line."
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7167289",
+   "title": "pmc.ncbi.nlm.nih.gov",
+   "rank": 9,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Sivitilli et al. 2020 full text on a pipeline for uniform cerebral organoids with reproducible cell composition."
+  },
+  {
+   "url": "https://dspace.mit.edu/handle/1721.1/125050",
+   "title": "DSpace@MIT",
+   "rank": 10,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "MIT repository record with full abstract of Velasco et al. Nature 2019 reproducibility study; abstract only on the page."
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11297560",
+   "title": "pmc.ncbi.nlm.nih.gov",
+   "rank": 12,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Stem Cell Reports review on rigor and reproducibility in brain organoid research with concrete recommendations."
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10987830/",
+   "title": "pmc.ncbi.nlm.nih.gov",
+   "rank": 14,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Frontiers review of brain organoid protocols and limitations, detailing sources of batch and organoid variability."
+  },
+  {
+   "url": "https://www.doi.org/10.1038/S41586-019-1289-X",
+   "title": "S41586 019 1289 X",
+   "rank": 15,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Velasco et al. Nature study quantifying organoid-to-organoid reproducibility of cortical cell types (abstract visible, paywalled)."
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7559415",
+   "title": "pmc.ncbi.nlm.nih.gov",
+   "rank": 16,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Cell Stem Cell perspective on organoid fidelity, line dependence and variability, benchmarking against primary tissue."
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11538552",
+   "title": "pmc.ncbi.nlm.nih.gov",
+   "rank": 20,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Original research on uniform cerebral organoids with quantified size CVs and yield, though single iPSC line."
+  },
+  {
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12488937/",
+   "title": "Deciphering brain organoid heterogeneity by identifying key quality determinants",
+   "rank": 29,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "PMC research article on brain organoid heterogeneity and quality determinants, directly addressing variability/reproducibility."
+  },
+  {
+   "url": "https://www.waisman.wisc.edu/2024/06/11/organoids-are-becoming-more-popular-in-research-consistency-in-their-use-is-needed-for-more-accurate-results/",
+   "title": "Organoids are becoming more popular in research, consistency in their use is needed for more accurate results",
+   "rank": 30,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "University press-style feature on the need for standardization and consistent reporting in brain organoid research; second-hand but on topic."
+  },
+  {
+   "url": "https://www.med.upenn.edu/songlab/assets/user-content/documents/pasca-et-al-nature-2024.pdf",
+   "title": "pasca et al nature 2024",
+   "rank": 31,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Nature Perspective by leading organoid labs giving a framework to increase reproducibility of neural organoids; directly on topic."
+  },
+  {
+   "url": "https://hsrc.himmelfarb.gwu.edu/gwhpubs/5656",
+   "title": "Cross-site reproducibility of human cortical organoids reveals consistent cell type composition and architecture",
+   "rank": 32,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Repository record for the multi-site cross-site reproducibility study of human cortical organoids; primary evidence, though only abstract page."
+  },
+  {
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6994963/",
+   "title": "Addressing variability in iPSC-derived models of human disease: guidelines to promote reproducibility",
+   "rank": 33,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Review on iPSC model variability and reproducibility guidelines; relevant sources of variation but barely covers brain organoids."
+  },
+  {
+   "url": "https://cdn.elifesciences.org/preprints/98340/elife-preprint-98340-v1.pdf",
+   "title": "elife preprint 98340 v1",
+   "rank": 34,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Reviewed preprint presenting an adherent cortical organoid method claiming robust reproducibility; primary data relevant to organoid reproducibility, though a methods paper."
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12296421/",
+   "title": "pmc.ncbi.nlm.nih.gov",
+   "rank": 35,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "General review of cerebral organoids; touches on variability but broad and second-hand."
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11267621/",
+   "title": "pmc.ncbi.nlm.nih.gov",
+   "rank": 36,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Review of limitations of brain organoids including variability and reproducibility issues; substantive and on topic."
+  },
+  {
+   "url": "https://escholarship.org/content/qt2201d44b/qt2201d44b.pdf",
+   "title": "escholarship.org",
+   "rank": 37,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Neonatology-focused review of cerebral organoids noting limitations; only tangentially about reproducibility."
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10420018/",
+   "title": "pmc.ncbi.nlm.nih.gov",
+   "rank": 38,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Review of brain organoid applications and challenges; mentions variability but broad overview."
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10842775",
+   "title": "pmc.ncbi.nlm.nih.gov",
+   "rank": 39,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Broad review of brain organoids for disease modeling and therapeutics; reproducibility only a side topic."
+  },
+  {
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6411764/",
+   "title": "Experimental and Computational Methods for the Study of Cerebral Organoids: A Review",
+   "rank": 40,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Review of experimental and computational methods for cerebral organoids including variability and standardization issues; substantive."
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10105545",
+   "title": "pmc.ncbi.nlm.nih.gov",
+   "rank": 41,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Systematic review of 302 brain-organoid protocols noting protocol variation and Matrigel batch variability; on topic but a beginner's methods guide, only tangential on reproducibility."
+  },
+  {
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11637388/",
+   "title": "Meta-analysis of single-cell RNA sequencing co-expression in human neural organoids reveals their high variability in recapitulating primary tissue",
+   "rank": 47,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "truncated": true,
+   "reason": "Primary meta-analysis of 173 organoid scRNA-seq datasets quantifying high variability in fidelity to primary tissue, directly relevant data."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10402155",
+   "reason": "reCAPTCHA page; WebFetch also got the captcha"
+  },
+  {
+   "url": "https://ui.adsabs.harvard.edu/abs/2019Natur.570..523V",
+   "reason": "empty text from both pagetext and WebFetch"
+  },
+  {
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10402155/",
+   "reason": "captcha, redirected to the same blocked PMC page"
+  },
+  {
+   "url": "https://www.biorxiv.org/content/10.1101/2025.03.05.641438.full.pdf",
+   "reason": "Cloudflare 1015 and HTTP 429 or size limit on WebFetch"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12340003",
+   "reason": "reCAPTCHA block from raw and WebFetch"
+  },
+  {
+   "url": "https://www.waisman.wisc.edu/?p=34268",
+   "reason": "HTTP 404"
+  },
+  {
+   "url": "https://media.nature.com/original/magazine-assets/d41586-025-01468-3/d41586-025-01468-3.pdf",
+   "reason": "PDF not extractable by either method"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/37082206",
+   "reason": "reCAPTCHA block from raw and WebFetch"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11380594/figure/F5",
+   "reason": "reCAPTCHA block from raw and WebFetch"
+  },
+  {
+   "url": "https://www.frontiersin.org/journals/cellular-neuroscience/articles/10.3389/fncel.2023.1114420/pdf",
+   "reason": "PDF not extracted and WebFetch returned only metadata"
+  },
+  {
+   "url": "https://www.frontiersin.org/articles/10.3389/fncel.2023.1114420/pdf",
+   "reason": "PDF not extracted and WebFetch returned only metadata"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6906116/figure/F9",
+   "reason": "reCAPTCHA block page"
+  },
+  {
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11884933",
+   "reason": "Scanned patent PDF, no extractable text"
+  },
+  {
+   "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41586-019-1289-x/MediaObjects/41586_2019_1289_MOESM1_ESM.pdf",
+   "reason": "PDF not extracted, WebFetch unreadable"
+  },
+  {
+   "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs44319-025-00619-x/MediaObjects/44319_2025_619_MOESM1_ESM.pdf",
+   "reason": "PDF not extracted, WebFetch unreadable"
+  },
+  {
+   "url": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41586-019-1289-x/MediaObjects/41586_2019_1289_MOESM2_ESM.pdf",
+   "reason": "PDF not extracted, WebFetch unreadable"
+  },
+  {
+   "url": "https://air.unimi.it/retrieve/3fb28e93-456f-4a58-b1bf-41531011d779/unpaywall-bitstream-1619068616.pdf",
+   "reason": "Cloudflare block / HTTP 403"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/9576133",
+   "reason": "reCAPTCHA block page via pagetext and webfetch"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7043376",
+   "reason": "reCAPTCHA block page via pagetext and webfetch"
+  },
+  {
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32049002/",
+   "reason": "cookie wall via pagetext and webfetch"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6677388",
+   "reason": "reCAPTCHA block page via pagetext and webfetch"
+  },
+  {
+   "url": "https://doaj.org/article/5503410fcf7c4ee49349961dce7adcaf",
+   "reason": "Cloudflare challenge via pagetext, 403 via webfetch"
+  }
+ ]
+}

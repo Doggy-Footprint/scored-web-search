@@ -7,7 +7,7 @@ A. policy-eval/pricing.py     -- list-price USD for an API `usage` dict, aliases
 B. policy-eval/arms.py        -- URL normalisation, WebSearch parsing, trace extraction,
                                  session-transcript cost, exposure levels, cost breakdown,
                                  ingest and per-arm analysis.
-C. policy-eval/make_cases.py  -- the 20-question pilot and the generated case.yaml.
+C. policy-eval/make_cases.py  -- the 20-question pilot, the 33 cases (pilot + od9 + 12 na/co) and case.yaml.
 D. policy-eval/contrast.py    -- prefers runs/<id>.urls.json over runs/<id>.urls.txt.
 
 Nothing is written into the repo: arms.RUNS is monkeypatched to a temp dir, make_cases.py and contrast.py run from temp mirrors. No test needs the network: the only
@@ -760,6 +760,7 @@ class TestAnalyzeArm(WithFixture):
 MAKE_CASES = os.path.join(POLICY_EVAL, "make_cases.py")
 QUESTIONS = os.path.join(POLICY_EVAL, "questions.json")
 PILOT_ORDINALS = (1, 2, 3, 6)
+EXTRA_IDS = ["od9"] + ["%s%d" % (m, n) for m in ("na", "co") for n in (4, 5, 7, 8, 9, 10)]
 
 
 class TestPilotQuestions(unittest.TestCase):
@@ -793,9 +794,11 @@ class TestPilotQuestions(unittest.TestCase):
         proc = subprocess.run([sys.executable, MAKE_CASES, "--list"], capture_output=True, text=True)
         self.assertEqual(proc.returncode, 0, proc.stderr)
         items = json.loads(proc.stdout)
-        # the 20 pilot questions plus od9 (make_cases.EXTRA_IDS)
-        self.assertEqual(len(items), 21)
-        self.assertEqual(items[-1]["id"], "od9")
+        # the 20 pilot questions first, then od9 and the 12 out-of-sample na/co questions
+        ids = [it["id"] for it in items]
+        self.assertEqual(len(ids), 33)
+        self.assertEqual(sorted(ids[:20]), sorted(q["id"] for q in self.qs))
+        self.assertEqual(sorted(ids[20:]), sorted(EXTRA_IDS))
         for it in items:
             with self.subTest(id=it.get("id")):
                 self.assertEqual(sorted(it), ["expansion", "field", "id", "mode", "q"])
@@ -826,9 +829,12 @@ class TestCaseYaml(unittest.TestCase):
         with open(os.path.join(self.arms_dir, cid, "case.yaml")) as fh:
             return fh.read()
 
-    def test_twenty_case_dirs(self):
+    def test_case_dirs(self):
         self.assertEqual(self.proc.returncode, 0, self.proc.stderr)
-        self.assertEqual(len(os.listdir(self.arms_dir)), 21)
+        with open(QUESTIONS) as fh:
+            modes = json.load(fh)["modes"]
+        pilot = [b["questions"][n - 1]["id"] for b in modes.values() for n in PILOT_ORDINALS]
+        self.assertEqual(sorted(os.listdir(self.arms_dir)), sorted(pilot + EXTRA_IDS))
 
     def test_header_fields(self):
         for cid in os.listdir(self.arms_dir):

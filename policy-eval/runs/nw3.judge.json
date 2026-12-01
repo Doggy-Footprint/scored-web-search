@@ -1,0 +1,520 @@
+{
+ "id": "nw3",
+ "judged_at": "2026-12-01",
+ "question": "How have semiconductor export restrictions changed in the past year?",
+ "mode": "news",
+ "field": "news",
+ "judged": [
+  {
+   "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/11/commerce-advanced-semiconductor-export-controls.html",
+   "title": "commerce advanced semiconductor export controls",
+   "rank": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Law-firm summary of the Nov 2026 BIS remote-access interim final rule with concrete provisions."
+  },
+  {
+   "url": "https://www.morganlewis.com/de/pubs/2026/01/bis-revises-export-review-policy-for-advanced-ai-chips-destined-for-china-and-macau",
+   "title": "bis revises export review policy for advanced ai chips destined for china and macau",
+   "rank": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Detailed law-firm analysis of the Jan 2026 BIS rule shifting China chip licensing to case-by-case with conditions."
+  },
+  {
+   "url": "https://www.gibsondunn.com/trump-administration-new-tariffs-on-and-export-licensing-requirements-for-advanced-semiconductors-create-challenging-new-cross-currents-new-opportunities-for-us-manufacturers/",
+   "title": "trump administration new tariffs on and export licensing requirements for advanced semiconductors create challenging new cross currents new opportunities for us manufacturers",
+   "rank": 3,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Gibson Dunn alert analysing the Jan 2026 export rule, Section 232 tariff and Taiwan deal together."
+  },
+  {
+   "url": "https://www.gibsondunn.com/wp-content/uploads/2026/01/trump-administration-new-tariffs-on-and-export-licensing-requirements-for-advanced-semiconductors-create-challenging-new-cross-currents-new-opportunities-for-us-manufacturers.pdf",
+   "title": "trump administration new tariffs on and export licensing requirements for advanced semiconductors (PDF)",
+   "rank": 5,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "PDF copy of the Gibson Dunn January 2026 alert with substantive analysis of export and tariff changes."
+  },
+  {
+   "url": "https://www.gtlaw.com/de/insights/2026/11/bis-interim-final-rule-targets-remote-access-to-advanced-semiconductors-rescinds-ai-diffusion-rule",
+   "title": "bis interim final rule targets remote access to advanced semiconductors rescinds ai diffusion rule",
+   "rank": 6,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Detailed analysis of the Nov 2026 BIS rule: five-country licences, data center controls, AI Diffusion rescission."
+  },
+  {
+   "url": "https://www.gibsondunn.com/bis-expands-advanced-computing-controls-to-address-data-center-remote-access-and-third-country-diversion/",
+   "title": "BIS Expands Advanced Computing Controls to Address Data Center Remote Access and Third Country Diversion",
+   "rank": 7,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "In-depth Gibson Dunn alert on the Nov 2026 BIS remote-access rule and its implications."
+  },
+  {
+   "url": "https://www.morganlewis.com/ru/pubs/2026/01/bis-revises-export-review-policy-for-advanced-ai-chips-destined-for-china-and-macau",
+   "title": "bis revises export review policy for advanced ai chips destined for china and macau",
+   "rank": 9,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Duplicate-language version of the Morgan Lewis Jan 2026 analysis of the China chip licensing change."
+  },
+  {
+   "url": "https://pillsburylaw.com/en/news-and-insights/trump-advanced-ai-semiconductors-actions.html",
+   "title": "trump advanced ai semiconductors actions",
+   "rank": 12,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Law-firm alert detailing the BIS case-by-case rule and Section 232 tariffs, directly on how chip export policy changed."
+  },
+  {
+   "url": "https://www.mayerbrown.com/insights/publications/2026/01/administration-policies-on-advanced-ai-chips-codified",
+   "title": "January 16, 2026",
+   "rank": 13,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Mayer Brown alert on the Jan 2026 BIS rule, tariff proclamation, and congressional/China responses with specifics."
+  },
+  {
+   "url": "https://bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china",
+   "title": "An official website of the United States government",
+   "rank": 14,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Primary BIS press release announcing the Jan 2026 rule shifting H200-class chip licensing to case-by-case."
+  },
+  {
+   "url": "https://www.jdsupra.com/legalnews/trump-administration-takes-several-7320644/",
+   "title": "trump administration takes several",
+   "rank": 15,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "JDSupra republication of the Pillsbury alert on BIS rule and Section 232 actions; substantive and on topic.",
+   "truncated": true
+  },
+  {
+   "url": "https://www.morganlewis.com/pubs/2026/01/bis-revises-export-review-policy-for-advanced-ai-chips-destined-for-china-and-macau",
+   "title": "bis revises export review policy for advanced ai chips destined for china and macau",
+   "rank": 17,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Morgan Lewis LawFlash with detailed thresholds, certifications and limits of the BIS rule."
+  },
+  {
+   "url": "https://www.morganlewis.com/fr/pubs/2026/01/bis-revises-export-review-policy-for-advanced-ai-chips-destined-for-china-and-macau",
+   "title": "bis revises export review policy for advanced ai chips destined for china and macau",
+   "rank": 18,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "French-path copy of the same English Morgan Lewis LawFlash on the BIS rule; substantive."
+  },
+  {
+   "url": "https://cyberscoop.com/?p=91572",
+   "title": "cyberscoop.com",
+   "rank": 19,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "CyberScoop news on an earlier (Jan 2025) interim rule on AI chip exports to data centers; on topic but older and outside the past-year focus."
+  },
+  {
+   "url": "https://www.cov.com/news-and-insights/insights/2026/01/us-commerce-department-revises-license-review-policy-for-exports-of-certain-advanced-computing-commodities-to-china-and-macau",
+   "title": "us commerce department revises license review policy for exports of certain advanced computing commodities to china and macau",
+   "rank": 21,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Law-firm alert detailing the Jan 2026 BIS rule shifting H200/MI325X China licensing to case-by-case plus tariff; substantive and recent, though firm markets services."
+  },
+  {
+   "url": "https://fortune.com/asia/2025/01/13/biden-more-ai-chip-export-restrictions-china-access-third-countries",
+   "title": "biden more ai chip export restrictions china access third countries",
+   "rank": 22,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "AFP wire on the January 2025 Biden AI chip rule; accurate but short, second-hand, and over a year old."
+  },
+  {
+   "url": "https://techlicious.com/blog/trump-blocks-china-backdoor-access-us-ai-chips",
+   "title": "Tech Made Simple",
+   "rank": 23,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Report on the November 2026 BIS interim final rule requiring licenses for chips to five countries and remote-access data centers; recent and specific, though a consumer-tech outlet."
+  },
+  {
+   "url": "https://www.strtrade.com/trade-news-resources/str-trade-report/january/bis-eases-rules-on-exports-of-chips-to-china",
+   "title": "bis eases rules on exports of chips to china",
+   "rank": 24,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Trade-law summary of the January 2026 BIS rule easing H200-class chip exports to China with its conditions; on topic and specific."
+  },
+  {
+   "url": "https://www.bis.gov/press-release/commerce-strengthens-restrictions-advanced-computing-semiconductors-semiconductor-manufacturing-equipment?ftag=MSFd61514f",
+   "title": "Commerce strengthens restrictions on advanced computing semiconductors and semiconductor manufacturing equipment",
+   "rank": 25,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official BIS press release from October 2023; primary but outside the past year."
+  },
+  {
+   "url": "https://www.bis.gov/node/20219",
+   "title": "An official website of the United States government",
+   "rank": 27,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Same October 2023 BIS press release; primary but outdated for the past-year question."
+  },
+  {
+   "url": "https://www.bis.gov/press-release/commerce-strengthens-restrictions-advanced-computing-semiconductors-semiconductor-manufacturing-equipment",
+   "title": "Commerce strengthens restrictions on advanced computing semiconductors and semiconductor manufacturing equipment",
+   "rank": 28,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Same October 2023 BIS press release; primary but outdated for the past-year question."
+  },
+  {
+   "url": "https://www.bis.gov/media/1332",
+   "title": "www.bis.gov",
+   "rank": 29,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "BIS PDF of the October 2023 press release; primary but outdated."
+  },
+  {
+   "url": "https://www.bis.gov/press-release/commerce-releases-clarifications-export-control-rules-restrict-prcs-access-advanced-computing",
+   "title": "Commerce releases clarifications on export control rules restricting PRC access to advanced computing",
+   "rank": 31,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "BIS April 2024 press release clarifying 2023 chip/SME rules; primary but older than the past-year window."
+  },
+  {
+   "url": "https://www.bis.gov/press-release/commerce-strengthens-restrictions-advanced-computing-semiconductors-enhance-foundry-due-diligence-prevent",
+   "title": "Commerce strengthens restrictions on advanced computing semiconductors to enhance foundry due diligence",
+   "rank": 32,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "BIS January 2025 release on foundry due-diligence rule; primary but about two years old relative to the question."
+  },
+  {
+   "url": "https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples",
+   "title": "Commerce implements new export controls on advanced computing and semiconductor manufacturing items to the PRC",
+   "rank": 34,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "BIS October 2022 press release on the original China chip controls; primary but outdated background."
+  },
+  {
+   "url": "https://www.bis.gov/press-release/bis-updated-public-information-page-export-controls-imposed-advanced-computing-semiconductor",
+   "title": "BIS updated public information page export controls imposed advanced computing semiconductor",
+   "rank": 35,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "BIS 2022 information page linking rule texts and FAQs on the 2022/2023 controls; useful background but dated."
+  },
+  {
+   "url": "https://public-inspection.federalregister.gov/2026-00789.pdf",
+   "title": "public-inspection.federalregister.gov 2026-00789",
+   "rank": 37,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Federal Register final rule (Jan 2026) moving H200-class chip exports to China from presumption of denial to case-by-case review; primary and recent."
+  },
+  {
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-16/html/2025-00711.htm",
+   "title": "[Federal Register Volume 90, Number 10 (Thursday, January 16, 2025)]",
+   "rank": 39,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Full Federal Register text of the January 2025 foundry due-diligence rule; primary but over a year old."
+  },
+  {
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-15/html/2025-00636.htm",
+   "title": "[Federal Register Volume 90, Number 9 (Wednesday, January 15, 2025)]",
+   "rank": 40,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Full Federal Register text of the January 2025 AI Diffusion interim rule; primary but dated and a long document."
+  },
+  {
+   "url": "https://www.hklaw.com/en/insights/publications/2024/12/us-strengthens-export-controls-on-advanced-computing-items",
+   "title": "December 17, 2024",
+   "rank": 41,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Law-firm summary of the Dec 2024 BIS rules (entity list, HBM, SME FDP) with detail, but about two years old for a past-year question."
+  },
+  {
+   "url": "https://www.sidley.com/en/insights/newsupdates/2023/10/new-export-controls-on-advanced-computing-and-semiconductor-manufacturing",
+   "title": "new export controls on advanced computing and semiconductor manufacturing",
+   "rank": 42,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Law-firm summary of the Oct 2023 BIS rules; substantive but outdated relative to the past year."
+  },
+  {
+   "url": "https://www.nbcnews.com/tech/tech-news/nvidia-will-resume-h20-ai-chip-sales-china-soon-rcna218808",
+   "title": "nvidia will resume h20 ai chip sales china soon",
+   "rank": 45,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "CNBC-syndicated news brief on Nvidia resuming H20 sales (July 2025); on topic but a single-episode, second-hand report."
+  },
+  {
+   "url": "https://www.ctvnews.ca/business/article/nvidias-ceo-says-it-has-us-approval-to-sell-its-h20-ai-computer-chips-in-china/",
+   "title": "nvidias ceo says it has us approval to sell its h20 ai computer chips in china",
+   "rank": 46,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "AP wire story on Nvidia H20 China approval (July 2025); narrow single-event news."
+  },
+  {
+   "url": "https://www.techpowerup.com/338937/nvidia-officially-resumes-h20-gpu-shipments-to-china",
+   "title": "Nvidia officially resumes H20 GPU shipments to China",
+   "rank": 47,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Tech-blog rewrite of Nvidia's H20 resumption announcement; thin and second-hand."
+  },
+  {
+   "url": "https://www.cbsnews.com/sanfrancisco/news/nvidia-says-it-has-trump-administration-green-light-to-sell-its-advanced-h20-computer-chips-used-for-ai-to-china",
+   "title": "Watch CBS News",
+   "rank": 48,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "CBS report on the H20 approval reversal (July 2025); single-event news, not a broad overview."
+  },
+  {
+   "url": "https://www.thedailystar.net/business/global-economy/news/us-licenses-nvidia-export-chips-china-3959251",
+   "title": "US licenses Nvidia to export chips to China",
+   "rank": 49,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Reuters-sourced report on H20 licences being issued; narrow single-event news."
+  },
+  {
+   "url": "https://www.techcrunch.com/2025/04/15/nvidia-h20-chip-exports-hit-with-license-requirement-by-us-government",
+   "title": "NVIDIA CEO Jensen Huang",
+   "rank": 50,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "TechCrunch report on the April 2025 H20 licence requirement; on topic but narrow single-event news."
+  },
+  {
+   "url": "https://techcrunch.com/2025/04/15/us-government-imposes-license-requirement-on-nvidia-h20-exports",
+   "title": "NVIDIA CEO Jensen Huang",
+   "rank": 51,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "TechCrunch report on the April 2025 H20 license requirement, with reasons and the $5.5B charge."
+  },
+  {
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-to-resume-h20-sales-in-china-says-u-s-government-has-promised-to-grant-licenses-deliveries-to-start-soon",
+   "title": "Nvidia to resume H20 sales in China",
+   "rank": 52,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Tom's Hardware on the July 2025 H20 resumption, with context and the caveat that it is not a blanket lifting."
+  },
+  {
+   "url": "https://www.aol.com/news/us-licenses-nvidia-export-chips-221538834.html",
+   "title": "US licenses Nvidia to export chips to China, official says",
+   "rank": 53,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Reuters via AOL: Commerce began issuing H20 licenses in August 2025, after the April ban was reversed."
+  },
+  {
+   "url": "https://heise.de/-10515896",
+   "title": "USA grants first licenses for export of Nvidia GPUs to China",
+   "rank": 54,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "heise report on the first BIS H20 licenses, citing the FT, with the July agreement as background."
+  },
+  {
+   "url": "https://www.aljazeera.com/economy/2025/7/15/nvidias-ceo-says-it-gained-us-approval-to-sell-h20-ai-chips-to-china",
+   "title": "Nvidia's CEO says it gained US approval to sell H20 AI chips to China",
+   "rank": 55,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "AP via Al Jazeera on the July 2025 H20 approval, with the April restriction and Biden-era framework as context."
+  },
+  {
+   "url": "https://dc.fortune.com/2025/07/15/nvidia-jensen-huang-trump-approve-ai-chip-sales-china",
+   "title": "nvidia jensen huang trump approve ai chip sales china",
+   "rank": 56,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "AP via Fortune on the H20 approval and the $5.5B carve-out; same facts as other wire copies."
+  },
+  {
+   "url": "https://www.techradar.com/pro/china-regains-access-to-nvidia-chips-after-us-lifts-restrictions",
+   "title": "China regains access to Nvidia chips after US lifts restrictions",
+   "rank": 58,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "TechRadar summary of the H20 resumption with some revenue estimates; thinner than the wire reports and cluttered with boilerplate."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://www.semi.org/system/files/2026-06/ESDA%20Export%20Webinar%202026%20Slides.pdf",
+   "reason": "pagetext gave bot-check/block page or no text; WebFetch returned HTTP 403"
+  },
+  {
+   "url": "https://www.weforum.org/stories/emerging-technologies/us-policy-chip-sales-china-semiconductor-global-tech/",
+   "reason": "pagetext gave bot-check/block page or no text; WebFetch returned HTTP 403"
+  },
+  {
+   "url": "https://www.wsgr.com/en/insights/a-mixed-bag-of-chips-significant-new-import-and-export-changes-for-advanced-semiconductors.html",
+   "reason": "pagetext gave bot-check/block page or no text; WebFetch returned HTTP 403"
+  },
+  {
+   "url": "https://www.willkie.com/publications/2026/01/bis-paves-the-way-for-chip-exports-to-china-while-privileging-domestic-investment",
+   "reason": "PDF not extracted by pagetext; WebFetch returned raw PDF binary."
+  },
+  {
+   "url": "https://weforum.org/stories/2025/08/us-policy-chip-sales-china-semiconductor-global-tech",
+   "reason": "Access Denied (403) on raw fetch and WebFetch."
+  },
+  {
+   "url": "https://www.scmp.com/tech/article/3374639/us-tightens-ai-chip-export-curbs-close-chinas-overseas-data-centre-loophole",
+   "reason": "Bot challenge page on raw fetch; WebFetch returned 403."
+  },
+  {
+   "url": "https://www.bis.gov/node/6561",
+   "reason": "BIS page returns 404 Not Found"
+  },
+  {
+   "url": "https://bis.gov/node/7484",
+   "reason": "BIS page returns 404 Not Found"
+  },
+  {
+   "url": "https://www.bis.gov/node/7282",
+   "reason": "BIS page returns 404 Page not found on both fetches."
+  },
+  {
+   "url": "https://www.federalregister.gov/documents/2025/01/16/2025-00711/implementation-of-additional-due-diligence-measures-for-advanced-computing-integrated-circuits",
+   "reason": "Federal Register CAPTCHA/request-access block; WebFetch redirected to unblock page."
+  },
+  {
+   "url": "https://www.federalregister.gov/documents/2022/10/13/2022-21658/implementation-of-additional-export-controls-certain-advanced-computing-and-semiconductor",
+   "reason": "Federal Register CAPTCHA/request-access block; WebFetch redirected to unblock page."
+  },
+  {
+   "url": "https://www.scmp.com/tech/big-tech/article/3321297/us-starts-issuing-licences-nvidia-export-h20-chips-china-official-says",
+   "reason": "Cloudflare challenge on pagetext and HTTP 403 on WebFetch"
+  },
+  {
+   "url": "https://www.hpcwire.com/2025/07/15/nvidia-cleared-to-resume-h20-ai-chip-exports-to-china-amid-bipartisan-criticism/",
+   "reason": "Cloudflare challenge on pagetext and HTTP 403 on WebFetch"
+  },
+  {
+   "url": "https://qz.com/nvidia-china-deal-jensen-huang-trump-h20",
+   "reason": "Cloudflare challenge page; WebFetch returned 403."
+  },
+  {
+   "url": "https://www.daytondailynews.com/nation-world/nvidias-ceo-says-it-has-us-approval-to-sell-its-h20-ai-computer-chips-in-china/PKBHPPHW65AENF5H4GWJAKPLK4/[object%20Object]/[object%20Object]/[object Object]",
+   "reason": "pagetext returned nothing; WebFetch returned 429."
+  },
+  {
+   "url": "https://www.japantimes.co.jp/article/628604",
+   "reason": "Cloudflare challenge page; WebFetch returned 403."
+  }
+ ]
+}

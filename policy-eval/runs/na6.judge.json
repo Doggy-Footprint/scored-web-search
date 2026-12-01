@@ -1,0 +1,571 @@
+{
+ "id": "na6",
+ "judged_at": "2026-12-01",
+ "question": "How do teams keep one slow downstream service from taking down the rest of the system?",
+ "mode": "non-academic",
+ "field": "cs",
+ "expansion_keywords": [
+  {
+   "keyword": "cell-based architecture",
+   "source_url": "https://learn.microsoft.com/azure/architecture/patterns/bulkhead"
+  },
+  {
+   "keyword": "load shedding",
+   "source_url": "https://sre.google/sre-book/addressing-cascading-failures/"
+  },
+  {
+   "keyword": "CoDel",
+   "source_url": "https://sre.google/sre-book/addressing-cascading-failures/"
+  },
+  {
+   "keyword": "retry budget",
+   "source_url": "https://sre.google/sre-book/addressing-cascading-failures/"
+  },
+  {
+   "keyword": "deadline propagation",
+   "source_url": "https://sre.google/sre-book/addressing-cascading-failures/"
+  }
+ ],
+ "judged": [
+  {
+   "url": "https://learn.microsoft.com/en-us/azure/well-architected/design-guides/throttling",
+   "title": "learn.microsoft.com",
+   "rank": 1,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Azure Well-Architected guide on throttling to stop overload cascading across shared dependencies; primary vendor documentation."
+  },
+  {
+   "url": "https://ngrok.com/docs/gateway/k8s/guides/how-to/circuit-breaking",
+   "title": "circuit breaking",
+   "rank": 2,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "ngrok docs on configuring circuit breaking; explains the pattern briefly but mostly product configuration."
+  },
+  {
+   "url": "https://help.aliyun.com/en/mse/user-guide/configure-circuit-breaking-rules-1",
+   "title": "configure circuit breaking rules 1",
+   "rank": 4,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Alibaba MSE docs explaining circuit breaker states, slow-call ratio thresholds and recovery for weak downstream dependencies; product-specific but substantive."
+  },
+  {
+   "url": "https://oneuptime.com/blog/post/2026-01-24-cascading-failures-microservices/view",
+   "title": "oneuptime.com",
+   "rank": 5,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Practical guide to cascading failures covering circuit breaker, bulkhead, timeouts and retries with code; vendor blog but substantive."
+  },
+  {
+   "url": "https://developers.redhat.com/index%2Ephp/blog/2018/03/27/istio-circuit-breaker-when-failure-is-an-option",
+   "title": "istio circuit breaker when failure is an option",
+   "rank": 6,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Red Hat Istio circuit breaker article (duplicate URL of rank 8) with demo showing slow service isolation; access blocked raw, read via WebFetch."
+  },
+  {
+   "url": "https://docs.cloud.google.com/architecture/framework/reliability/graceful-degradation.md.txt",
+   "title": "# Design for graceful degradation",
+   "rank": 7,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Google Cloud Well-Architected page on graceful degradation, throttling and dropping excess requests to prevent cascading failure; concise primary documentation."
+  },
+  {
+   "url": "https://developers.redhat.com/blog/2018/03/27/Istio-circuit-breaker-when-failure-is-an-option",
+   "title": "Istio circuit breaker when failure is an option",
+   "rank": 8,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Red Hat Istio circuit breaker article with load-test demo of slow service isolation; dated (2018) but concrete; read via WebFetch."
+  },
+  {
+   "url": "https://slack.engineering/circuit-breakers/",
+   "title": "circuit breakers",
+   "rank": 9,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Slack engineering first-hand account of circuit breakers preventing cascading failures between internal services."
+  },
+  {
+   "url": "https://oneuptime.com/blog/post/2026-01-24-cascading-failures-microservices/markdown",
+   "title": "# How to Fix 'Cascading Failures' in Microservices",
+   "rank": 10,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Markdown version of the OneUptime cascading failures guide with circuit breaker, bulkhead and timeout patterns and code."
+  },
+  {
+   "url": "https://arxiv.org/pdf/1609.05830",
+   "title": "Circuit Breakers, Discovery, and API Gateways in Microservices",
+   "rank": 11,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Peer-reviewed analysis of circuit breaker deployment strategies in microservices, directly addressing cascading failures."
+  },
+  {
+   "url": "https://aws.amazon.com/builders-library/dependency-isolation",
+   "title": "dependency isolation",
+   "rank": 12,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Amazon Builders' Library article on dependency isolation and bulkheads to stop a slow dependency exhausting concurrency."
+  },
+  {
+   "url": "https://builder.aws.com/content/3EuxuD6bWtQ6gEp9FaKQfd3Z2AM/using-dependency-isolation-to-contain-concurrency-overload",
+   "title": "AWS Builder Center",
+   "rank": 13,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Same AWS dependency-isolation article republished on Builder Center; first-hand engineering guidance on bulkheads."
+  },
+  {
+   "url": "https://learn.microsoft.com/lt-lt/dotnet/architecture/microservices/implement-resilient-applications/handle-partial-failure",
+   "title": "handle partial failure",
+   "rank": 16,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Microsoft eShopOnContainers guide explaining partial failure, thread exhaustion and mitigations such as timeouts and circuit breakers."
+  },
+  {
+   "url": "https://dev.to/paudang/how-we-prevented-cascading-failures-in-our-nodejs-microservices-timeout-retry-circuit-breaker-3a3l",
+   "title": "DEV Community",
+   "rank": 17,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Blog tutorial on timeout, retry and circuit breaker in Node.js; on topic but generic and thin."
+  },
+  {
+   "url": "https://dev.to/young_gao/graceful-degradation-4b5p",
+   "title": "DEV Community",
+   "rank": 18,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Dev.to article on graceful degradation and circuit breakers with code; on topic but unsourced secondhand advice."
+  },
+  {
+   "url": "https://insper.github.io/platform/2026.1/classes/reliability/patterns/",
+   "title": "insper.github.io",
+   "rank": 19,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "University course notes on resilience patterns (circuit breaker, bulkhead); correct but educational summary."
+  },
+  {
+   "url": "https://dev.to/krishnamm/a-dependency-thats-slow-is-worse-than-one-thats-down-what-building-circuit-breakers-taught-us-22pg",
+   "title": "DEV Community",
+   "rank": 21,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand account of a slow dependency exhausting thread/connection pools and the circuit-breaker fix."
+  },
+  {
+   "url": "https://www.groundcover.com/learn/performance/cascading-failures",
+   "title": "cascading failures",
+   "rank": 22,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Vendor explainer on cascading failures with generic prevention advice, promoting an observability product."
+  },
+  {
+   "url": "https://sre.google/sre-book/addressing-cascading-failures/",
+   "title": "Chapter 22 - Addressing Cascading Failures",
+   "rank": 23,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Google SRE book chapter on cascading failures, load shedding and degradation; primary expertise.",
+   "truncated": true
+  },
+  {
+   "url": "https://learn.microsoft.com/azure/architecture/patterns/bulkhead",
+   "title": "Bulkhead Pattern - Azure Architecture Center | Microsoft Learn",
+   "rank": 24,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Microsoft Azure Architecture Center documentation of the bulkhead pattern with problem, solution and considerations."
+  },
+  {
+   "url": "https://dev.to/dylan_dumont_266378d98367/building-a-bulkhead-pattern-in-rust-isolating-failures-with-thread-pools-30i1",
+   "title": "DEV Community",
+   "rank": 25,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short tutorial implementing bulkheads in Rust with tokio; on topic but thin and illustrative."
+  },
+  {
+   "url": "https://encore.dev/articles/bulkhead-pattern",
+   "title": "Nov 19, 20267 min read",
+   "rank": 27,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Detailed bulkhead article covering Little's law, per-dependency limits and Go code; publisher sells a framework but content is substantive."
+  },
+  {
+   "url": "https://aws.amazon.com/builders-library/using-load-shedding-to-avoid-overload",
+   "title": "using load shedding to avoid overload",
+   "rank": 28,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Amazon Builders' Library article on load shedding from a senior engineer with first-hand operational experience.",
+   "truncated": true
+  },
+  {
+   "url": "https://varshithr.github.io/learn_concepts/docs/02-distributed-systems/overload-backpressure.html",
+   "title": "Overload & Backpressure",
+   "rank": 30,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Personal study notes on overload and backpressure; broad outline-style coverage, second-hand."
+  },
+  {
+   "url": "https://uber.com/us/en/blog/from-static-rate-limiting-to-intelligent-load-management",
+   "title": "from static rate limiting to intelligent load management",
+   "rank": 31,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Uber engineering post detailing adaptive load shedding (CoDel, Cinnamon, scorecards) with measured overload results."
+  },
+  {
+   "url": "https://dev.to/gabrielanhaia/the-5-distributed-system-failures-that-show-up-in-80-of-postmortems-3ngf",
+   "title": "DEV Community",
+   "rank": 32,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Catalog of five common distributed failures with retry-jitter and similar defensive patterns; secondary summary of public postmortems, only partly on slow-downstream isolation."
+  },
+  {
+   "url": "https://dev.to/techlogstack/slacks-worst-day-when-a-better-cache-manager-made-everything-worse-42j2",
+   "title": "DEV Community",
+   "rank": 34,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Detailed retelling of Slack's 2022 metastable failure and the throttling and query fixes; second-hand but substantive."
+  },
+  {
+   "url": "https://www.datadoghq.com/blog/engineering/rethinking-reliability.md",
+   "title": "rethinking reliability",
+   "rank": 35,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Datadog engineering post on graceful degradation and reliability in depth after a major outage; first-hand, though the publisher sells observability."
+  },
+  {
+   "url": "https://newrelic.com/blog/observability/design-software-for-graceful-degradation",
+   "title": "design software for graceful degradation",
+   "rank": 36,
+   "round": 2,
+   "judgment": "junk",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Fetched page is the New Relic blog index with no article text on graceful degradation."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2610.34844",
+   "title": "HiLO: Towards Product-Level Graceful Degradation with a Quality-Aware, Load-Aware Control Framework",
+   "rank": 37,
+   "round": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Microsoft/Bing paper on coordinated graceful degradation across interdependent services (load shedding, circuit breakers, metastability); extracted from PDF."
+  },
+  {
+   "url": "https://blog.newrelic.com/engineering/design-software-for-graceful-degradation",
+   "title": "design software for graceful degradation",
+   "rank": 38,
+   "round": 2,
+   "judgment": "junk",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Page text is only the New Relic blog index and boilerplate, with no article content."
+  },
+  {
+   "url": "https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/rel_fault_isolation_use_bulkhead.html",
+   "title": "REL10-BP03 Use bulkhead architectures to limit scope of impact",
+   "rank": 39,
+   "round": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "AWS Well-Architected guidance on bulkhead/cell-based architectures to limit failure blast radius; primary documentation."
+  },
+  {
+   "url": "https://dev.to/ahsanfarooq210/beyond-microservices-surviving-the-storm-with-cell-based-architecture-bnm",
+   "title": "DEV Community",
+   "rank": 42,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Second-hand blog explainer on cell-based architecture containing failures (citing Slack, DoorDash, AWS); relevant to blast radius but not focused on slow-dependency handling."
+  },
+  {
+   "url": "https://docs.aws.amazon.com/wellarchitected/latest/reducing-scope-of-impact-with-cell-based-architecture/what-is-a-cell-based-architecture.html",
+   "title": "What is a cell-based architecture? - Reducing the Scope of Impact with Cell-Based Architecture",
+   "rank": 43,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "AWS primary documentation on bulkhead-style cell isolation; sound but short and only tangential to slow-downstream containment."
+  },
+  {
+   "url": "https://www.infoq.com/articles/cell-based-architecture-distributed-systems",
+   "title": "cell based architecture distributed systems",
+   "rank": 44,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "InfoQ article on cell-based architecture reducing blast radius; on topic at architecture level but tangential to slow downstream services."
+  },
+  {
+   "url": "https://github.com/aws-solutions-library-samples/guidance-for-cell-based-architecture-on-aws",
+   "title": "guidance for cell based architecture on aws",
+   "rank": 45,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "AWS sample repo README on cellular architecture and blast radius; thin on the specific slow-dependency question."
+  },
+  {
+   "url": "https://hbase.apache.org/2.0/devapidocs/src-html/org/apache/hadoop/hbase/ipc/AdaptiveLifoCoDelCallQueue.html",
+   "title": "hbase.apache.org",
+   "rank": 46,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "HBase source for an adaptive LIFO/CoDel call queue, a real overload-shedding mechanism but raw code with little explanation."
+  },
+  {
+   "url": "https://hbase.apache.org/2.5/devapidocs/src-html/org/apache/hadoop/hbase/ipc/AdaptiveLifoCoDelCallQueue.html",
+   "title": "hbase.apache.org",
+   "rank": 47,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Same HBase CoDel call queue source in a later version; code only, little explanation."
+  },
+  {
+   "url": "https://datatracker.ietf.org/doc/draft-ietf-aqm-codel/07/",
+   "title": "Controlled Delay Active Queue Management",
+   "rank": 49,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Old IETF draft of CoDel for network queues; primary but about network AQM, only indirectly applicable."
+  },
+  {
+   "url": "https://www.uber.com/us/en/blog/protecting-against-retry-storms/",
+   "title": "protecting against retry storms",
+   "rank": 51,
+   "round": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Uber engineering post on error-ownership and retry budgets to stop retry storms from amplifying a slow/failing downstream, with math and outage results."
+  },
+  {
+   "url": "https://www.uber.com/tw/en/blog/protecting-against-retry-storms/",
+   "title": "protecting against retry storms",
+   "rank": 52,
+   "round": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Taiwan-locale copy of the Uber retry-storm post; same substantive first-hand content on containing downstream failure amplification."
+  },
+  {
+   "url": "https://oneuptime.com/blog/post/2026-07-29-timeout-outage-cross-layer-retry-budget/view",
+   "title": "oneuptime.com",
+   "rank": 54,
+   "round": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Detailed practitioner post on layered retry amplification, single retry owner, and deadline/attempt/token budgets to keep a slow dependency from cascading."
+  },
+  {
+   "url": "https://www.uber.com/blog/protecting-against-retry-storms",
+   "title": "protecting against retry storms",
+   "rank": 56,
+   "round": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Uber retry-storm post (canonical URL); first-hand mechanism and outage data on limiting cascading failure."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12463909",
+   "reason": "USPTO PDF is a scanned image; neither pagetext nor WebFetch could extract text."
+  },
+  {
+   "url": "https://www.oreilly.com/library/view/architecting-for-scale/9781491943380/ch13.html",
+   "reason": "Access Denied by pagetext; WebFetch returned HTTP 403."
+  },
+  {
+   "url": "https://dzone.com/articles/contain-partial-failures",
+   "reason": "Cloudflare block in pagetext; WebFetch returned HTTP 403."
+  },
+  {
+   "url": "https://dzone.com/articles/microservices-hidden-bottlenecks",
+   "reason": "Cloudflare block in pagetext; WebFetch returned HTTP 403."
+  },
+  {
+   "url": "https://levelup.gitconnected.com/the-bulkhead-pattern-sinking-one-compartment-not-the-whole-ship-8a76392b7f0c",
+   "reason": "Cloudflare challenge page and WebFetch 403"
+  },
+  {
+   "url": "https://dzone.com/articles/backpressure-in-distributed-systems",
+   "reason": "Cloudflare block page and WebFetch 403"
+  },
+  {
+   "url": "https://www.sentinelone.com/blog/irreversible-failures-lessons-from-the-dynamodb-outage-2/",
+   "reason": "Vercel security checkpoint then HTTP 429; no page text."
+  },
+  {
+   "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/rel_fault_isolation_use_bulkhead.html",
+   "reason": "AWS documentation 'page not found' error page."
+  },
+  {
+   "url": "https://ar.linkedin.com/in/alberto-viglione",
+   "reason": "LinkedIn profile; pagetext gave 50 chars, WebFetch HTTP 999"
+  },
+  {
+   "url": "https://www.arxiv.org/pdf/1609.09314",
+   "reason": "PDF not extracted; WebFetch returned only compressed stream"
+  },
+  {
+   "url": "https://dzone.com/articles/retry-budget-distributed-systems",
+   "reason": "Cloudflare block page; WebFetch HTTP 403"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2608.25403",
+   "reason": "PDF not extracted by pagetext or WebFetch"
+  },
+  {
+   "url": "https://dzone.com/articles/why-retries-are-more-dangerous-than-failures-2",
+   "reason": "Cloudflare block / HTTP 403"
+  }
+ ]
+}

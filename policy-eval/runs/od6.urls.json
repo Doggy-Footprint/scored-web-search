@@ -1,0 +1,206 @@
+[
+  {
+    "url": "https://kubernetes.io/docs/concepts/workloads/pods/probes/",
+    "title": "Liveness, Readiness, and Startup Probes",
+    "rank": 1,
+    "round": 1
+  },
+  {
+    "url": "https://juniper.net/documentation/en_US/day-one-books/topics/concept/readiness-probe.html",
+    "title": "Readiness Probe",
+    "rank": 2,
+    "round": 1
+  },
+  {
+    "url": "https://www.kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-probes/",
+    "title": "Configure Liveness, Readiness and Startup Probes",
+    "rank": 3,
+    "round": 1
+  },
+  {
+    "url": "https://v1-36.docs.kubernetes.io/docs/concepts/workloads/pods/probes/",
+    "title": "Liveness, Readiness, and Startup Probes",
+    "rank": 4,
+    "round": 1
+  },
+  {
+    "url": "https://v1-34.docs.kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-probes/",
+    "title": "You are viewing documentation for Kubernetes version: v1.34",
+    "rank": 5,
+    "round": 1
+  },
+  {
+    "url": "https://support.huaweicloud.com/en-us/basics-cce/kubernetes_0026.html",
+    "title": "Readiness Probes",
+    "rank": 6,
+    "round": 1
+  },
+  {
+    "url": "https://www.apptio.com/blog/kubernetes-readiness-probe/",
+    "title": "Kubernetes Readiness Probe: Tutorial & Examples",
+    "rank": 7,
+    "round": 1
+  },
+  {
+    "url": "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/",
+    "title": "Configure Liveness, Readiness and Startup Probes",
+    "rank": 8,
+    "round": 1
+  },
+  {
+    "url": "https://dzone.com/articles/kubernetes-readiness-probes",
+    "title": "kubernetes readiness probes",
+    "rank": 9,
+    "round": 1
+  },
+  {
+    "url": "https://thenewstack.io/kubernetes-health-checks-using-probes/",
+    "title": "kubernetes health checks using probes",
+    "rank": 10,
+    "round": 1
+  },
+  {
+    "url": "https://ngrok.com/blog/probes",
+    "title": "ngrok.com",
+    "rank": 11,
+    "round": 1
+  },
+  {
+    "url": "https://oreilly.com/library/view/kubernetes-patterns/9781492050278/ch04.html",
+    "title": "Chapter 4. Health Probe",
+    "rank": 12,
+    "round": 1
+  },
+  {
+    "url": "https://www.contentstack.com/blog/tech-talk/kubernetes-availability-through-health-probes-and-readiness-gates",
+    "title": "kubernetes availability through health probes and readiness gates",
+    "rank": 13,
+    "round": 1
+  },
+  {
+    "url": "https://www.gremlin.com/blog/managing-slow-container-starts-kubernetes-readiness-probes",
+    "title": "managing slow container starts kubernetes readiness probes",
+    "rank": 14,
+    "round": 1
+  },
+  {
+    "url": "https://itnext.io/kubernetes-readiness-probes-examples-common-pitfalls-136e3a9a058d",
+    "title": "Kubernetes Readiness Probes — Examples & Common Pitfalls",
+    "rank": 15,
+    "round": 1
+  },
+  {
+    "url": "https://spacelift.io/blog/kubernetes-readiness-probe",
+    "title": "Heading to KubeCon North America 2025?",
+    "rank": 16,
+    "round": 1
+  },
+  {
+    "url": "https://kubernetes.io/zh-cn/docs/concepts/workloads/pods/probes/",
+    "title": "kubernetes.io",
+    "rank": 17,
+    "round": 1
+  },
+  {
+    "url": "https://www.baeldung.com/linux/kubernetes-livenessprobe-readinessprobe",
+    "title": "Baeldung Pro – Ops – NPI EA (cat = Baeldung on Ops)",
+    "rank": 18,
+    "round": 1
+  },
+  {
+    "url": "https://www.kubernetes.dev/resources/keps/2599/",
+    "title": "KEP-2599: minReadySeconds for StatefulSets",
+    "rank": 19,
+    "round": 1
+  },
+  {
+    "url": "https://docs.cloud.google.com/service-mesh/docs/troubleshooting/troubleshoot-pod-startup-time",
+    "title": "Pod startup time",
+    "rank": 20,
+    "round": 1
+  },
+  {
+    "url": "https://discuss.kubernetes.io/t/gke-ignores-readiness-probe-from-pod-during-high-load/14665",
+    "title": "GKE ignores readiness probe from pod during high load",
+    "rank": 21,
+    "round": 1
+  },
+  {
+    "url": "https://access.redhat.com/node/6139072",
+    "title": "OpenShift Route is sending traffic to the pod even when the pod is not ready",
+    "rank": 22,
+    "round": 1
+  },
+  {
+    "url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle",
+    "title": "Pod Lifecycle",
+    "rank": 23,
+    "round": 1
+  },
+  {
+    "url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-condition/",
+    "title": "Pod Conditions",
+    "rank": 24,
+    "round": 1
+  },
+  {
+    "url": "https://www.redhat.com/en/blog/kubernetes-pods-life",
+    "title": "kubernetes pods life",
+    "rank": 25,
+    "round": 1
+  },
+  {
+    "url": "https://cloud.google.com/blog/products/containers-kubernetes/kubernetes-best-practices-setting-up-health-checks-with-readiness-and-liveness-probes",
+    "title": "Jump to Content",
+    "rank": 26,
+    "round": 1
+  },
+  {
+    "url": "https://www.redhat.com/en/blog/liveness-and-readiness-probes",
+    "title": "The scope of use",
+    "rank": 27,
+    "round": 1
+  },
+  {
+    "url": "https://dev.to/setevoy/kubernetes-liveness-and-readiness-probes-best-practices-4b79",
+    "title": "DEV Community",
+    "rank": 28,
+    "round": 1
+  },
+  {
+    "url": "https://itnext.io/kubernetes-liveness-and-readiness-probes-best-practices-768b565ebab0",
+    "title": "Kubernetes: Liveness and Readiness Probes — Best practices",
+    "rank": 29,
+    "round": 1
+  },
+  {
+    "url": "https://kubernetes.io/docs/concepts/scheduling-eviction/pod-scheduling-readiness",
+    "title": "Pod Scheduling Readiness",
+    "rank": 30,
+    "round": 1
+  },
+  {
+    "url": "https://itnext.io/a-less-known-feature-pod-readiness-gates-in-kubernetes-bbcdc6a8cadb",
+    "title": "A less known feature: Pod Readiness Gates in Kubernetes",
+    "rank": 31,
+    "round": 1
+  },
+  {
+    "url": "https://oneuptime.com/blog/post/2026-02-09-pod-readiness-gates-custom-health/view",
+    "title": "oneuptime.com",
+    "rank": 32,
+    "round": 1
+  },
+  {
+    "url": "https://kubernetes.io/blog/2022/12/30/advancements-in-kubernetes-traffic-engineering/",
+    "title": "advancements in kubernetes traffic engineering",
+    "rank": 33,
+    "round": 1
+  },
+  {
+    "url": "https://cloud.redhat.com/blog/how-to-design-probes-for-telco-low-latency-workloads-in-openshift",
+    "title": "Red Hat blog",
+    "rank": 34,
+    "round": 1
+  }
+]

@@ -1,0 +1,314 @@
+[
+  {
+    "url": "https://arxiv.org/pdf/2501.05559",
+    "title": "Forget About It: Mitigating Forgetting Without Replay or Auxiliary Objectives",
+    "rank": 1,
+    "round": 1
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.34579",
+    "title": "Tune for Retention, Not Just Gain: SFT Forgets Far Less than You Think",
+    "rank": 2,
+    "round": 1
+  },
+  {
+    "url": "https://arxiv.org/pdf/2309.10105",
+    "title": "Understanding Catastrophic Forgetting in Language Models via Implicit Inference",
+    "rank": 3,
+    "round": 1
+  },
+  {
+    "url": "https://arxiv.org/pdf/2606.17660",
+    "title": "TuneAhead: Predicting Fine-tuning Performance Before Full Training Begins",
+    "rank": 4,
+    "round": 1
+  },
+  {
+    "url": "https://arxiv.org/pdf/2505.01016",
+    "title": "Fine-Tuning Without Forgetting: Adaptation of YOLOv8 Preserves COCO Performance",
+    "rank": 5,
+    "round": 1
+  },
+  {
+    "url": "https://arxiv.org/pdf/2607.14112",
+    "title": "Limits of Reliability and Scaling in Language Models",
+    "rank": 6,
+    "round": 1
+  },
+  {
+    "url": "https://arxiv.org/pdf/2412.04503",
+    "title": "A Primer on Large Language Models and their Limitations",
+    "rank": 7,
+    "round": 1
+  },
+  {
+    "url": "https://arxiv.org/pdf/2602.03493",
+    "title": "Least but not Last: Fine-tuning Intermediate Principal Components for Better Performance-Forgetting Trade-Offs",
+    "rank": 8,
+    "round": 1
+  },
+  {
+    "url": "https://arxiv.org/pdf/2006.04884",
+    "title": "On the Stability of Fine-tuning BERT: Misconceptions, Explanations, and Strong Baselines",
+    "rank": 9,
+    "round": 1
+  },
+  {
+    "url": "https://arxiv.org/pdf/2501.09223",
+    "title": "Foundations of Large Language Models",
+    "rank": 10,
+    "round": 1
+  },
+  {
+    "url": "https://arxiv.org/abs/2308.08747v1",
+    "title": "arxiv.org",
+    "rank": 11,
+    "round": 1
+  },
+  {
+    "url": "https://arxiv.org/abs/2308.08747v5",
+    "title": "An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning",
+    "rank": 12,
+    "round": 1
+  },
+  {
+    "url": "https://huggingface.co/papers/2308.08747.md",
+    "title": "An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning",
+    "rank": 13,
+    "round": 1
+  },
+  {
+    "url": "https://arxiv.org/abs/2406.04836?context=cs",
+    "title": "arxiv.org",
+    "rank": 14,
+    "round": 1
+  },
+  {
+    "url": "https://arxiv.org/pdf/2401.05605.pdf",
+    "title": "Scaling Laws for Forgetting When Fine-Tuning Large Language Models",
+    "rank": 15,
+    "round": 1
+  },
+  {
+    "url": "https://arxiv.org/pdf/2501.13669",
+    "title": "How to Alleviate Catastrophic Forgetting in LLMs Finetuning? Hierarchical Layer-Wise and Element-Wise Regularization",
+    "rank": 16,
+    "round": 1
+  },
+  {
+    "url": "https://aclanthology.org/2024.findings-emnlp.249/",
+    "title": "2024.findings emnlp.249",
+    "rank": 17,
+    "round": 1
+  },
+  {
+    "url": "https://arxiv.org/abs/2308.08747v4",
+    "title": "An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning",
+    "rank": 18,
+    "round": 1
+  },
+  {
+    "url": "https://arxiv.org/abs/2406.04836v1",
+    "title": "arxiv.org",
+    "rank": 19,
+    "round": 1
+  },
+  {
+    "url": "https://arxiv.org/pdf/2308.08747",
+    "title": "An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning",
+    "rank": 20,
+    "round": 1
+  },
+  {
+    "url": "https://arxiv.org/abs/2601.18699v1",
+    "title": "arxiv.org",
+    "rank": 21,
+    "round": 1
+  },
+  {
+    "url": "https://arxiv.org/pdf/2601.18699",
+    "title": "Mechanistic Analysis of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning",
+    "rank": 22,
+    "round": 1
+  },
+  {
+    "url": "https://arxiv.org/pdf/2603.06610",
+    "title": "arxiv.org",
+    "rank": 23,
+    "round": 1
+  },
+  {
+    "url": "https://arxiv.org/html/2601.18699",
+    "title": "Mechanistic Analysis of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning",
+    "rank": 24,
+    "round": 1
+  },
+  {
+    "url": "https://arxiv.org/pdf/2511.20104",
+    "title": "The Devil in the Details: Emergent Misalignment, Format and Coherence in Open-Weights LLMs",
+    "rank": 25,
+    "round": 1
+  },
+  {
+    "url": "https://arxiv.org/pdf/2610.11132",
+    "title": "SFT-as-Context Mitigates Forgetting in Supervised Fine-Tuning",
+    "rank": 26,
+    "round": 1
+  },
+  {
+    "url": "https://arxiv.org/pdf/2605.26097",
+    "title": "Forgetting in Language Models: Capacity, Optimization, and Self-Generated Replay",
+    "rank": 27,
+    "round": 1
+  },
+  {
+    "url": "https://arxiv.org/pdf/2510.17776",
+    "title": "Mapping Post-Training Forgetting in Language Models at Scale",
+    "rank": 28,
+    "round": 1
+  },
+  {
+    "url": "https://arxiv.org/html/2602.07892v1",
+    "title": "Safety Alignment as Continual Learning: Mitigating the Alignment Tax via Orthogonal Gradient Projection",
+    "rank": 29,
+    "round": 1
+  },
+  {
+    "url": "https://arxiv.org/pdf/2509.03871",
+    "title": "A Comprehensive Survey on Trustworthiness in Reasoning with Large Language Models",
+    "rank": 30,
+    "round": 1
+  },
+  {
+    "url": "https://arxiv.org/pdf/2502.15975v1",
+    "title": "Sparsity May Be All You Need",
+    "rank": 31,
+    "round": 2
+  },
+  {
+    "url": "https://arxiv.org/pdf/2305.16742.pdf",
+    "title": "arxiv.org",
+    "rank": 32,
+    "round": 2
+  },
+  {
+    "url": "https://arxiv.org/pdf/2502.15975.pdf",
+    "title": "Sparsity May Be All You Need",
+    "rank": 33,
+    "round": 2
+  },
+  {
+    "url": "https://arxiv.org/abs/2305.16742v1",
+    "title": "arxiv.org",
+    "rank": 34,
+    "round": 2
+  },
+  {
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12511494",
+    "title": "Systems and methods for finetuning with learned hidden representations of parameter changes",
+    "rank": 35,
+    "round": 2
+  },
+  {
+    "url": "https://arxiv.org/html/2502.15975v3",
+    "title": "Sparsity May Be All You Need",
+    "rank": 36,
+    "round": 2
+  },
+  {
+    "url": "https://huggingface.co/papers/2311.03099.md",
+    "title": "Absorbing Abilities from Homologous Models as a Free Lunch",
+    "rank": 37,
+    "round": 2
+  },
+  {
+    "url": "https://arxiv.org/pdf/2312.00700v3",
+    "title": "arxiv.org",
+    "rank": 38,
+    "round": 2
+  },
+  {
+    "url": "https://arxiv.org/pdf/2307.16851",
+    "title": "Towards Trustworthy and Aligned Machine Learning: A Data-centric Survey with Causality Perspectives",
+    "rank": 39,
+    "round": 2
+  },
+  {
+    "url": "https://arxiv.org/pdf/2509.16596",
+    "title": "Analyzing the Effects of Supervised Fine-Tuning on Model Knowledge from Token and Parameter Levels",
+    "rank": 40,
+    "round": 2
+  },
+  {
+    "url": "https://arxiv.org/pdf/2503.07399v3",
+    "title": "arxiv.org",
+    "rank": 41,
+    "round": 2
+  },
+  {
+    "url": "https://neurips.cc/virtual/2026/179983",
+    "title": "Does the Deep-Layer Alignment Collapse Predict Anything? Representation vs. Behavior in Low-Rank and Full Fine-Tuning",
+    "rank": 42,
+    "round": 2
+  },
+  {
+    "url": "https://neurips.cc/virtual/2026/159097",
+    "title": "Does the Deep-Layer Alignment Collapse Predict Anything? Representation vs. Behavior in Low-Rank and Full Fine-Tuning",
+    "rank": 43,
+    "round": 2
+  },
+  {
+    "url": "https://arxiv.org/pdf/2410.21582",
+    "title": "Large Pretraining Datasets Don't Guarantee Robustness after Fine-Tuning in Image Classification",
+    "rank": 44,
+    "round": 2
+  },
+  {
+    "url": "https://arxiv.org/pdf/2402.02868",
+    "title": "Fine-tuning Reinforcement Learning Models is Secretly a Forgetting Mitigation Problem",
+    "rank": 45,
+    "round": 2
+  },
+  {
+    "url": "https://arxiv.org/pdf/2611.31511",
+    "title": "Near-Zero Forgetting Is Not Enough: Out-of-Distribution Robustness in Continual Learning of Pretrained VLAs",
+    "rank": 46,
+    "round": 2
+  },
+  {
+    "url": "https://arxiv.org/html/2503.07399v3",
+    "title": "Exploring Representation Invariance in Finetuning",
+    "rank": 47,
+    "round": 2
+  },
+  {
+    "url": "https://arxiv.org/pdf/2510.08513",
+    "title": "SliceFine: The Universal Winning-Slice Hypothesis for Pretrained Networks",
+    "rank": 48,
+    "round": 2
+  },
+  {
+    "url": "https://arxiv.org/pdf/2203.13381",
+    "title": "Probing Representation Forgetting in Supervised and Unsupervised Continual Learning",
+    "rank": 49,
+    "round": 2
+  },
+  {
+    "url": "https://arxiv.org/pdf/2209.08010",
+    "title": "Causes of Catastrophic Forgetting in Class-Incremental Semantic Segmentation",
+    "rank": 50,
+    "round": 2
+  },
+  {
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/74fc5575632191d96881d8015f79dde3-Paper-Conference.pdf",
+    "title": "74fc5575632191d96881d8015f79dde3 Paper Conference",
+    "rank": 51,
+    "round": 2
+  },
+  {
+    "url": "https://arxiv.org/html/2605.20296v1",
+    "title": "License: CC BY 4.0",
+    "rank": 52,
+    "round": 2
+  }
+]

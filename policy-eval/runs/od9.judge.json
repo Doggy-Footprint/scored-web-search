@@ -1,0 +1,519 @@
+{
+ "id": "od9",
+ "judged_at": "2026-12-01",
+ "question": "What does Biome's own documentation say about how its formatter differs from Prettier?",
+ "mode": "official-docs",
+ "field": "cs",
+ "judged": [
+  {
+   "url": "https://biomejs.dev/formatter/differences-with-prettier",
+   "title": "differences with prettier",
+   "rank": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Biome's official page listing intentional formatter divergences from Prettier."
+  },
+  {
+   "url": "https://v1.biomejs.dev/formatter/differences-with-prettier",
+   "title": "differences with prettier",
+   "rank": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Biome v1 docs version of the same differences-with-Prettier page; accurate but older."
+  },
+  {
+   "url": "https://biomejs.dev/formatter/option-philosophy",
+   "title": "Formatter Option Philosophy",
+   "rank": 4,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Biome's official formatter option philosophy, explaining alignment with Prettier's philosophy."
+  },
+  {
+   "url": "https://v1.biomejs.dev/blog/authors/emanuele-stoppa/",
+   "title": "emanuele stoppa",
+   "rank": 5,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Author blog index of release posts, not about formatter differences with Prettier.",
+   "truncated": true
+  },
+  {
+   "url": "https://biomejs.dev/formatter",
+   "title": "biomejs.dev",
+   "rank": 6,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official formatter overview; says it follows a Prettier-like philosophy but gives few differences."
+  },
+  {
+   "url": "https://biome.nodejs.cn/formatter/differences-with-prettier",
+   "title": "differences with prettier",
+   "rank": 7,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Chinese translation mirror of the official differences page; second-hand, though content is the same."
+  },
+  {
+   "url": "https://biomejs.dev/blog/biome-wins-prettier-challenge",
+   "title": "Biome formatter wins the Prettier challenge",
+   "rank": 8,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Biome blog post on reaching Prettier compatibility, with detail on remaining differences."
+  },
+  {
+   "url": "https://www.skills.sh/biomejs/biome/prettier-compare",
+   "title": "prettier compare",
+   "rank": 9,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Skill listing for a Biome internal Prettier comparison tool; little about documented differences."
+  },
+  {
+   "url": "https://chat.biomejs.dev/blog/biome-wins-prettier-challenge",
+   "title": "biome wins prettier challenge",
+   "rank": 10,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Mirror of the official Prettier challenge blog post on a different host; second-hand."
+  },
+  {
+   "url": "https://chat.biomejs.dev/internals/changelog/version/2-0-0...latest",
+   "title": "2 0 0...latest",
+   "rank": 11,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Biome's own changelog since 2.0.0; has scattered Prettier-compat notes but no direct explanation of formatter differences."
+  },
+  {
+   "url": "https://biomejs.dev/fr/formatter",
+   "title": "biomejs.dev",
+   "rank": 12,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Biome formatter page (French); says it follows a Prettier-like philosophy with few options, but the differences-with-Prettier content is not on this page."
+  },
+  {
+   "url": "https://v1.biomejs.dev/blog/biome-wins-prettier-challenge",
+   "title": "biome wins prettier challenge",
+   "rank": 13,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Biome blog post stating ~96% Prettier compatibility, new options, and that intentional divergences are documented on the site."
+  },
+  {
+   "url": "https://www.github.com/w3c/wot-thing-description/issues/1963",
+   "title": "www.github.com",
+   "rank": 14,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Third-party GitHub issue evaluating Biome; links the differences page but gives no substance, only anecdote about HTML support."
+  },
+  {
+   "url": "https://biomejs.dev/uk/internals/changelog",
+   "title": "Перейти до вмісту",
+   "rank": 15,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Redirect to the official Biome changelog; changelog only has incidental Prettier-matching entries, not a differences explanation."
+  },
+  {
+   "url": "https://dingjiu1989-hue.github.io/en/compare/prettier-vs-biome",
+   "title": "prettier vs biome",
+   "rank": 17,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short, generic third-party comparison with a ~97% compatibility claim; second-hand and dated, not Biome's own documentation."
+  },
+  {
+   "url": "https://github.com/BiomeJS/biome",
+   "title": "github.com",
+   "rank": 19,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Biome repo README; states 97% Prettier compatibility but does not explain formatter differences."
+  },
+  {
+   "url": "https://github.com/Hideart/biome",
+   "title": "github.com",
+   "rank": 20,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Fork of the Biome repo README with older info; only repeats the 97% Prettier compatibility claim."
+  },
+  {
+   "url": "https://github.com/eliancodes/biome",
+   "title": "github.com",
+   "rank": 21,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "GitHub fork mirror of the Biome repo listing files; no formatter-vs-Prettier content."
+  },
+  {
+   "url": "https://biomejs.dev/blog/4/",
+   "title": "Biome v1.7",
+   "rank": 22,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "Biome blog index with one-line release teasers; only mentions Prettier compatibility rates."
+  },
+  {
+   "url": "https://biomejs.dev/",
+   "title": "biomejs.dev",
+   "rank": 23,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "Biome official homepage stating formatter is ~97% Prettier-compatible, with link to known limitations and speed comparison."
+  },
+  {
+   "url": "https://github.com/biomejs/biome",
+   "title": "github.com",
+   "rank": 24,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "Biome GitHub README with a brief Prettier compatibility claim; little on differences."
+  },
+  {
+   "url": "https://v1.biomejs.dev/",
+   "title": "v1.biomejs.dev",
+   "rank": 27,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "Archived v1 Biome homepage with the 97% Prettier compatibility and speed claim; superseded."
+  },
+  {
+   "url": "https://biomejs.dev/blog/biome-v1-6/",
+   "title": "Biome v1.6",
+   "rank": 28,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "Official Biome v1.6 release post covering Prettier-compat formatter options and migrate prettier command with glob differences."
+  },
+  {
+   "url": "https://blog.openreplay.com/biome-toolchain-modern-frontend-projects/",
+   "title": "biome toolchain modern frontend projects",
+   "rank": 30,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": false,
+   "reason": "Third-party blog by a vendor comparing Biome with Prettier/ESLint, second-hand with some listed formatting differences."
+  },
+  {
+   "url": "https://reintech.io/blog/prettier-vs-biome-code-formatting-comparison",
+   "title": "prettier vs biome code formatting comparison",
+   "rank": 31,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Third-party Prettier vs Biome comparison with speed and language-support claims; second-hand and dated (2024)."
+  },
+  {
+   "url": "https://flaviocopes.com/biome/",
+   "title": "Biome: one tool for linting and formatting",
+   "rank": 33,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Personal tutorial on Biome usage; only notes the formatter is opinionated and not byte-identical to Prettier."
+  },
+  {
+   "url": "https://flaviocopes.com/biome.md",
+   "title": "# Biome: one tool for linting and formatting",
+   "rank": 34,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Markdown copy of the same Flavio Copes Biome tutorial; thin on formatter differences."
+  },
+  {
+   "url": "https://blog.appsignal.com/2025/05/07/migrating-a-javascript-project-from-prettier-and-eslint-to-biomejs.html",
+   "title": "migrating a javascript project from prettier and eslint to biomejs",
+   "rank": 35,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Migration guide briefly comparing Biome's formatter with Prettier (few options, mostly compatible, 25x faster, missing HTML/Markdown); second-hand."
+  },
+  {
+   "url": "https://www.dhiwise.com/post/prettier-vs-biome-code-quality-comparison",
+   "title": "prettier vs biome code quality comparison",
+   "rank": 36,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic comparison table with some questionable claims (e.g. type-checking); shallow."
+  },
+  {
+   "url": "https://www.pkgpulse.com/guides/best-code-formatting-tools-2026",
+   "title": "best code formatting tools 2026",
+   "rank": 37,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Roundup of formatter tools with config snippets and speed figures; summary-level on formatter differences."
+  },
+  {
+   "url": "https://biome.nodejs.cn/blog/biome-wins-prettier-challenge",
+   "title": "biome wins prettier challenge",
+   "rank": 38,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Biome core team's own release post (Chinese translation) on Prettier compatibility of the formatter, with scores and details."
+  },
+  {
+   "url": "https://docsearch.algolia.com/mcp/docs/repo/biomejs/biome",
+   "title": "Biome Toolchain",
+   "rank": 39,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Index page summarizing the Biome repo, citing ~97% Prettier compatibility; thin aggregator."
+  },
+  {
+   "url": "https://biomejs.dev/ja/reference/cli",
+   "title": "biomejs.dev",
+   "rank": 41,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Biome's own CLI reference (English content on ja path); only mentions Prettier via 'biome migrate prettier', not formatter differences."
+  },
+  {
+   "url": "https://biomejs.dev/ru/reference/cli",
+   "title": "biomejs.dev",
+   "rank": 42,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Duplicate of Biome CLI reference; only 'migrate prettier' mention, no formatter-vs-Prettier comparison."
+  },
+  {
+   "url": "https://biomejs.dev/reference/cli",
+   "title": "biomejs.dev",
+   "rank": 43,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Biome CLI reference; Prettier appears only as a migrate subcommand, so tangential to the question."
+  },
+  {
+   "url": "https://v1.biomejs.dev/reference/cli",
+   "title": "v1.biomejs.dev",
+   "rank": 44,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Outdated v1 CLI reference; mentions Prettier only via migrate command."
+  },
+  {
+   "url": "https://biomejs.dev/zh-cn/formatter",
+   "title": "biomejs.dev",
+   "rank": 47,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Chinese-language Biome formatter page; says it follows a Prettier-like philosophy but gives no detailed differences."
+  },
+  {
+   "url": "https://biomejs.dev/blog/biome-v1/",
+   "title": "biome v1",
+   "rank": 48,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Biome v1 release post on new formatter options; does not discuss Prettier differences."
+  },
+  {
+   "url": "https://biomejs.dev/internals/changelog/6/",
+   "title": "biomejs.dev",
+   "rank": 49,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Changelog; one mention of matching Prettier's vueIndentScriptAndStyle default, otherwise off the comparison."
+  },
+  {
+   "url": "https://biomejs.dev/ja/formatter",
+   "title": "biomejs.dev",
+   "rank": 50,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Japanese Biome formatter page; notes Prettier-like philosophy but no explicit differences."
+  },
+  {
+   "url": "https://ghom.gitbook.io/bot.ts/command-line/format",
+   "title": "ghom.gitbook.io",
+   "rank": 51,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "bot.ts docs page on its format command using Biome; says nothing about Prettier differences."
+  },
+  {
+   "url": "https://main.biomejs.dev/guides/getting-started",
+   "title": "Getting Started",
+   "rank": 52,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Biome quick-start install guide; official but no formatter-vs-Prettier comparison."
+  },
+  {
+   "url": "https://biome.nodejs.cn/formatter",
+   "title": "biome.nodejs.cn",
+   "rank": 53,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Chinese mirror of Biome's formatter page; only notes a Prettier-like philosophy, no concrete differences."
+  },
+  {
+   "url": "https://tessl.io/registry/skills/github/biomejs/biome/formatter-development--formatter-development",
+   "title": "formatter development  formatter development",
+   "rank": 55,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Tessl registry listing of a contributor skill for developing Biome's formatter; tangential to user-facing Prettier differences."
+  },
+  {
+   "url": "https://v1.biomejs.dev/formatter",
+   "title": "v1.biomejs.dev",
+   "rank": 56,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Biome v1 formatter docs; official but outdated and only mentions Prettier-like philosophy in passing."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://dzone.com/articles/prettier-vs-eslint-vs-biome",
+   "reason": "Cloudflare block page via pagetext; WebFetch returned HTTP 403"
+  },
+  {
+   "url": "https://tessl.io/registry/skills/github/biomejs/biome/formatter-development",
+   "reason": "Tessl page says the skill was removed; no content."
+  },
+  {
+   "url": "https://github.com/kindspells/forked-biome/blob/main/CHANGELOG.md",
+   "reason": "GitHub 404 Page not found."
+  },
+  {
+   "url": "https://dev.to/_6638a39c349d7e9c85ee20/prettier-vs-biome-2026-best-code-formatter-for-modern-javascript-gop",
+   "reason": "dev.to page returned 404 Page Not Found"
+  },
+  {
+   "url": "https://dev.to/johalputt/step-by-step-guide-to-replacing-prettier-30-with-biome-18-for-react-19-projects-46ml",
+   "reason": "dev.to page returned 404 Page Not Found"
+  },
+  {
+   "url": "https://dev.to/_6638a39c349d7e9c85ee20/eslint-vs-prettier-vs-biome-2026-which-code-formatter-wins-2c37",
+   "reason": "dev.to page returned 404 Page Not Found"
+  },
+  {
+   "url": "https://medium.com/navara/biome-the-faster-lint-and-formatting-alternative-to-prettier-12fcf8b122b9",
+   "reason": "Cloudflare block page via pagetext; WebFetch returned HTTP 403."
+  },
+  {
+   "url": "https://deploy-preview-667--biomejs.netlify.app/formatter",
+   "reason": "Netlify 'Not Found' page; no content."
+  },
+  {
+   "url": "https://tessl.io/registry/tessl/npm-biomejs--biome/files/docs/global-options.md",
+   "reason": "Tessl page not found (404) in both pagetext and WebFetch."
+  },
+  {
+   "url": "https://tessl.io/registry/tessl/npm-biomejs--biome/files/docs/core-commands.md",
+   "reason": "Tessl page not found (404) in both pagetext and WebFetch."
+  },
+  {
+   "url": "https://www.mintlify.com/oxc-project/oxc/api/cli/oxfmt",
+   "reason": "Page gone: 'no longer available' notice, no content."
+  }
+ ]
+}

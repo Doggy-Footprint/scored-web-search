@@ -1,0 +1,282 @@
+[
+  {
+    "url": "https://biomejs.dev/formatter/differences-with-prettier",
+    "title": "differences with prettier",
+    "rank": 1
+  },
+  {
+    "url": "https://v1.biomejs.dev/formatter/differences-with-prettier",
+    "title": "differences with prettier",
+    "rank": 2
+  },
+  {
+    "url": "https://dzone.com/articles/prettier-vs-eslint-vs-biome",
+    "title": "prettier vs eslint vs biome",
+    "rank": 3
+  },
+  {
+    "url": "https://biomejs.dev/formatter/option-philosophy",
+    "title": "Formatter Option Philosophy",
+    "rank": 4
+  },
+  {
+    "url": "https://v1.biomejs.dev/blog/authors/emanuele-stoppa/",
+    "title": "emanuele stoppa",
+    "rank": 5
+  },
+  {
+    "url": "https://biomejs.dev/formatter",
+    "title": "biomejs.dev",
+    "rank": 6
+  },
+  {
+    "url": "https://biome.nodejs.cn/formatter/differences-with-prettier",
+    "title": "differences with prettier",
+    "rank": 7
+  },
+  {
+    "url": "https://biomejs.dev/blog/biome-wins-prettier-challenge",
+    "title": "Biome formatter wins the Prettier challenge",
+    "rank": 8
+  },
+  {
+    "url": "https://www.skills.sh/biomejs/biome/prettier-compare",
+    "title": "prettier compare",
+    "rank": 9
+  },
+  {
+    "url": "https://chat.biomejs.dev/blog/biome-wins-prettier-challenge",
+    "title": "biome wins prettier challenge",
+    "rank": 10
+  },
+  {
+    "url": "https://chat.biomejs.dev/internals/changelog/version/2-0-0...latest",
+    "title": "2 0 0...latest",
+    "rank": 11
+  },
+  {
+    "url": "https://biomejs.dev/fr/formatter",
+    "title": "biomejs.dev",
+    "rank": 12
+  },
+  {
+    "url": "https://v1.biomejs.dev/blog/biome-wins-prettier-challenge",
+    "title": "biome wins prettier challenge",
+    "rank": 13
+  },
+  {
+    "url": "https://www.github.com/w3c/wot-thing-description/issues/1963",
+    "title": "www.github.com",
+    "rank": 14
+  },
+  {
+    "url": "https://biomejs.dev/uk/internals/changelog",
+    "title": "Перейти до вмісту",
+    "rank": 15
+  },
+  {
+    "url": "https://tessl.io/registry/skills/github/biomejs/biome/formatter-development",
+    "title": "formatter development",
+    "rank": 16
+  },
+  {
+    "url": "https://dingjiu1989-hue.github.io/en/compare/prettier-vs-biome",
+    "title": "prettier vs biome",
+    "rank": 17
+  },
+  {
+    "url": "https://github.com/kindspells/forked-biome/blob/main/CHANGELOG.md",
+    "title": "github.com",
+    "rank": 18
+  },
+  {
+    "url": "https://github.com/BiomeJS/biome",
+    "title": "github.com",
+    "rank": 19
+  },
+  {
+    "url": "https://github.com/Hideart/biome",
+    "title": "github.com",
+    "rank": 20
+  },
+  {
+    "url": "https://github.com/eliancodes/biome",
+    "title": "github.com",
+    "rank": 21
+  },
+  {
+    "url": "https://biomejs.dev/blog/4/",
+    "title": "Biome v1.7",
+    "rank": 22
+  },
+  {
+    "url": "https://biomejs.dev/",
+    "title": "biomejs.dev",
+    "rank": 23
+  },
+  {
+    "url": "https://github.com/biomejs/biome",
+    "title": "github.com",
+    "rank": 24
+  },
+  {
+    "url": "https://dev.to/_6638a39c349d7e9c85ee20/prettier-vs-biome-2026-best-code-formatter-for-modern-javascript-gop",
+    "title": "DEV Community",
+    "rank": 25
+  },
+  {
+    "url": "https://dev.to/johalputt/step-by-step-guide-to-replacing-prettier-30-with-biome-18-for-react-19-projects-46ml",
+    "title": "DEV Community",
+    "rank": 26
+  },
+  {
+    "url": "https://v1.biomejs.dev/",
+    "title": "v1.biomejs.dev",
+    "rank": 27
+  },
+  {
+    "url": "https://biomejs.dev/blog/biome-v1-6/",
+    "title": "Biome v1.6",
+    "rank": 28
+  },
+  {
+    "url": "https://dev.to/_6638a39c349d7e9c85ee20/eslint-vs-prettier-vs-biome-2026-which-code-formatter-wins-2c37",
+    "title": "eslint vs prettier vs biome 2026 which code formatter wins 2c37",
+    "rank": 29
+  },
+  {
+    "url": "https://blog.openreplay.com/biome-toolchain-modern-frontend-projects/",
+    "title": "biome toolchain modern frontend projects",
+    "rank": 30
+  },
+  {
+    "url": "https://reintech.io/blog/prettier-vs-biome-code-formatting-comparison",
+    "title": "prettier vs biome code formatting comparison",
+    "rank": 31
+  },
+  {
+    "url": "https://medium.com/navara/biome-the-faster-lint-and-formatting-alternative-to-prettier-12fcf8b122b9",
+    "title": "Biome: The Next Generation of Code Formatting and Linting",
+    "rank": 32
+  },
+  {
+    "url": "https://flaviocopes.com/biome/",
+    "title": "Biome: one tool for linting and formatting",
+    "rank": 33
+  },
+  {
+    "url": "https://flaviocopes.com/biome.md",
+    "title": "# Biome: one tool for linting and formatting",
+    "rank": 34
+  },
+  {
+    "url": "https://blog.appsignal.com/2025/05/07/migrating-a-javascript-project-from-prettier-and-eslint-to-biomejs.html",
+    "title": "migrating a javascript project from prettier and eslint to biomejs",
+    "rank": 35
+  },
+  {
+    "url": "https://www.dhiwise.com/post/prettier-vs-biome-code-quality-comparison",
+    "title": "prettier vs biome code quality comparison",
+    "rank": 36
+  },
+  {
+    "url": "https://www.pkgpulse.com/guides/best-code-formatting-tools-2026",
+    "title": "best code formatting tools 2026",
+    "rank": 37
+  },
+  {
+    "url": "https://biome.nodejs.cn/blog/biome-wins-prettier-challenge",
+    "title": "biome wins prettier challenge",
+    "rank": 38
+  },
+  {
+    "url": "https://docsearch.algolia.com/mcp/docs/repo/biomejs/biome",
+    "title": "Biome Toolchain",
+    "rank": 39
+  },
+  {
+    "url": "https://deploy-preview-667--biomejs.netlify.app/formatter",
+    "title": "deploy-preview-667--biomejs.netlify.app",
+    "rank": 40
+  },
+  {
+    "url": "https://biomejs.dev/ja/reference/cli",
+    "title": "biomejs.dev",
+    "rank": 41
+  },
+  {
+    "url": "https://biomejs.dev/ru/reference/cli",
+    "title": "biomejs.dev",
+    "rank": 42
+  },
+  {
+    "url": "https://biomejs.dev/reference/cli",
+    "title": "biomejs.dev",
+    "rank": 43
+  },
+  {
+    "url": "https://v1.biomejs.dev/reference/cli",
+    "title": "v1.biomejs.dev",
+    "rank": 44
+  },
+  {
+    "url": "https://tessl.io/registry/tessl/npm-biomejs--biome/files/docs/global-options.md",
+    "title": "global options",
+    "rank": 45
+  },
+  {
+    "url": "https://tessl.io/registry/tessl/npm-biomejs--biome/files/docs/core-commands.md",
+    "title": "core commands",
+    "rank": 46
+  },
+  {
+    "url": "https://biomejs.dev/zh-cn/formatter",
+    "title": "biomejs.dev",
+    "rank": 47
+  },
+  {
+    "url": "https://biomejs.dev/blog/biome-v1/",
+    "title": "biome v1",
+    "rank": 48
+  },
+  {
+    "url": "https://biomejs.dev/internals/changelog/6/",
+    "title": "biomejs.dev",
+    "rank": 49
+  },
+  {
+    "url": "https://biomejs.dev/ja/formatter",
+    "title": "biomejs.dev",
+    "rank": 50
+  },
+  {
+    "url": "https://ghom.gitbook.io/bot.ts/command-line/format",
+    "title": "ghom.gitbook.io",
+    "rank": 51
+  },
+  {
+    "url": "https://main.biomejs.dev/guides/getting-started",
+    "title": "Getting Started",
+    "rank": 52
+  },
+  {
+    "url": "https://biome.nodejs.cn/formatter",
+    "title": "biome.nodejs.cn",
+    "rank": 53
+  },
+  {
+    "url": "https://www.mintlify.com/oxc-project/oxc/api/cli/oxfmt",
+    "title": "www.mintlify.com",
+    "rank": 54
+  },
+  {
+    "url": "https://tessl.io/registry/skills/github/biomejs/biome/formatter-development--formatter-development",
+    "title": "formatter development  formatter development",
+    "rank": 55
+  },
+  {
+    "url": "https://v1.biomejs.dev/formatter",
+    "title": "v1.biomejs.dev",
+    "rank": 56
+  }
+]

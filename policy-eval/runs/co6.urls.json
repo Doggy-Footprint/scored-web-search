@@ -1,0 +1,320 @@
+[
+  {
+    "url": "https://www.itpro.com/software/development/junior-developer-ai-tools-coding-skills",
+    "title": "junior developer ai tools coding skills",
+    "rank": 1,
+    "round": 1
+  },
+  {
+    "url": "https://dev.to/ilyatech/junior-developers-over-reliance-on-ai-coding-assistants-addressing-debugging-and-systems-thinking-202p",
+    "title": "DEV Community",
+    "rank": 2,
+    "round": 1
+  },
+  {
+    "url": "https://www.theregister.com/2025/02/21/opinion_ai_dumber/",
+    "title": "Hey programmers – is AI making us dumber?",
+    "rank": 3,
+    "round": 1
+  },
+  {
+    "url": "https://www.cio.com/article/4120168/is-ai-eradicating-the-junior-developer.html",
+    "title": "Richard Sonnenblick",
+    "rank": 4,
+    "round": 1
+  },
+  {
+    "url": "https://venturebeat.com/technology/is-vibe-coding-ruining-a-generation-of-engineers",
+    "title": "is vibe coding ruining a generation of engineers",
+    "rank": 5,
+    "round": 1
+  },
+  {
+    "url": "https://venturebeat.com/ai/is-vibe-coding-ruining-a-generation-of-engineers",
+    "title": "is vibe coding ruining a generation of engineers",
+    "rank": 6,
+    "round": 1
+  },
+  {
+    "url": "https://dev.to/adioof/junior-devs-using-copilot-are-speedrunning-their-own-irrelevance-3587",
+    "title": "DEV Community",
+    "rank": 7,
+    "round": 1
+  },
+  {
+    "url": "https://thenewstack.io/?p=22822309",
+    "title": "thenewstack.io",
+    "rank": 8,
+    "round": 1
+  },
+  {
+    "url": "https://dev.to/adioof/ai-coding-assistants-make-junior-devs-faster-and-worse-at-the-same-time-1ngp",
+    "title": "DEV Community",
+    "rank": 9,
+    "round": 1
+  },
+  {
+    "url": "https://dev.to/olehvolos/ai-is-ruining-junior-devs-f0b",
+    "title": "DEV Community",
+    "rank": 10,
+    "round": 1
+  },
+  {
+    "url": "https://futurism.com/young-coders-ai-cant-program.md",
+    "title": "young coders ai cant program",
+    "rank": 11,
+    "round": 1
+  },
+  {
+    "url": "https://dev.to/mittal_technologies/ai-coding-assistants-vs-junior-developers-what-actually-happens-in-real-projects-1lcl",
+    "title": "DEV Community",
+    "rank": 12,
+    "round": 1
+  },
+  {
+    "url": "https://thenewstack.io/ai-contrarians-on-the-problems-with-vibe-coding/",
+    "title": "ai contrarians on the problems with vibe coding",
+    "rank": 13,
+    "round": 1
+  },
+  {
+    "url": "https://dev.to/adioof/ai-coding-assistants-are-making-juniors-worse-and-seniors-lazier-1h2g",
+    "title": "DEV Community",
+    "rank": 14,
+    "round": 1
+  },
+  {
+    "url": "https://tutorialsdojo.com/the-rise-of-human-ai-workflows-2/",
+    "title": "AI Coding Assistants Are Changing Junior Developer Learning Habits",
+    "rank": 15,
+    "round": 1
+  },
+  {
+    "url": "https://labs.sogeti.com/junior-developers-in-the-age-of-generative-ai/",
+    "title": "junior developers in the age of generative ai",
+    "rank": 16,
+    "round": 1
+  },
+  {
+    "url": "https://dev.to/mightyurahara/why-most-junior-developers-will-struggle-in-the-ai-era-47fp",
+    "title": "DEV Community",
+    "rank": 17,
+    "round": 1
+  },
+  {
+    "url": "https://www.infoworld.com/article/4125231/ai-use-may-speed-code-generation-but-developers-skills-suffer.html",
+    "title": "ai use may speed code generation but developers skills suffer",
+    "rank": 18,
+    "round": 1
+  },
+  {
+    "url": "https://www.cio.com/article/4125236/ai-use-may-speed-code-generation-but-developers-skills-suffer-2.html",
+    "title": "ai use may speed code generation but developers skills suffer 2",
+    "rank": 19,
+    "round": 1
+  },
+  {
+    "url": "https://dev.to/rawveg/speed-without-stability-34f1",
+    "title": "speed without stability 34f1",
+    "rank": 20,
+    "round": 1
+  },
+  {
+    "url": "https://www.csoonline.com/article/3951403/the-risks-of-entry-level-developers-over-relying-on-ai.html",
+    "title": "the risks of entry level developers over relying on ai",
+    "rank": 21,
+    "round": 1
+  },
+  {
+    "url": "https://leaddev.com/leadership/tech-ceos-reckon-with-impact-junior-developers",
+    "title": "tech ceos reckon with impact junior developers",
+    "rank": 22,
+    "round": 1
+  },
+  {
+    "url": "https://spectrum.ieee.org/vibe-coding",
+    "title": "“Wait! Am I a vibe coder?”",
+    "rank": 23,
+    "round": 1
+  },
+  {
+    "url": "https://dev.to/iamsaadmehmood/why-junior-developers-must-understand-the-code-not-just-ai-and-vibe-coding-26f2",
+    "title": "why junior developers must understand the code not just ai and vibe coding 26f2",
+    "rank": 24,
+    "round": 1
+  },
+  {
+    "url": "https://www.fastcompany.com/91555504/ai-isnt-an-exit-strategy-for-hiring-entry-level-coders",
+    "title": "Fast company logo",
+    "rank": 25,
+    "round": 1
+  },
+  {
+    "url": "https://levelup.gitconnected.com/what-my-sons-vibe-coding-taught-me-about-the-junior-engineer-crisis-a2b003936671",
+    "title": "Member-only story",
+    "rank": 26,
+    "round": 1
+  },
+  {
+    "url": "https://dev.to/zblauser/on-the-vibe-coders-and-their-lies-1m5b",
+    "title": "DEV Community",
+    "rank": 27,
+    "round": 1
+  },
+  {
+    "url": "https://www.c-sharpcorner.com/article/the-truth-about-vibe-coding-why-ai-isnt-destroying-junior-developers-career",
+    "title": "the truth about vibe coding why ai isnt destroying junior developers career",
+    "rank": 28,
+    "round": 1
+  },
+  {
+    "url": "https://dev.to/louis7645/has-vibe-coding-made-junior-developers-better-or-worse-at-learning-software-engineering-2335",
+    "title": "DEV Community",
+    "rank": 29,
+    "round": 1
+  },
+  {
+    "url": "https://appwrite.io/blog/post/can-vibe-coding-replace-junior-developers.md",
+    "title": "can vibe coding replace junior developers",
+    "rank": 30,
+    "round": 1
+  },
+  {
+    "url": "https://hackernoon.com/vibe-coding-is-creating-a-generation-of-unemployable-developers",
+    "title": "vibe coding is creating a generation of unemployable developers",
+    "rank": 31,
+    "round": 1
+  },
+  {
+    "url": "https://javascript.plainenglish.io/is-ai-vibe-coding-secretly-hurting-junior-devs-20854faf93c3",
+    "title": "Member-only story",
+    "rank": 32,
+    "round": 1
+  },
+  {
+    "url": "https://madewithlove.com/blog/vibe-coding-and-the-junior-developer-dilemma.md",
+    "title": "> ## Content Index",
+    "rank": 33,
+    "round": 1
+  },
+  {
+    "url": "https://www.anthropic.com/research/AI-assistance-coding-skills",
+    "title": "AI assistance coding skills",
+    "rank": 34,
+    "round": 2
+  },
+  {
+    "url": "https://www.anthropic.com/news/AI-assistance-coding-skills",
+    "title": "AI assistance coding skills",
+    "rank": 35,
+    "round": 2
+  },
+  {
+    "url": "https://zenodo.org/records/19986404",
+    "title": "Cognitive offloading in the age of AI",
+    "rank": 36,
+    "round": 2
+  },
+  {
+    "url": "https://www.oreilly.com/radar/the-cognitive-shortcut-paradox/",
+    "title": "the cognitive shortcut paradox",
+    "rank": 37,
+    "round": 2
+  },
+  {
+    "url": "https://www.infoq.com/news/2026/02/ai-coding-skill-formation",
+    "title": "ai coding skill formation",
+    "rank": 38,
+    "round": 2
+  },
+  {
+    "url": "https://ide.mit.edu/wp-content/uploads/2026/07/the-hidden-costs-of-coding-with-generative-ai.pdf",
+    "title": "the hidden costs of coding with generative ai",
+    "rank": 39,
+    "round": 2
+  },
+  {
+    "url": "https://www.oreilly.com/radar/building-ai-resistant-technical-debt/",
+    "title": "building ai resistant technical debt",
+    "rank": 40,
+    "round": 2
+  },
+  {
+    "url": "https://thenewstack.io/ai-technical-debt-verification/",
+    "title": "ai technical debt verification",
+    "rank": 41,
+    "round": 2
+  },
+  {
+    "url": "https://dev.to/respect17/the-junior-developer-paradox-why-ai-makes-fundamentals-more-important-not-less-3n6l",
+    "title": "DEV Community",
+    "rank": 42,
+    "round": 2
+  },
+  {
+    "url": "https://hackernoon.com/fundamentals-have-become-more-valuable-thanks-to-ai",
+    "title": "fundamentals have become more valuable thanks to ai",
+    "rank": 43,
+    "round": 2
+  },
+  {
+    "url": "https://itbrief.com.au/story/ai-tools-widen-gap-in-junior-software-engineers-skills",
+    "title": "IT Brief Australia - Technology news for CIOs & IT decision-makers",
+    "rank": 44,
+    "round": 2
+  },
+  {
+    "url": "https://itbrief.com.au/story/senior-developers-doubt-juniors-ai-coding-readiness",
+    "title": "IT Brief Australia - Technology news for CIOs & IT decision-makers",
+    "rank": 45,
+    "round": 2
+  },
+  {
+    "url": "https://arxiv.org/html/2601.20245v1",
+    "title": "License: CC BY-NC-ND 4.0",
+    "rank": 46,
+    "round": 2
+  },
+  {
+    "url": "https://thenextweb.com/news/ai-never-skilling-critical-thinking-research",
+    "title": "Never-skilling: the research says juniors using AI never learn to debug",
+    "rank": 47,
+    "round": 2
+  },
+  {
+    "url": "https://dev.to/rakbro/technical-debt-in-the-ai-era-when-your-assistant-becomes-your-liability-3bd2",
+    "title": "DEV Community",
+    "rank": 48,
+    "round": 2
+  },
+  {
+    "url": "https://dev.to/harsh2644/ai-is-creating-a-new-kind-of-tech-debt-and-nobody-is-talking-about-it-3pm6",
+    "title": "DEV Community",
+    "rank": 49,
+    "round": 2
+  },
+  {
+    "url": "https://devops.com/ai-is-coding-us-into-a-corner/",
+    "title": "TL;DR — Key Takeaways",
+    "rank": 50,
+    "round": 2
+  },
+  {
+    "url": "https://dev.to/nazar-boyko/the-junior-developer-pipeline-is-broken-and-ai-broke-it-1aai/comments",
+    "title": "DEV Community",
+    "rank": 51,
+    "round": 2
+  },
+  {
+    "url": "https://leaddev.com/ai/ai-coding-tools-could-be-breaking-the-junior-engineer-pipeline",
+    "title": "ai coding tools could be breaking the junior engineer pipeline",
+    "rank": 52,
+    "round": 2
+  },
+  {
+    "url": "https://thenewstack.io/ai-coding-tools-reckoning/",
+    "title": "ai coding tools reckoning",
+    "rank": 53,
+    "round": 2
+  }
+]

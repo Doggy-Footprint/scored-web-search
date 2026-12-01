@@ -1,0 +1,475 @@
+{
+ "id": "ac6",
+ "judged_at": "2026-12-01",
+ "question": "Why does fine-tuning a model on a new task make it worse at tasks it already handled?",
+ "mode": "academic",
+ "field": "ai",
+ "expansion_keywords": [
+  {
+   "keyword": "parameter overwriting",
+   "source_url": "https://arxiv.org/html/2601.18699"
+  },
+  {
+   "keyword": "Centered Kernel Alignment",
+   "source_url": "https://arxiv.org/html/2601.18699"
+  },
+  {
+   "keyword": "activation patching",
+   "source_url": "https://arxiv.org/html/2601.18699"
+  },
+  {
+   "keyword": "Semantic Output Drift",
+   "source_url": "https://arxiv.org/html/2601.18699"
+  }
+ ],
+ "judged": [
+  {
+   "url": "https://arxiv.org/pdf/2501.05559",
+   "title": "Forget About It: Mitigating Forgetting Without Replay or Auxiliary Objectives",
+   "rank": 1,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Studies forgetting under sequential fine-tuning and shows parameter averaging mitigates it, with empirical evidence."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2611.34579",
+   "title": "Tune for Retention, Not Just Gain: SFT Forgets Far Less than You Think",
+   "rank": 2,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Directly examines what drives catastrophic forgetting in SFT, showing hyperparameters like learning rate and batch size matter."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2309.10105",
+   "title": "Understanding Catastrophic Forgetting in Language Models via Implicit Inference",
+   "rank": 3,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "ICLR paper explaining forgetting via implicit task inference skewed by fine-tuning, with experiments."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2606.17660",
+   "title": "TuneAhead: Predicting Fine-tuning Performance Before Full Training Begins",
+   "rank": 4,
+   "round": 1,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Predicts fine-tuning performance before training; does not address forgetting of prior tasks."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2505.01016",
+   "title": "Fine-Tuning Without Forgetting: Adaptation of YOLOv8 Preserves COCO Performance",
+   "rank": 5,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "YOLOv8 detector study finding negligible forgetting; on topic but a narrow vision case with little explanation of why forgetting occurs."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2607.14112",
+   "title": "Limits of Reliability and Scaling in Language Models",
+   "rank": 6,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Information-theoretic reliability/scaling paper that touches the spectral mechanics of forgetting only as a side topic."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2412.04503",
+   "title": "A Primer on Large Language Models and their Limitations",
+   "rank": 7,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "General LLM primer; forgetting is at most tangential."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2602.03493",
+   "title": "Least but not Last: Fine-tuning Intermediate Principal Components for Better Performance-Forgetting Trade-Offs",
+   "rank": 8,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Analyzes performance-forgetting trade-offs in LoRA initialization with empirical guidance."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2006.04884",
+   "title": "On the Stability of Fine-tuning BERT: Misconceptions, Explanations, and Strong Baselines",
+   "rank": 9,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "BERT fine-tuning instability paper; argues catastrophic forgetting does not explain instability, so only tangentially relevant."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2501.09223",
+   "title": "Foundations of Large Language Models",
+   "rank": 10,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Introductory LLM textbook chapters; generic coverage with little specific on forgetting."
+  },
+  {
+   "url": "https://arxiv.org/abs/2308.08747v1",
+   "title": "arxiv.org",
+   "rank": 11,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "arXiv abstract page of the empirical study of catastrophic forgetting in LLMs during continual fine-tuning; abstract-only but directly on topic. Older version v1."
+  },
+  {
+   "url": "https://arxiv.org/abs/2308.08747v5",
+   "title": "An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning",
+   "rank": 12,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "arXiv abstract page of the empirical study of catastrophic forgetting in LLMs during continual fine-tuning; abstract-only but directly on topic."
+  },
+  {
+   "url": "https://huggingface.co/papers/2308.08747.md",
+   "title": "An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning",
+   "rank": 13,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Full text of the empirical study of catastrophic forgetting in LLM continual instruction tuning, with experiments and analysis."
+  },
+  {
+   "url": "https://arxiv.org/abs/2406.04836?context=cs",
+   "title": "arxiv.org",
+   "rank": 14,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "arXiv abstract page for a paper linking loss-landscape flatness to catastrophic forgetting in LLM tuning and proposing SAM as mitigation; on topic, abstract only."
+  },
+  {
+   "url": "https://aclanthology.org/2024.findings-emnlp.249/",
+   "title": "2024.findings emnlp.249",
+   "rank": 17,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "ACL Anthology entry for the Findings of EMNLP paper on why forgetting happens (loss-landscape flatness) in LLM tuning; page carries abstract plus metadata boilerplate."
+  },
+  {
+   "url": "https://arxiv.org/abs/2308.08747v4",
+   "title": "An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning",
+   "rank": 18,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "arXiv abstract page of the empirical study of catastrophic forgetting in LLMs during continual fine-tuning; abstract-only but directly on topic. Older version v4."
+  },
+  {
+   "url": "https://arxiv.org/abs/2406.04836v1",
+   "title": "arxiv.org",
+   "rank": 19,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "arXiv abstract page for a paper linking loss-landscape flatness to catastrophic forgetting in LLM tuning and proposing SAM as mitigation; on topic, abstract only. Older version v1 duplicate of the same paper."
+  },
+  {
+   "url": "https://arxiv.org/abs/2601.18699v1",
+   "title": "arxiv.org",
+   "rank": 21,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "arXiv abstract page only; names gradient interference and representational drift but gives no detail beyond the abstract."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2601.18699",
+   "title": "Mechanistic Analysis of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning",
+   "rank": 22,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Mechanistic study of catastrophic forgetting in LLM continual fine-tuning, directly explaining where and why forgetting occurs (attention/MLP drift)."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2603.06610",
+   "title": "arxiv.org",
+   "rank": 23,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "CapTrack large-scale empirical study of forgetting in LLM post-training across algorithms and model families; directly on topic."
+  },
+  {
+   "url": "https://arxiv.org/html/2601.18699",
+   "title": "Mechanistic Analysis of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning",
+   "rank": 24,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Full-text HTML of the mechanistic forgetting paper with layer-wise drift, CKA and attention-entropy evidence."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2511.20104",
+   "title": "The Devil in the Details: Emergent Misalignment, Format and Coherence in Open-Weights LLMs",
+   "rank": 25,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Emergent misalignment replication after fine-tuning on insecure code; related side effect but not about forgetting of prior tasks."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2610.11132",
+   "title": "SFT-as-Context Mitigates Forgetting in Supervised Fine-Tuning",
+   "rank": 26,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Proposes a training-free mitigation for SFT forgetting; on topic but focuses on the fix rather than explaining the cause."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2605.26097",
+   "title": "Forgetting in Language Models: Capacity, Optimization, and Self-Generated Replay",
+   "rank": 27,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Paper attributing forgetting to model capacity and optimization (learning rate) with replay mitigation; directly explains causes."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2510.17776",
+   "title": "Mapping Post-Training Forgetting in Language Models at Scale",
+   "rank": 28,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Large-scale sample-wise measurement of post-training forgetting across stages and scales; substantive empirical evidence."
+  },
+  {
+   "url": "https://arxiv.org/html/2602.07892v1",
+   "title": "Safety Alignment as Continual Learning: Mitigating the Alignment Tax via Orthogonal Gradient Projection",
+   "rank": 29,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Frames the alignment tax as continual-learning forgetting from sequential alignment and proposes gradient projection; directly relevant."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2509.03871",
+   "title": "A Comprehensive Survey on Trustworthiness in Reasoning with Large Language Models",
+   "rank": 30,
+   "round": 1,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Survey on trustworthiness of LLM reasoning; does not address forgetting after fine-tuning."
+  },
+  {
+   "url": "https://arxiv.org/abs/2305.16742v1",
+   "title": "arxiv.org",
+   "rank": 34,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "arXiv abstract page for a parameter-efficient fine-tuning method; abstract only, never addresses forgetting of earlier tasks."
+  },
+  {
+   "url": "https://arxiv.org/html/2502.15975v3",
+   "title": "Sparsity May Be All You Need",
+   "rank": 36,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Full paper on sparse random parameter adaptation for PEFT; no discussion of forgetting, so only tangential to the question."
+  },
+  {
+   "url": "https://huggingface.co/papers/2311.03099.md",
+   "title": "Absorbing Abilities from Homologous Models as a Free Lunch",
+   "rank": 37,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "DARE/Super Mario paper on delta-parameter sparsification and model merging; on adjacent ground but does not explain why fine-tuning degrades prior abilities."
+  },
+  {
+   "url": "https://neurips.cc/virtual/2026/179983",
+   "title": "Does the Deep-Layer Alignment Collapse Predict Anything? Representation vs. Behavior in Low-Rank and Full Fine-Tuning",
+   "rank": 42,
+   "round": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "NeurIPS 2026 poster abstract reporting measured LoRA vs full fine-tuning forgetting (19.7 vs 15.3 points) and showing representation-gap metrics do not predict behaviour."
+  },
+  {
+   "url": "https://arxiv.org/html/2503.07399v3",
+   "title": "Exploring Representation Invariance in Finetuning",
+   "rank": 47,
+   "round": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "arXiv HTML of a paper on preserving pretrained representations during finetuning (RIFT); documents representation vanishing and generalizability loss, but is mainly a regularization method paper."
+  },
+  {
+   "url": "https://arxiv.org/html/2605.20296v1",
+   "title": "License: CC BY 4.0",
+   "rank": 52,
+   "round": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "arXiv paper on fine-tuning-induced catastrophic forgetting with a spectral analysis of the weight update and 14-setting experiments, directly on topic."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://arxiv.org/pdf/2401.05605.pdf",
+   "reason": "PDF not extracted by pagetext and WebFetch returned only binary stream data"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2501.13669",
+   "reason": "PDF not extracted by pagetext and WebFetch returned only binary stream data"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2308.08747",
+   "reason": "PDF not extracted by pagetext and WebFetch returned only binary stream data"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2502.15975v1",
+   "reason": "PDF text not extracted by pagetext and WebFetch returned only raw PDF binary"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2305.16742.pdf",
+   "reason": "PDF text not extracted by pagetext and WebFetch returned only raw PDF binary"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2502.15975.pdf",
+   "reason": "PDF text not extracted by pagetext and WebFetch returned only raw PDF binary"
+  },
+  {
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12511494",
+   "reason": "PDF text not extracted by pagetext and WebFetch returned only raw PDF binary"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2312.00700v3",
+   "reason": "PDF text not extracted by pagetext and WebFetch returned only raw PDF binary"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2307.16851",
+   "reason": "PDF text not extracted by pagetext and WebFetch returned only raw PDF binary"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2509.16596",
+   "reason": "PDF text not extracted by pagetext and WebFetch returned only raw PDF binary"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2503.07399v3",
+   "reason": "PDF not extracted by pagetext or WebFetch (compressed binary)"
+  },
+  {
+   "url": "https://neurips.cc/virtual/2026/159097",
+   "reason": "Page not found (404 page)"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2410.21582",
+   "reason": "PDF not extracted by pagetext or WebFetch (compressed binary)"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2402.02868",
+   "reason": "PDF not extracted by pagetext or WebFetch (compressed binary)"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2611.31511",
+   "reason": "PDF not extracted by pagetext or WebFetch (compressed binary)"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2510.08513",
+   "reason": "PDF not extracted by pagetext or WebFetch (compressed binary)"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2203.13381",
+   "reason": "PDF not extracted by pagetext or WebFetch (compressed binary)"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2209.08010",
+   "reason": "PDF not extracted by pagetext or WebFetch (compressed binary)"
+  },
+  {
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/74fc5575632191d96881d8015f79dde3-Paper-Conference.pdf",
+   "reason": "PDF not extracted by pagetext; WebFetch returned only raw binary, no text."
+  }
+ ]
+}

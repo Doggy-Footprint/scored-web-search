@@ -1,0 +1,566 @@
+{
+ "id": "co1",
+ "judged_at": "2026-12-01",
+ "question": "What do practitioners say about whether AI coding assistants actually improve their productivity?",
+ "mode": "community-opinion",
+ "field": "opinion",
+ "judged": [
+  {
+   "url": "https://arxiv.org/html/2602.03593v1",
+   "title": "arxiv.org",
+   "rank": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "ICSE-SEIP 2026 paper on developer perspectives on AI assistant productivity and how to measure it, with practitioner data."
+  },
+  {
+   "url": "https://arxiv.org/html/2602.03593",
+   "title": "arxiv.org",
+   "rank": 2,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Same ICSE-SEIP 2026 paper as rank 1 (unversioned arXiv URL); practitioner perspectives on productivity."
+  },
+  {
+   "url": "https://arxiv.org/html/2410.12944v2",
+   "title": "How much does AI impact development speed?",
+   "rank": 3,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Google RCT with 96 engineers estimating about 21% time-on-task reduction; primary empirical evidence, though Google sells the AI features."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2611.21632",
+   "title": "Fragmented Markers, Mixed Results: A Systematic Review of AI Coding Assistants and Developer Productivity",
+   "rank": 5,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Systematic review of AI coding assistants and developer productivity finding mixed, mostly perception-based positive evidence."
+  },
+  {
+   "url": "https://arxiv.org/html/2605.23135",
+   "title": "License: CC BY 4.0",
+   "rank": 6,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Longitudinal survey of 95 professional engineers on perceived productivity and the productivity-experience paradox."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2412.06603",
+   "title": "Examining the Use and Impact of an AI Code Assistant on Developer Productivity and Experience in the Enterprise",
+   "rank": 7,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "IBM survey of 669 developers on watsonx Code Assistant productivity impact; first-hand but IBM sells the tool."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2605.23135",
+   "title": "The Impact of AI Coding Assistants on Software Engineering: A Longitudinal Study",
+   "rank": 8,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "PDF version of the longitudinal TOSEM study on AI assistants, productivity perceptions and experience."
+  },
+  {
+   "url": "https://dspace.ankara.edu.tr/bitstreams/59a6c90a-cb27-4358-9fd4-be73e8f08f78/download",
+   "title": "dspace.ankara.edu.tr",
+   "rank": 9,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Master's thesis with survey of 54 users at one company on AI agent productivity; on topic but small and low-tier."
+  },
+  {
+   "url": "https://arxiv.org/html/2601.10258v1",
+   "title": "arxiv.org",
+   "rank": 10,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Longitudinal analysis of developer IDE logs on AI assistant use by JetBrains researchers; behavioral evidence, publisher sells AI assistant."
+  },
+  {
+   "url": "https://github.blog/news-insights/research/research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness)",
+   "title": "Research: quantifying GitHub Copilot’s impact on developer productivity and happiness",
+   "rank": 11,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "GitHub's own research write-up with a 2,000+ developer survey and a controlled task experiment on Copilot productivity and satisfaction; substantive data, though vendor-published (near-duplicate of other URLs)."
+  },
+  {
+   "url": "https://github.blog/2023-07-11-research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness/",
+   "title": "Research: quantifying GitHub Copilot’s impact on developer productivity and happiness",
+   "rank": 12,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "GitHub's own research write-up with a 2,000+ developer survey and a controlled task experiment on Copilot productivity and satisfaction; substantive data, though vendor-published (near-duplicate of other URLs)."
+  },
+  {
+   "url": "https://github.blog/news-insights/research/research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness/",
+   "title": "Research: quantifying GitHub Copilot’s impact on developer productivity and happiness",
+   "rank": 13,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "GitHub's own research write-up with a 2,000+ developer survey and a controlled task experiment on Copilot productivity and satisfaction; substantive data, though vendor-published (near-duplicate of other URLs)."
+  },
+  {
+   "url": "https://github.blog/2023-09-27-research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness/",
+   "title": "Research: quantifying GitHub Copilot’s impact on developer productivity and happiness",
+   "rank": 14,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "GitHub's own research write-up with a 2,000+ developer survey and a controlled task experiment on Copilot productivity and satisfaction; substantive data, though vendor-published (near-duplicate of other URLs)."
+  },
+  {
+   "url": "https://github.blog/2023-09-07-research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness/",
+   "title": "Research: quantifying GitHub Copilot’s impact on developer productivity and happiness",
+   "rank": 15,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "GitHub's own research write-up with a 2,000+ developer survey and a controlled task experiment on Copilot productivity and satisfaction; substantive data, though vendor-published (near-duplicate of other URLs)."
+  },
+  {
+   "url": "https://github.blog/2023-10-10-research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness/",
+   "title": "Research: quantifying GitHub Copilot’s impact on developer productivity and happiness",
+   "rank": 16,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "GitHub's own research write-up with a 2,000+ developer survey and a controlled task experiment on Copilot productivity and satisfaction; substantive data, though vendor-published (near-duplicate of other URLs)."
+  },
+  {
+   "url": "https://github.blog/2024-06-12-research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness/",
+   "title": "Research: quantifying GitHub Copilot’s impact on developer productivity and happiness",
+   "rank": 17,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "GitHub's own research write-up with a 2,000+ developer survey and a controlled task experiment on Copilot productivity and satisfaction; substantive data, though vendor-published (near-duplicate of other URLs)."
+  },
+  {
+   "url": "https://github.blog/2024-06-26-research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness/",
+   "title": "Research: quantifying GitHub Copilot’s impact on developer productivity and happiness",
+   "rank": 18,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "GitHub's own research write-up with a 2,000+ developer survey and a controlled task experiment on Copilot productivity and satisfaction; substantive data, though vendor-published (near-duplicate of other URLs)."
+  },
+  {
+   "url": "https://github.blog/2022-09-07-research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness/",
+   "title": "Research: quantifying GitHub Copilot’s impact on developer productivity and happiness",
+   "rank": 19,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "GitHub's own research write-up with a 2,000+ developer survey and a controlled task experiment on Copilot productivity and satisfaction; substantive data, though vendor-published (near-duplicate of other URLs)."
+  },
+  {
+   "url": "https://github.blog/2023-09-07-research-how-github-copilot-helps-improve-developer-productivity/",
+   "title": "Research: How GitHub Copilot helps improve developer productivity",
+   "rank": 20,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Vendor blog summary of an earlier, smaller Copilot productivity study (2,000-dev survey plus telemetry); on topic but short, early and first-party."
+  },
+  {
+   "url": "https://dev.to/uno-platform/any-devs-actually-getting-a-leg-up-using-ai-tools-265b",
+   "title": "DEV Community",
+   "rank": 21,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Summary of a 400-post r/ExperiencedDevs thread with quoted practitioner views on AI tool usefulness; first-hand opinion evidence (author sells dev productivity tooling but does not promote it here)."
+  },
+  {
+   "url": "https://www.remio.ai/post/reddit-users-say-ai-coding-productivity-depends-on-the-task",
+   "title": "top of page",
+   "rank": 22,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Second-hand write-up of a Reddit thread with some time-log examples, but unverifiable and secondary."
+  },
+  {
+   "url": "https://arxiv.org/html/2601.20112v1",
+   "title": "arxiv.org",
+   "rank": 23,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "IBM survey of 57 enterprise developers plus review of 35 surveys on AI coding assistant usage and effects; empirical practitioner data."
+  },
+  {
+   "url": "https://www.sitepoint.com/community/t/is-ai-actually-improving-software-development-productivity/488836",
+   "title": "Is AI Actually Improving Software Development Productivity?",
+   "rank": 24,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Forum thread of practitioners discussing real experience with AI productivity, including downsides and review bottleneck; short but directly on topic."
+  },
+  {
+   "url": "https://addyo.substack.com/p/the-reality-of-ai-assisted-software",
+   "title": "The reality of AI-Assisted software engineering productivity",
+   "rank": 25,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Addy Osmani analysis synthesizing Stack Overflow survey and studies on AI productivity with informed commentary."
+  },
+  {
+   "url": "https://www.docker.com/blog/ai-productivity-divide-developers-5x-faster/",
+   "title": "Guest Contributor",
+   "rank": 26,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Practitioner-written analysis on why AI productivity gains vary, citing studies and sentiment data; on Docker blog but not promoting a product."
+  },
+  {
+   "url": "https://www.docker.com/blog/ai-productivity-divide/",
+   "title": "Guest Contributor",
+   "rank": 27,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Same Docker guest article at an alternate URL; same substantive analysis."
+  },
+  {
+   "url": "https://www.docker.com/?p=81936",
+   "title": "Guest Contributor",
+   "rank": 28,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Same Docker guest article at a shortlink URL; same substantive analysis."
+  },
+  {
+   "url": "https://dev.to/kevinasutton/whats-the-most-impressive-technical-result-youve-achieved-using-ai-powered-coding-assistants-4gp1",
+   "title": "DEV Community",
+   "rank": 30,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "DEV discussion prompt with no answers, only author bio of a consulting firm and unrelated post listings."
+  },
+  {
+   "url": "https://dev.to/sylwia-lask/how-are-developers-actually-using-ai-at-work-4g9c/comments",
+   "title": "DEV Community",
+   "rank": 31,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "DEV comment thread where practitioners share first-hand experience of AI at work (greenfield vs legacy, documentation), directly on the question."
+  },
+  {
+   "url": "https://dev.to/mandyai/ai-coding-assistants-in-2026-a-developers-real-world-testing-guide-47kl",
+   "title": "DEV Community",
+   "rank": 32,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Single-author blog claiming 1.5-2x gains from a year of use, anecdotal with no data."
+  },
+  {
+   "url": "https://www.producthunt.com/p/vibecoding/when-did-using-an-ai-coding-assistant-stop-saving-you-time-and-actually-start-wasting-it",
+   "title": "When did using an AI coding assistant stop saving you time and actually start wasting it?",
+   "rank": 34,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Product Hunt thread with several practitioners describing concrete cases where AI assistants wasted time and their rules for when to stop."
+  },
+  {
+   "url": "https://newsletter.pragmaticengineer.com/p/ai-coding-tools?open=false",
+   "title": "ai coding tools",
+   "rank": 36,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Pragmatic Engineer 2023 survey writeup of 170 developers on Copilot/ChatGPT productivity; relevant but dated and paywalled."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2507.09089",
+   "title": "arxiv.org",
+   "rank": 38,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "METR randomized controlled trial paper finding experienced developers 19% slower with AI tools; primary evidence."
+  },
+  {
+   "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+   "title": "metr.org",
+   "rank": 40,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "METR blog summarizing its RCT showing a 19% slowdown and perception gap; primary research."
+  },
+  {
+   "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/?stream=top",
+   "title": "Forecasted vs observed slowdown chart",
+   "rank": 41,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "METR RCT primary write-up: experienced devs 19% slower with AI despite believing faster."
+  },
+  {
+   "url": "https://metr.org/blog/2025-07-10-early-2025-AI-experienced-os-dev-study",
+   "title": "Forecasted vs observed slowdown chart",
+   "rank": 42,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Same METR RCT primary write-up (duplicate URL variant)."
+  },
+  {
+   "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/%20",
+   "title": "Forecasted vs observed slowdown chart",
+   "rank": 43,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Same METR RCT primary write-up (duplicate URL variant)."
+  },
+  {
+   "url": "https://techcrunch.com/2025/07/11/ai-coding-tools-may-not-speed-up-every-developer-study-shows",
+   "title": "ai coding tools may not speed up every developer study shows",
+   "rank": 44,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "TechCrunch second-hand report of the METR study; accurate but no new evidence."
+  },
+  {
+   "url": "https://tech.yahoo.com/ai/articles/ai-slows-down-experienced-software-140151768.html",
+   "title": "New on Yahoo",
+   "rank": 45,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Reuters wire report on the METR study; second-hand."
+  },
+  {
+   "url": "https://languagelog.ldc.upenn.edu/nll/?p=69993",
+   "title": "The effect of AI tools on coding",
+   "rank": 46,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Language Log blog post commenting on the METR study; second-hand with some informed commentary."
+  },
+  {
+   "url": "https://metr.org/blog/2026-02-24-uplift-update/",
+   "title": "2026 02 24 uplift update",
+   "rank": 47,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "METR follow-up on late-2025 tools and changed experiment design; primary evidence on productivity measurement."
+  },
+  {
+   "url": "https://newsletter.pragmaticengineer.com/p/ai-impact-on-software-engineers-part-2?open=false",
+   "title": "ai impact on software engineers part 2",
+   "rank": 48,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Pragmatic Engineer analysis of a 900+ practitioner survey on AI tool tradeoffs; first-hand data (partly paywalled)."
+  },
+  {
+   "url": "https://builtin.com/articles/ai-coding-productivity-paradox",
+   "title": "Code Production Is Faster Than Ever. Why Isn’t Productivity Booming?",
+   "rank": 52,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "First-hand practitioner/engineering-lead account that AI tools raised code volume but not delivery speed, with measurement advice."
+  },
+  {
+   "url": "https://www.techradar.com/pro/security/ai-coding-tools-are-now-the-default-top-engineering-teams-double-their-output-as-nearly-two-thirds-of-code-production-shifts-to-ai-generation-and-could-reach-90-within-a-year",
+   "title": "ai coding tools are now the default top engineering teams double their output as nearly two thirds of code production shifts to ai generation and could reach 90 within a year",
+   "rank": 54,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "News write-up of vendor (Jellyfish) data on output gains; second-hand and about throughput, not practitioner opinion."
+  },
+  {
+   "url": "https://gitkraken.com/reports/state-of-ai",
+   "title": "The State of AI In Engineering",
+   "rank": 55,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "GitKraken survey of 554 users showing 84% feel more productive; relevant but vendor-run survey of its own community."
+  },
+  {
+   "url": "https://philippdubach.com/posts/93-of-developers-use-ai-coding-tools.-productivity-hasnt-moved./index.md",
+   "title": "philippdubach.com",
+   "rank": 56,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Analysis synthesizing METR trial, DORA and review bottleneck on whether AI improves productivity."
+  },
+  {
+   "url": "https://dev.to/rahulxsingh/28-best-ai-developer-productivity-tools-2026-1cek",
+   "title": "Why AI developer productivity matters",
+   "rank": 57,
+   "judgment": "junk",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Listicle of AI tools promoting products, little evidence on productivity."
+  },
+  {
+   "url": "https://dev.to/superdots/best-ai-tools-for-software-development-in-2026-10-developer-tools-ranked-1aao",
+   "title": "DEV Community",
+   "rank": 58,
+   "judgment": "junk",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Tool-ranking roundup with pricing, marketing-style, not about practitioner productivity experience."
+  },
+  {
+   "url": "https://jellyfish.co/2026-state-of-engineering-management/",
+   "title": "2026  |  Jellyfish Research",
+   "rank": 59,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Jellyfish survey of 636 engineers reporting self-assessed gains; vendor report, mostly perception data."
+  },
+  {
+   "url": "https://newsletter.getdx.com/p/ai-assisted-engineering-q1-2026-impact",
+   "title": "AI Impact Report: Q1 2026",
+   "rank": 60,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "DX report of data from 400+ companies on AI adoption and productivity impact, though a vendor newsletter preview."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/musolffdemireryang.pdf",
+   "reason": "FTC PDF returns Page Not Found (404) in pagetext and WebFetch."
+  },
+  {
+   "url": "https://www.arxiv.org/pdf/2601.20112",
+   "reason": "PDF not extracted by pagetext; WebFetch returned only metadata, no body text."
+  },
+  {
+   "url": "https://thenewstack.io/tales-from-production-how-real-world-coders-are-using-ai/",
+   "reason": "Cloudflare challenge via pagetext; WebFetch returned 403."
+  },
+  {
+   "url": "https://dev.to/builtbyzac/an-honest-look-at-ai-coding-tools-after-a-year-of-daily-use-10c5",
+   "reason": "404 page not found."
+  },
+  {
+   "url": "https://feddit.it/post/21721895/15745987",
+   "reason": "Anubis bot-protection page; WebFetch also denied."
+  },
+  {
+   "url": "https://web3.arxiv.org/pdf/2507.09089",
+   "reason": "No usable text; WebFetch host not found (duplicate of rank 38)."
+  },
+  {
+   "url": "https://thenewstack.io/ai-productivity-measurement-gap/",
+   "reason": "Cloudflare challenge page via pagetext; WebFetch returned 403."
+  },
+  {
+   "url": "https://dev.to/iniyarajan86/ai-tools-for-software-engineers-2026-performance-guide-jno",
+   "reason": "404 page not found from both pagetext and WebFetch."
+  },
+  {
+   "url": "https://dev.to/johalputt/benchmark-which-ai-coding-assistants-actually-improve-senior-engineer-productivity-2026-55c3",
+   "reason": "404 page not found on both fetches"
+  },
+  {
+   "url": "https://thenewstack.io/?p=22832960",
+   "reason": "403/Cloudflare block on both fetches"
+  }
+ ]
+}

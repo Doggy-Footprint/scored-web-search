@@ -1,0 +1,518 @@
+{
+ "id": "co3",
+ "judged_at": "2026-12-01",
+ "question": "What is the community reaction to recent open-weight model licensing changes?",
+ "mode": "community-opinion",
+ "field": "opinion",
+ "judged": [
+  {
+   "url": "https://dasroot.net/posts/2026/05/navigating-ai-model-licensing-shift/",
+   "title": "Navigating the Licensing Landscape Shift in Open-Source AI Models",
+   "rank": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Thin, possibly auto-generated overview of MiniMax M2.7 license shift with brief community-reaction mention.",
+   "truncated": false
+  },
+  {
+   "url": "https://spectrum.ieee.org/open-ai-models",
+   "title": "open ai models",
+   "rank": 2,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "IEEE Spectrum piece on OpenAI's GPT-OSS vs Meta leadership; only tangential to licensing-change reaction."
+  },
+  {
+   "url": "https://www.techtarget.com/it-infrastructure/feature/A-legal-minefield-Open-source-licensing-for-AI-models",
+   "title": "A legal minefield: Open source licensing for AI models",
+   "rank": 3,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "TechTarget feature with expert quotes on AI licensing and OpenMDW; legal framing, little community reaction."
+  },
+  {
+   "url": "https://decrypt.co/364225/minimax-m27-agent-model-license-change",
+   "title": "minimax m27 agent model license change",
+   "rank": 4,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Decrypt report on MiniMax M2.7 license change with community backlash and the vendor's response."
+  },
+  {
+   "url": "https://decrypt.co/364225/minimax-m27-agent-license",
+   "title": "minimax m27 agent license",
+   "rank": 5,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Same Decrypt article on MiniMax M2.7 license change and community backlash (duplicate URL variant)."
+  },
+  {
+   "url": "https://dev.to/alanwest/open-weight-ai-model-licenses-compared-what-minimaxs-controversy-means-for-you-37j",
+   "title": "DEV Community",
+   "rank": 6,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Developer blog comparing open-weight licenses after the MiniMax controversy; first-hand but opinion-lite and second-hand on reaction."
+  },
+  {
+   "url": "https://www.techtarget.com/searchapparchitecture/feature/The-industry-is-trying-to-fix-AI-model-licensings-legal-minefield",
+   "title": "A legal minefield: Open source licensing for AI models",
+   "rank": 7,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Same TechTarget licensing article under a different URL; legal framing, little community reaction."
+  },
+  {
+   "url": "https://lwn.net/Articles/1089251/",
+   "title": "lwn.net",
+   "rank": 8,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "LWN report on OSI community discussion of the OpenMDW license, with named participants' objections."
+  },
+  {
+   "url": "https://pytorch.org/blog/the-open-source-legacy-and-ais-licensing-challenge/",
+   "title": "the open source legacy and ais licensing challenge",
+   "rank": 9,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "PyTorch Foundation 2025 announcement promoting OpenMDW; advocacy, no community reaction."
+  },
+  {
+   "url": "https://techcrunch.com/?p=2980685",
+   "title": "techcrunch.com",
+   "rank": 10,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "TechCrunch March 2025 article quoting developers' complaints on Gemma/Llama licenses; relevant but dated."
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50109059",
+   "title": "Hacker Newsnew | past | comments | ask | show | jobs | submitlogin",
+   "rank": 11,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Single HN comment subthread debating what 'open weights' means; on topic only tangentially, no reaction to specific licence changes."
+  },
+  {
+   "url": "https://forkast.news/?p=132062",
+   "title": "forkast.news",
+   "rank": 14,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Analysis of converging $20M revenue-gate licences (Mistral, StepFun); informative on licence terms but not community reaction."
+  },
+  {
+   "url": "https://dev.to/aidabbler/minimax-open-sourced-a-frontier-video-model-with-a-territory-restricted-license-thats-the-real-4p37",
+   "title": "DEV Community",
+   "rank": 15,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Dev blog opinion on MiniMax video model's territory-restricted licence; single-author, reportedly sourced, thin on reaction."
+  },
+  {
+   "url": "https://simonwillison.net/tags/janky-licenses/",
+   "title": "Simon Willison’s Weblog",
+   "rank": 16,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Simon Willison's tagged posts tracking and critiquing open-weight licence changes (Kimi K3 etc.); informed first-hand commentary."
+  },
+  {
+   "url": "https://byteiota.com/qwen-image-2-1-open-weights-come-with-a-license-trap/",
+   "title": "NewsAI & Development",
+   "rank": 17,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Second-hand news piece on Qwen-Image-2.1 licence change citing HN/Hugging Face backlash; on topic but secondary and promotional in tone."
+  },
+  {
+   "url": "https://buttondown.com/lobsterblog/archive/the-license-layer-6a7a/",
+   "title": "the license layer 6a7a",
+   "rank": 18,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Newsletter analysis of MiniMax M3.1-Flash community licence terms and what they imply for open-weight norms; substantive and first-hand."
+  },
+  {
+   "url": "https://simonwillison.net/2025/Apr/20/janky-license/",
+   "title": "20th April 2025",
+   "rank": 19,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short 2025 note by Simon Willison on Llama's licence being a liability; informed but brief and dated."
+  },
+  {
+   "url": "https://salsa.debian.org/lumin/gr-ai-dfsg/-/issues/3",
+   "title": "salsa.debian.org",
+   "rank": 22,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Debian DFSG-for-AI issue comment noting some weight licenses (e.g. EXAONE) are non-free; one expert comment, thin on community reaction to recent changes."
+  },
+  {
+   "url": "https://lwn.net/SubscriberLink/1089251/fe6ec26152e704ef/",
+   "title": "lwn.net",
+   "rank": 23,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "LWN article (Aug 2026) on the OpenMDW license proposal at OSI with quoted expert objections; direct evidence of community reaction to model licensing."
+  },
+  {
+   "url": "https://0dev.duckdns.org/en/posts/reddit-post-calls-for-boycotting-closed-cloud-ai-in-favor-of-open",
+   "title": "~/OPEN SOURCE /reddit-post-calls-for-boycotting-closed-cloud-ai-in-favor-of-open",
+   "rank": 27,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short aggregator summary of a Reddit post about boycotting closed AI; no licensing-change substance."
+  },
+  {
+   "url": "https://singularitymoments.com/content/dario-amodei-just-tried-to-rewrite-history-on-open-weight-ai-and-nobody-is-buying-it/",
+   "title": "The open-source community is calling BS on Anthropic's latest regulatory crusade",
+   "rank": 28,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Opinionated blog rehashing r/LocalLLaMA reaction to Anthropic's open-weights policy; about regulation rather than licensing, second-hand and sensational."
+  },
+  {
+   "url": "https://0dev.duckdns.org/en/posts/proposed-reddit-rule-to-tag-ai-models-lacking-publicly-released-weights",
+   "title": "~/AI COMMUNITY/proposed-reddit-rule-to-tag-ai-models-lacking-publicly-released-weights",
+   "rank": 29,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Aggregator stub about a proposed subreddit tagging rule; boilerplate background, off the licensing question."
+  },
+  {
+   "url": "https://opensource.org/?p=281570",
+   "title": "State of the Source at ATO 2025: State of the “Open” AI",
+   "rank": 30,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "OSI write-up of an academic talk analysing how ~20k Hugging Face models use 'open' and their licenses; relevant data on openness and licensing."
+  },
+  {
+   "url": "https://opensource.org/blog/state-of-the-source-at-ato-2025-state-of-the-open-ai",
+   "title": "State of the Source at ATO 2025: State of the “Open” AI",
+   "rank": 31,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Conference-talk summary analysing how Hugging Face models use \"open\" and licenses; relevant to licensing but not community reaction to recent changes."
+  },
+  {
+   "url": "https://feeds.simonwillison.net/tags/janky-licenses",
+   "title": "Simon Willison’s Weblog",
+   "rank": 32,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Informed first-hand commentary on recent open-weight licence changes (Kimi K3, K2 modified MIT) and their deviation from OSI definition."
+  },
+  {
+   "url": "https://www.outlookbusiness.com/artificial-intelligence/elon-musks-xai-open-sources-grok-25-but-license-restrictions-spark-debate-on-openness",
+   "title": "Elon Musk's xAI Open-Sources Grok 2.5, But License Restrictions Spark Debate on Openness",
+   "rank": 33,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short news piece on Grok 2.5 weights and restrictive licence with one engineer quote; thin and dated Aug 2025."
+  },
+  {
+   "url": "https://itsfoss.com/news/open-source-definition-ai.md",
+   "title": "> ## Content Index",
+   "rank": 35,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2023 news piece on Llama 2 licence not meeting OSD; outdated for \"recent\" changes."
+  },
+  {
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/07/09/us-crackdown-on-top-ai-fuels-open-source-surge",
+   "title": "US crackdown on top AI fuels open-source surge",
+   "rank": 36,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Wire article on open vs closed AI demand after US restrictions; about open-model adoption, not licensing changes."
+  },
+  {
+   "url": "https://opensource.org/?p=121585",
+   "title": "Meta’s LLaMa license is still not Open Source",
+   "rank": 38,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "OSI opinion piece criticising Llama 3.x licence terms with specific OSD failures and a call to the community; direct community reaction though Feb 2025."
+  },
+  {
+   "url": "https://www.theregister.com/2023/07/21/llama_is_not_open_source/",
+   "title": "This article is more than 1 year old",
+   "rank": 39,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2023 opinion on Llama 2 licence with community quotes; on topic but outdated."
+  },
+  {
+   "url": "https://opensource.org/blog/metas-llama-2-license-is-not-open-source",
+   "title": "Meta’s LLaMa license is not Open Source",
+   "rank": 41,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "OSI opinion that Llama 2 license is not open source; informed but 2023 and about a past license."
+  },
+  {
+   "url": "https://opensource.org/?p=4436",
+   "title": "Meta’s LLaMa license is not Open Source",
+   "rank": 42,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Duplicate of the 2023 OSI post on Llama 2 license; same assessment."
+  },
+  {
+   "url": "https://ai.meta.com/llama/license/",
+   "title": "Llama 2 Community License Agreement",
+   "rank": 43,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Primary Llama 2 license text; no community reaction and outdated."
+  },
+  {
+   "url": "https://fortune.com/2023/07/18/meta-llama-2-ai-open-source-700-million-mau/",
+   "title": "Meta’s new A.I. is an open-source breakthrough with fine print to freeze out competitors",
+   "rank": 45,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2023 Fortune report with analyst quotes on Llama 2 700M MAU clause; dated and not recent."
+  },
+  {
+   "url": "https://writing.kemitchell.com/2024/07/24/Llama-3-versus-Llama-3-1-License",
+   "title": "Llama 3 versus LLama 3.1 License Termshandy redline and takeaways",
+   "rank": 46,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Lawyer redline of Llama 3 vs 3.1 license with takeaways; informed analysis but 2024 and not community reaction."
+  },
+  {
+   "url": "https://lemmy.world/comment/4936549",
+   "title": "lemmy.world",
+   "rank": 47,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Lemmy post linking a 2023 Verge article on Llama 2 licensing with an off-topic comment tangent."
+  },
+  {
+   "url": "https://deepinfra.com/blog/open-weight-model-licenses",
+   "title": "DeepInfra raises $107M Series B to scale the inference cloud — read the announcement",
+   "rank": 49,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Inference-provider blog on 2026 open-weight license trends and checks; useful overview but sells inference and is not community reaction."
+  },
+  {
+   "url": "https://redmonk.com/sogrady/2026/09/03/open-weight-models/",
+   "title": "open weight models",
+   "rank": 50,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "RedMonk 2026 analyst piece on open weight models, including licensing dimensions; informed and recent."
+  },
+  {
+   "url": "https://www.cooley.com/news/insight/2026/2026-08-12-unlocking-the-weights-what-enterprises-should-know-before-deploying-open-weight-ai-models",
+   "title": "Unlocking the Weights: What Enterprises Should Know Before Deploying Open-Weight AI Models",
+   "rank": 51,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Law-firm alert on legal and governance issues of deploying open-weight models, including license terms; informed analysis but enterprise-legal angle rather than community reaction."
+  },
+  {
+   "url": "https://vercel.com/i/open-weight-models",
+   "title": "open weight models",
+   "rank": 52,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Vercel guide on open-weight models and license conditions; some licensing detail but promotes its own gateway and is not community reaction."
+  },
+  {
+   "url": "https://www.developersdigest.tech/local-models/licenses",
+   "title": "www.developersdigest.tech",
+   "rank": 53,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Tracker table of open-weight model licenses, thresholds and conditions; solid current data but reaction-free."
+  },
+  {
+   "url": "https://huggingface.co/posts/xianbao/433377596255486",
+   "title": "huggingface.co",
+   "rank": 54,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2024 Hugging Face post and one comment arguing Apache 2.0 matters; real community opinion but dated and thin."
+  },
+  {
+   "url": "https://huggingface.co/blog/linuxfoundation/openmdw",
+   "title": "Why We Built the OpenMDW License: A Comprehensive License for ML Models",
+   "rank": 55,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Linux Foundation post explaining why OpenMDW was built; primary but 2025 and promotional of its own license, not about reaction."
+  },
+  {
+   "url": "https://www.softwareseni.com/open-weights-vs-open-source-and-the-apache-2-0-licensing-shift/",
+   "title": "open weights vs open source and the apache 2 0 licensing shift",
+   "rank": 56,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Article on Meta's move to Apache 2.0 and what restrictions were removed; on-topic licensing-change analysis, though second-hand and from a dev agency."
+  },
+  {
+   "url": "https://gabtos.github.io/open-source-ai-discovery/",
+   "title": "open source ai discovery",
+   "rank": 58,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "OSI-linked study of how open AI models are released on Hugging Face; related to openness but not licensing-change reaction."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://thenewstack.io/zai-glm-weights-license/",
+   "reason": "Cloudflare challenge via pagetext; WebFetch 403"
+  },
+  {
+   "url": "https://thenewstack.io/?p=22834913",
+   "reason": "Cloudflare challenge via pagetext; WebFetch 403"
+  },
+  {
+   "url": "https://kweel.github.io/quartz/output/DIY-AI-Reorganization",
+   "reason": "404 page not found"
+  },
+  {
+   "url": "https://libreddit.winscloud.net/r/LocalLLaMA/comments/1g78uig/osi_calls_out_meta_for_its_misleading_open_source",
+   "reason": "pagetext 502; WebFetch 403"
+  },
+  {
+   "url": "https://digg.com/tech/r8ffa8yp",
+   "reason": "empty text; WebFetch 404"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2510.16048v1",
+   "reason": "PDF not extracted; WebFetch could not decompress"
+  },
+  {
+   "url": "https://digg.com/tech/5goeke4u",
+   "reason": "empty text; WebFetch 404"
+  },
+  {
+   "url": "https://digg.com/tech/l0o7sex3",
+   "reason": "pagetext empty; WebFetch HTTP 404"
+  },
+  {
+   "url": "https://pengupress.duckdns.org/articles/open-source-ai-licensing-2026/",
+   "reason": "pagetext empty; WebFetch TLS error"
+  },
+  {
+   "url": "https://aiweekly.co/alerts/meta-serves-heretic-open-source-project-a-licensing-notice",
+   "reason": "access denied/cookie page; WebFetch HTTP 403"
+  },
+  {
+   "url": "https://thenewstack.io/open-source-has-a-definition-lets-get-serious-about-defending-it/",
+   "reason": "Cloudflare block page and WebFetch returned 403"
+  },
+  {
+   "url": "https://intuitionlabs.ai/pdfs/open-weight-ai-model-licenses.pdf",
+   "reason": "PDF not extracted; WebFetch returned binary image data"
+  },
+  {
+   "url": "https://www.pulse.bot/ai/blogs/understanding-open-model-licenses-4f7e283d-5dc9-473b-b551-39fe97a53740/",
+   "reason": "pagetext returned empty and WebFetch failed with DNS error"
+  }
+ ]
+}

@@ -1,0 +1,589 @@
+{
+ "id": "od3",
+ "judged_at": "2026-12-01",
+ "question": "How is authentication configured in the current version of Next.js App Router?",
+ "mode": "official-docs",
+ "field": "cs",
+ "judged": [
+  {
+   "url": "https://clerk.com/blog/best-auth-nextjs-app-router",
+   "title": "best auth nextjs app router",
+   "rank": 1,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Clerk blog overview of App Router auth options; general and promotes Clerk."
+  },
+  {
+   "url": "https://developer.auth0.com/resources/guides/web-app/nextjs/basic-authentication",
+   "title": "Next.js Authentication By Example: Using App Router",
+   "rank": 2,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Auth0 tutorial from Oct 2023 using Auth0 SDK; dated for current Next.js and vendor-specific.",
+   "truncated": true
+  },
+  {
+   "url": "https://clerk.com/blog/best-auth-nextjs-app-router.md",
+   "title": "What is the best way to handle authentication in Next.js App Router?",
+   "rank": 3,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Markdown copy of the Clerk blog overview; general and promotes Clerk."
+  },
+  {
+   "url": "https://nextjs.org/docs/pages/building-your-application/routing/authenticating",
+   "title": "nextjs.org",
+   "rank": 4,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Next.js auth guide but the Pages Router version, not App Router."
+  },
+  {
+   "url": "https://clerk.com/articles/complete-authentication-guide-for-nextjs-app-router",
+   "title": "complete authentication guide for nextjs app router",
+   "rank": 5,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Clerk article updated Mar 2026 with CVE-2025-29927 context but heavily promotes Clerk with unsupported claims.",
+   "truncated": true
+  },
+  {
+   "url": "https://nextjs.org/docs/pages/building-your-application/authentication",
+   "title": "nextjs.org",
+   "rank": 6,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Next.js auth guide, Pages Router version, not App Router."
+  },
+  {
+   "url": "https://workos.com/blog/nextjs-app-router-authentication-guide-2026",
+   "title": "In this article",
+   "rank": 7,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "WorkOS 2026 guide with concrete App Router patterns (data access layer, verifySession), though it promotes AuthKit.",
+   "truncated": true
+  },
+  {
+   "url": "https://auth0.com/blog/handling-auth-nextjs16-with-server-actions-middleware/",
+   "title": "handling auth nextjs16 with server actions middleware",
+   "rank": 8,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Auth0 Jul 2026 article on Next.js 16 auth with proxy.ts, Server Actions and Server Components; vendor SDK focus but current and concrete."
+  },
+  {
+   "url": "https://nextjs.org/docs/pages/guides/authentication",
+   "title": "nextjs.org",
+   "rank": 9,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Next.js auth guide, Pages Router version, not App Router."
+  },
+  {
+   "url": "https://auth0.com/blog/handling-auth-nextjs16-with-server-actions-middleware.md",
+   "title": "handling auth nextjs16 with server actions middleware",
+   "rank": 10,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Markdown copy of the Auth0 Next.js 16 auth article; current and concrete, vendor SDK focus."
+  },
+  {
+   "url": "https://clerk.com/solutions/nextjs-authentication",
+   "title": "nextjs authentication",
+   "rank": 11,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Clerk marketing solutions page showcasing its SignIn component; little on how auth is configured in App Router.",
+   "truncated": true
+  },
+  {
+   "url": "https://clerk.com/articles/nextjs-authentication-guide-2026",
+   "title": "nextjs authentication guide 2026",
+   "rank": 12,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Clerk-published 2026 guide with real App Router architecture content (proxy, defense in depth) but framed around promoting Clerk and a vendor comparison.",
+   "truncated": true
+  },
+  {
+   "url": "https://clerk.com/articles/nextjs-authentication-guide-2026.md",
+   "title": "Next.js Authentication Guide 2026",
+   "rank": 13,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Markdown copy of the same Clerk 2026 guide; useful architecture material but vendor-promotional.",
+   "truncated": true
+  },
+  {
+   "url": "https://community.auth0.com/t/initauth0-config-setup-in-app-router-next-js/151328.md",
+   "title": "initAuth0 config setup in App Router Next.js",
+   "rank": 14,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2024 Auth0 community thread about initAuth0 in App Router; answer only points to a sample repo, outdated and thin."
+  },
+  {
+   "url": "https://arc.dev/employer-blog/nextjs-app-router-authentication/",
+   "title": "Authentication in the Next.js App Router: patterns that hold up in production",
+   "rank": 15,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Recent (Oct 2026) Next.js 16 article on where auth checks belong in proxy, Server Components, route handlers and Server Actions.",
+   "truncated": true
+  },
+  {
+   "url": "https://www.authgear.com/post/nextjs-authentication-guide/",
+   "title": "Next.js Authentication: Complete Guide for App Router (2026)",
+   "rank": 16,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Authgear guide on App Router auth with code, but built around promoting its own SDK and comparing it favourably."
+  },
+  {
+   "url": "https://clerk.com/blog/nextjs-authentication",
+   "title": "nextjs authentication",
+   "rank": 17,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Clerk blog guide on App Router auth concepts; older framing (Next.js 13) and vendor-promotional.",
+   "truncated": true
+  },
+  {
+   "url": "https://portal.thirdweb.com/connect/auth/server-frameworks/next",
+   "title": "portal.thirdweb.com",
+   "rank": 19,
+   "judgment": "junk",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "thirdweb Sign in with Ethereum docs, wallet-based web3 auth, not Next.js App Router auth configuration."
+  },
+  {
+   "url": "https://nextjs.org/docs/app/guides/authentication",
+   "title": "nextjs.org",
+   "rank": 20,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Next.js docs guide on implementing authentication in the App Router, covering sessions, authorization, DAL and libraries.",
+   "truncated": true
+  },
+  {
+   "url": "https://nextjs.org/docs/15/pages/guides/authentication",
+   "title": "nextjs.org",
+   "rank": 21,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Next.js Pages Router auth guide; the question is about App Router, so only tangentially applicable."
+  },
+  {
+   "url": "https://nextjs.org/docs/14/app/building-your-application/authentication",
+   "title": "nextjs.org",
+   "rank": 22,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Next.js 14 App Router auth guide; substantive but an outdated version relative to the current one.",
+   "truncated": true
+  },
+  {
+   "url": "https://nextjs.org/docs/15/app/guides/authentication",
+   "title": "How to implement authentication in Next.js",
+   "rank": 23,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Next.js 15 App Router auth guide covering Server Actions, sessions, DAL and middleware.",
+   "truncated": true
+  },
+  {
+   "url": "https://nextjs.org/docs/app/building-your-application/authentication",
+   "title": "nextjs.org",
+   "rank": 24,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official current Next.js App Router auth guide, including Cache Components notes.",
+   "truncated": true
+  },
+  {
+   "url": "https://dev.to/monocloud/nextjs-authentication-the-complete-2026-guide-5bok",
+   "title": "DEV Community",
+   "rank": 25,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Vendor (MonoCloud) guide on where auth lives in App Router and proxy.ts, but mostly promotes its SDK."
+  },
+  {
+   "url": "https://docs.authgear.com/get-started/regular-web-app/nextjs",
+   "title": "docs.authgear.com",
+   "rank": 26,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Authgear vendor quickstart for its Next.js App Router SDK; product-specific setup rather than general configuration."
+  },
+  {
+   "url": "https://docs.scalekit.com/saaskit/sdks/nextjs.md",
+   "title": "docs.scalekit.com",
+   "rank": 27,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Scalekit SDK docs for Next.js auth; vendor-specific API reference, only tangential to native configuration."
+  },
+  {
+   "url": "https://www.twingate.com/docs/web-app-nextjs-authjs",
+   "title": "Next.js + Auth.js Integration",
+   "rank": 28,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Twingate integration with Auth.js middleware; narrow product-specific setup, tangential to the question."
+  },
+  {
+   "url": "https://clerk.com/articles/nextjs-session-management-solving-nextauth-persistence-issues",
+   "title": "nextjs session management solving nextauth persistence issues",
+   "rank": 29,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Clerk article on NextAuth session persistence; useful troubleshooting but about Auth.js and vendor-promoting.",
+   "truncated": true
+  },
+  {
+   "url": "https://www.authgear.com/post/nextjs-middleware-authentication/",
+   "title": "Next.js Middleware Authentication: Protect Routes in App Router",
+   "rank": 30,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Authgear post on Next.js middleware auth with matcher and redirects; on topic and practical but vendor content using the older middleware convention."
+  },
+  {
+   "url": "https://docs.scalekit.com/saaskit/sdks/nextjs/",
+   "title": "docs.scalekit.com",
+   "rank": 31,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Vendor SDK docs for Scalekit session middleware in App Router; real docs but specific to one third-party auth product."
+  },
+  {
+   "url": "https://webkul.com/blog/handling-sessions-and-cookies-in-next-js/amp/",
+   "title": "Handling Sessions and Cookies in Next.js",
+   "rank": 32,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Vendor blog on cookies/sessions in Next.js App Router; generic and second-hand, covers cookies() API basics."
+  },
+  {
+   "url": "https://community.vercel.com/t/production-auth-issue-cookie-exists-but-middleware-redirects-next-js-app-router-better-auth/33608",
+   "title": "Production Auth Issue — Cookie Exists but Middleware Redirects (Next.js App Router + Better Auth)",
+   "rank": 33,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Forum thread on a Better Auth cookie/middleware redirect issue; on-topic troubleshooting but narrow and third-party-library specific."
+  },
+  {
+   "url": "https://auth0.com/blog/auth0-stable-support-for-nextjs-app-router/",
+   "title": "auth0 stable support for nextjs app router",
+   "rank": 35,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Auth0 2023 announcement of its Next.js SDK v3 with App Router support; vendor promotional and dated."
+  },
+  {
+   "url": "https://dev.to/shieldstring/nextjs-15-authentication-1al7",
+   "title": "DEV Community",
+   "rank": 36,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic DEV post on Next.js 15 auth best practices; broad overview, thin and second-hand."
+  },
+  {
+   "url": "https://dev.to/taufiqul7756/nextjs-15-authentication-with-app-router-and-middleware-4f94",
+   "title": "DEV Community",
+   "rank": 37,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "DEV tutorial with NextAuth.js, App Router and middleware for Next.js 15; code walkthrough, third-party library, not official."
+  },
+  {
+   "url": "https://dev.to/oyetech3/full-stack-development-roadmap-from-zero-to-hero-35b9",
+   "title": "DEV Community",
+   "rank": 38,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Roadmap-titled DEV post that is really a basic Server Actions auth tutorial; mismatched and shallow."
+  },
+  {
+   "url": "https://www.robinwieruch.de/next-authentication/",
+   "title": "The Road to Next — your interactive course for Next.js with React",
+   "rank": 39,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Detailed first-hand tutorial on hand-rolled auth in Next.js 15 App Router with Server Actions; substantive though it promotes the author's course."
+  },
+  {
+   "url": "https://www.authgear.com/zh-hant/post/nextjs-authentication-guide/",
+   "title": "Next.js 驗證:App Router 完整指南(2026)",
+   "rank": 40,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Authgear vendor guide to Next.js App Router auth (2026) in Chinese; on topic but promotes its own product."
+  },
+  {
+   "url": "https://dev.to/thekarlesi/google-oauth-email-auth-in-nextjs-the-complete-saas-authentication-guide-2026-1ja",
+   "title": "DEV Community",
+   "rank": 41,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Generic community tutorial on Google OAuth and email auth in App Router; not tied to current-version specifics."
+  },
+  {
+   "url": "https://dev.to/sizan_mahmud0_e7c3fd0cb68/nextjs-jwt-authentication-complete-guide-to-secure-your-app-in-2026-15jc",
+   "title": "DEV Community",
+   "rank": 42,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Community JWT tutorial targeting Next.js 14+; hand-rolled approach, little on current-version configuration."
+  },
+  {
+   "url": "https://workos.com/blog/top-authentication-solutions-nextjs-2026.md",
+   "title": "top authentication solutions nextjs 2026",
+   "rank": 43,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "WorkOS marketing-style comparison of auth providers that promotes its own product; markdown copy of rank 45."
+  },
+  {
+   "url": "https://dev.to/huangyongshan46a11y/authjs-v5-with-nextjs-16-the-complete-authentication-guide-2026-2lg",
+   "title": "DEV Community",
+   "rank": 44,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short but concrete Auth.js v5 config for Next.js 16 App Router with code, directly on the current-version question."
+  },
+  {
+   "url": "https://workos.com/blog/top-authentication-solutions-nextjs-2026",
+   "title": "Top 5 authentication solutions for secure Next.js apps in 2026",
+   "rank": 45,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "WorkOS vendor blog comparing auth providers and favouring WorkOS; little configuration detail."
+  },
+  {
+   "url": "https://oneuptime.com/blog/post/2026-01-24-nextjs-authentication/markdown",
+   "title": "How to Handle Authentication in Next.js",
+   "rank": 46,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Jan 2026 guide with working JWT/session code for App Router and a proxy-based route check, relevant to current Next.js."
+  },
+  {
+   "url": "https://oneuptime.com/blog/post/2026-01-24-nextjs-authentication/view",
+   "title": "oneuptime.com",
+   "rank": 47,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Same oneuptime guide as rank 46 in HTML view; substantive App Router auth implementation."
+  },
+  {
+   "url": "https://github.com/petherEm/nextcredentials",
+   "title": "github.com",
+   "rank": 48,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "GitHub repo README for NextAuth credentials on Next.js 14; thin and dated."
+  },
+  {
+   "url": "https://www.descope.com/blog/post/auth-nextjs-app-nextauth",
+   "title": "auth nextjs app nextauth",
+   "rank": 49,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Descope vendor tutorial on NextAuth that steers readers to its managed product."
+  },
+  {
+   "url": "https://dev.to/nagatodev/how-to-integrate-next-auth-with-your-nextjs-application-4mn9",
+   "title": "how to integrate next auth with your nextjs application 4mn9",
+   "rank": 50,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Community tutorial on Auth.js with Next.js 14 noting v5 was beta; likely outdated for current version."
+  },
+  {
+   "url": "https://authjs.dev/guides/upgrade-to-v5",
+   "title": "upgrade to v5",
+   "rank": 51,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Auth.js v5 migration guide, but Auth.js is now folded into Better Auth and this covers upgrade steps only, not current App Router setup."
+  },
+  {
+   "url": "https://dev.to/jamescroissant/user-authentication-with-authjs-in-nextjs-app-router-424k",
+   "title": "DEV Community",
+   "rank": 52,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Community tutorial on Auth.js beta with App Router (config, route handler, middleware); second-hand and tied to a beta of an Auth.js now in maintenance."
+  },
+  {
+   "url": "https://www.freecodecamp.org/news/how-to-authenticate-users-with-nextauth-in-nextjs-app-and-pages-router/",
+   "title": "By Njoku Samson Ebere",
+   "rank": 53,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "freeCodeCamp NextAuth tutorial contrasting App and Pages Router; step-by-step but second-hand and likely dated."
+  },
+  {
+   "url": "https://www.prisma.io/docs/guides/authjs-nextjs",
+   "title": "authjs nextjs",
+   "rank": 54,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Prisma vendor guide wiring Auth.js into Next.js with Prisma Postgres; focused on the database adapter rather than general auth configuration."
+  },
+  {
+   "url": "https://dev.to/rafaatxyz/next-auth-app-router-credentials-an-annotated-guide-4dmm",
+   "title": "DEV Community",
+   "rank": 55,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Community annotated guide to Auth.js v5 credentials in App Router with first-hand gotchas; narrow and beta-era."
+  },
+  {
+   "url": "https://docs.descope.com/getting-started/nextauth/app-router",
+   "title": "NextAuth with App Router",
+   "rank": 56,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Descope quickstart for NextAuth in App Router; thin setup steps that promote its own identity product."
+  },
+  {
+   "url": "https://authjs.dev/getting-started/installation",
+   "title": "authjs.dev",
+   "rank": 57,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Auth.js installation docs covering App Router setup (secret, auth.ts config, route handler, middleware), primary documentation though the project now points to Better Auth."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://medium.com/@kamilmatejuk/how-to-setup-nextauth-v5-on-the-next-js-frontend-with-app-router-and-custom-forms-2ac408ba973d",
+   "reason": "pagetext returned a Cloudflare 'Just a moment' block page and WebFetch returned HTTP 403."
+  },
+  {
+   "url": "https://socket.dev/npm/package/@auth0/nextjs-auth0/overview/4.0.0-beta.14",
+   "reason": "pagetext returned a Cloudflare challenge page and WebFetch got HTTP 403"
+  }
+ ]
+}

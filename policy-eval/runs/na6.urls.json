@@ -1,0 +1,339 @@
+[
+ {
+  "url": "https://learn.microsoft.com/en-us/azure/well-architected/design-guides/throttling",
+  "title": "learn.microsoft.com",
+  "rank": 1,
+  "round": 1
+ },
+ {
+  "url": "https://ngrok.com/docs/gateway/k8s/guides/how-to/circuit-breaking",
+  "title": "circuit breaking",
+  "rank": 2,
+  "round": 1
+ },
+ {
+  "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12463909",
+  "title": "Systems and methods for networked microservices flow control",
+  "rank": 3,
+  "round": 1
+ },
+ {
+  "url": "https://help.aliyun.com/en/mse/user-guide/configure-circuit-breaking-rules-1",
+  "title": "configure circuit breaking rules 1",
+  "rank": 4,
+  "round": 1
+ },
+ {
+  "url": "https://oneuptime.com/blog/post/2026-01-24-cascading-failures-microservices/view",
+  "title": "oneuptime.com",
+  "rank": 5,
+  "round": 1
+ },
+ {
+  "url": "https://developers.redhat.com/index%2Ephp/blog/2018/03/27/istio-circuit-breaker-when-failure-is-an-option",
+  "title": "istio circuit breaker when failure is an option",
+  "rank": 6,
+  "round": 1
+ },
+ {
+  "url": "https://docs.cloud.google.com/architecture/framework/reliability/graceful-degradation.md.txt",
+  "title": "# Design for graceful degradation",
+  "rank": 7,
+  "round": 1
+ },
+ {
+  "url": "https://developers.redhat.com/blog/2018/03/27/Istio-circuit-breaker-when-failure-is-an-option",
+  "title": "Istio circuit breaker when failure is an option",
+  "rank": 8,
+  "round": 1
+ },
+ {
+  "url": "https://slack.engineering/circuit-breakers/",
+  "title": "circuit breakers",
+  "rank": 9,
+  "round": 1
+ },
+ {
+  "url": "https://oneuptime.com/blog/post/2026-01-24-cascading-failures-microservices/markdown",
+  "title": "# How to Fix 'Cascading Failures' in Microservices",
+  "rank": 10,
+  "round": 1
+ },
+ {
+  "url": "https://arxiv.org/pdf/1609.05830",
+  "title": "Circuit Breakers, Discovery, and API Gateways in Microservices",
+  "rank": 11,
+  "round": 1
+ },
+ {
+  "url": "https://aws.amazon.com/builders-library/dependency-isolation",
+  "title": "dependency isolation",
+  "rank": 12,
+  "round": 1
+ },
+ {
+  "url": "https://builder.aws.com/content/3EuxuD6bWtQ6gEp9FaKQfd3Z2AM/using-dependency-isolation-to-contain-concurrency-overload",
+  "title": "AWS Builder Center",
+  "rank": 13,
+  "round": 1
+ },
+ {
+  "url": "https://www.oreilly.com/library/view/architecting-for-scale/9781491943380/ch13.html",
+  "title": "Chapter 13. Dealing with Service Failures",
+  "rank": 14,
+  "round": 1
+ },
+ {
+  "url": "https://dzone.com/articles/contain-partial-failures",
+  "title": "contain partial failures",
+  "rank": 15,
+  "round": 1
+ },
+ {
+  "url": "https://learn.microsoft.com/lt-lt/dotnet/architecture/microservices/implement-resilient-applications/handle-partial-failure",
+  "title": "handle partial failure",
+  "rank": 16,
+  "round": 1
+ },
+ {
+  "url": "https://dev.to/paudang/how-we-prevented-cascading-failures-in-our-nodejs-microservices-timeout-retry-circuit-breaker-3a3l",
+  "title": "DEV Community",
+  "rank": 17,
+  "round": 1
+ },
+ {
+  "url": "https://dev.to/young_gao/graceful-degradation-4b5p",
+  "title": "DEV Community",
+  "rank": 18,
+  "round": 1
+ },
+ {
+  "url": "https://insper.github.io/platform/2026.1/classes/reliability/patterns/",
+  "title": "insper.github.io",
+  "rank": 19,
+  "round": 1
+ },
+ {
+  "url": "https://dzone.com/articles/microservices-hidden-bottlenecks",
+  "title": "microservices hidden bottlenecks",
+  "rank": 20,
+  "round": 1
+ },
+ {
+  "url": "https://dev.to/krishnamm/a-dependency-thats-slow-is-worse-than-one-thats-down-what-building-circuit-breakers-taught-us-22pg",
+  "title": "DEV Community",
+  "rank": 21,
+  "round": 1
+ },
+ {
+  "url": "https://www.groundcover.com/learn/performance/cascading-failures",
+  "title": "cascading failures",
+  "rank": 22,
+  "round": 1
+ },
+ {
+  "url": "https://sre.google/sre-book/addressing-cascading-failures/",
+  "title": "Chapter 22 - Addressing Cascading Failures",
+  "rank": 23,
+  "round": 1
+ },
+ {
+  "url": "https://learn.microsoft.com/azure/architecture/patterns/bulkhead",
+  "title": "Bulkhead Pattern - Azure Architecture Center | Microsoft Learn",
+  "rank": 24,
+  "round": 1
+ },
+ {
+  "url": "https://dev.to/dylan_dumont_266378d98367/building-a-bulkhead-pattern-in-rust-isolating-failures-with-thread-pools-30i1",
+  "title": "DEV Community",
+  "rank": 25,
+  "round": 1
+ },
+ {
+  "url": "https://levelup.gitconnected.com/the-bulkhead-pattern-sinking-one-compartment-not-the-whole-ship-8a76392b7f0c",
+  "title": "Member-only story",
+  "rank": 26,
+  "round": 1
+ },
+ {
+  "url": "https://encore.dev/articles/bulkhead-pattern",
+  "title": "Nov 19, 20267 min read",
+  "date": "2026-11-19",
+  "rank": 27,
+  "round": 1
+ },
+ {
+  "url": "https://aws.amazon.com/builders-library/using-load-shedding-to-avoid-overload",
+  "title": "using load shedding to avoid overload",
+  "rank": 28,
+  "round": 1
+ },
+ {
+  "url": "https://dzone.com/articles/backpressure-in-distributed-systems",
+  "title": "backpressure in distributed systems",
+  "rank": 29,
+  "round": 1
+ },
+ {
+  "url": "https://varshithr.github.io/learn_concepts/docs/02-distributed-systems/overload-backpressure.html",
+  "title": "Overload & Backpressure",
+  "rank": 30,
+  "round": 1
+ },
+ {
+  "url": "https://uber.com/us/en/blog/from-static-rate-limiting-to-intelligent-load-management",
+  "title": "from static rate limiting to intelligent load management",
+  "rank": 31,
+  "round": 1
+ },
+ {
+  "url": "https://dev.to/gabrielanhaia/the-5-distributed-system-failures-that-show-up-in-80-of-postmortems-3ngf",
+  "title": "DEV Community",
+  "rank": 32,
+  "round": 1
+ },
+ {
+  "url": "https://www.sentinelone.com/blog/irreversible-failures-lessons-from-the-dynamodb-outage-2/",
+  "title": "irreversible failures lessons from the dynamodb outage 2",
+  "rank": 33,
+  "round": 1
+ },
+ {
+  "url": "https://dev.to/techlogstack/slacks-worst-day-when-a-better-cache-manager-made-everything-worse-42j2",
+  "title": "DEV Community",
+  "rank": 34,
+  "round": 1
+ },
+ {
+  "url": "https://www.datadoghq.com/blog/engineering/rethinking-reliability.md",
+  "title": "rethinking reliability",
+  "rank": 35,
+  "round": 1
+ },
+ {
+  "url": "https://newrelic.com/blog/observability/design-software-for-graceful-degradation",
+  "title": "design software for graceful degradation",
+  "rank": 36,
+  "round": 2
+ },
+ {
+  "url": "https://arxiv.org/pdf/2610.34844",
+  "title": "HiLO: Towards Product-Level Graceful Degradation with a Quality-Aware, Load-Aware Control Framework",
+  "rank": 37,
+  "round": 2
+ },
+ {
+  "url": "https://blog.newrelic.com/engineering/design-software-for-graceful-degradation",
+  "title": "design software for graceful degradation",
+  "rank": 38,
+  "round": 2
+ },
+ {
+  "url": "https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/rel_fault_isolation_use_bulkhead.html",
+  "title": "REL10-BP03 Use bulkhead architectures to limit scope of impact",
+  "rank": 39,
+  "round": 2
+ },
+ {
+  "url": "https://docs.aws.amazon.com/wellarchitected/latest/framework/rel_fault_isolation_use_bulkhead.html",
+  "title": "REL10-BP03 Use bulkhead architectures to limit scope of",
+  "rank": 40,
+  "round": 2
+ },
+ {
+  "url": "https://ar.linkedin.com/in/alberto-viglione",
+  "title": "Cell-Based Architecture: Designing SaaS Platforms That Contain Failure",
+  "rank": 41,
+  "round": 2
+ },
+ {
+  "url": "https://dev.to/ahsanfarooq210/beyond-microservices-surviving-the-storm-with-cell-based-architecture-bnm",
+  "title": "DEV Community",
+  "rank": 42,
+  "round": 2
+ },
+ {
+  "url": "https://docs.aws.amazon.com/wellarchitected/latest/reducing-scope-of-impact-with-cell-based-architecture/what-is-a-cell-based-architecture.html",
+  "title": "What is a cell-based architecture? - Reducing the Scope of Impact with Cell-Based Architecture",
+  "rank": 43,
+  "round": 2
+ },
+ {
+  "url": "https://www.infoq.com/articles/cell-based-architecture-distributed-systems",
+  "title": "cell based architecture distributed systems",
+  "rank": 44,
+  "round": 2
+ },
+ {
+  "url": "https://github.com/aws-solutions-library-samples/guidance-for-cell-based-architecture-on-aws",
+  "title": "guidance for cell based architecture on aws",
+  "rank": 45,
+  "round": 2
+ },
+ {
+  "url": "https://hbase.apache.org/2.0/devapidocs/src-html/org/apache/hadoop/hbase/ipc/AdaptiveLifoCoDelCallQueue.html",
+  "title": "hbase.apache.org",
+  "rank": 46,
+  "round": 2
+ },
+ {
+  "url": "https://hbase.apache.org/2.5/devapidocs/src-html/org/apache/hadoop/hbase/ipc/AdaptiveLifoCoDelCallQueue.html",
+  "title": "hbase.apache.org",
+  "rank": 47,
+  "round": 2
+ },
+ {
+  "url": "https://www.arxiv.org/pdf/1609.09314",
+  "title": "www.arxiv.org",
+  "rank": 48,
+  "round": 2
+ },
+ {
+  "url": "https://datatracker.ietf.org/doc/draft-ietf-aqm-codel/07/",
+  "title": "Controlled Delay Active Queue Management",
+  "rank": 49,
+  "round": 2
+ },
+ {
+  "url": "https://dzone.com/articles/retry-budget-distributed-systems",
+  "title": "retry budget distributed systems",
+  "rank": 50,
+  "round": 2
+ },
+ {
+  "url": "https://www.uber.com/us/en/blog/protecting-against-retry-storms/",
+  "title": "protecting against retry storms",
+  "rank": 51,
+  "round": 2
+ },
+ {
+  "url": "https://www.uber.com/tw/en/blog/protecting-against-retry-storms/",
+  "title": "protecting against retry storms",
+  "rank": 52,
+  "round": 2
+ },
+ {
+  "url": "https://arxiv.org/pdf/2608.25403",
+  "title": "Retry Amplification in Distributed Systems: A Systematic Analysis of Retry Policies and Their Role in Cascading Failures",
+  "rank": 53,
+  "round": 2
+ },
+ {
+  "url": "https://oneuptime.com/blog/post/2026-07-29-timeout-outage-cross-layer-retry-budget/view",
+  "title": "oneuptime.com",
+  "rank": 54,
+  "round": 2
+ },
+ {
+  "url": "https://dzone.com/articles/why-retries-are-more-dangerous-than-failures-2",
+  "title": "why retries are more dangerous than failures 2",
+  "rank": 55,
+  "round": 2
+ },
+ {
+  "url": "https://www.uber.com/blog/protecting-against-retry-storms",
+  "title": "protecting against retry storms",
+  "rank": 56,
+  "round": 2
+ }
+]

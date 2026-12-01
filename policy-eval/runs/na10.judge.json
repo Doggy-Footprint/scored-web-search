@@ -1,0 +1,196 @@
+{
+ "id": "na10",
+ "judged_at": "2026-12-01",
+ "question": "Why does our service get slow under load when CPU and memory both look fine?",
+ "mode": "non-academic",
+ "field": "cs",
+ "judged": [
+  {
+   "url": "https://www.digitalocean.com/community/questions/server-slow-but-cpu-memory-fine",
+   "title": "server slow but cpu memory fine",
+   "rank": 1,
+   "round": 1,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Unanswered 2014 forum question restating the symptom with no diagnosis."
+  },
+  {
+   "url": "https://station.railway.com/questions/service-very-slow-3ed101ac",
+   "title": "Service very SLOW",
+   "rank": 2,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Support thread; staff answer attributes p99 spikes to cross-region DB latency, specific to one case."
+  },
+  {
+   "url": "https://discuss.elastic.co/t/troubleshooting-high-load-avg-low-cpu-low-i-o-on-a-sizeable-production-cluster/40287.md",
+   "title": "Troubleshooting high load avg, low cpu, low I/O on a sizeable production cluster",
+   "rank": 3,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Elasticsearch forum thread; resolution (excess searches from inefficient deletes) is a single-case anecdote with low-CPU high-load data."
+  },
+  {
+   "url": "https://discuss.elastic.co/t/performance-decrease-with-load-why/73468.md",
+   "title": "Performance Decrease with Load - Why?",
+   "rank": 4,
+   "round": 1,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Unanswered forum question with no diagnosis."
+  },
+  {
+   "url": "https://vexxhost.com/blog/cloud-performance-bottlenecks-beyond-cpu-ram/",
+   "title": "cloud performance bottlenecks beyond cpu ram",
+   "rank": 5,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Vendor blog explaining storage, network, LB and shared-host bottlenecks when CPU/RAM look normal and a wait-based diagnostic approach."
+  },
+  {
+   "url": "https://www.elastic.co/docs/troubleshoot/monitoring/cluster-response-time",
+   "title": "cluster response time",
+   "rank": 6,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Elastic docs case where throughput saturation from request growth raised latency with normal CPU/memory; Elasticsearch-specific, promotes AutoOps."
+  },
+  {
+   "url": "https://discuss.elastic.co/t/high-system-load-causing-performance-issues/118078.md",
+   "title": "High system load causing performance issues",
+   "rank": 7,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Forum thread on latency with low CPU; speculative NUMA/interrupt theory, no resolution."
+  },
+  {
+   "url": "https://learn.microsoft.com/en-my/answers/questions/1281106/random-high-response-time-(30sec-)-on-azure-app-se",
+   "title": "random high response time (30sec ) on azure app se",
+   "rank": 8,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Q&A on Azure App Service slow requests with waiting threads; answer points to slow dependency, platform-specific."
+  },
+  {
+   "url": "https://www.webperformance.com/load-testing-tools/blog/wp-json/wp/v2/posts/6140",
+   "title": "www.webperformance.com",
+   "rank": 9,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Load-testing practitioner post explaining why systems slow under load with idle CPU (DB queries, locking/blocking) with a stepwise method."
+  },
+  {
+   "url": "https://doc.lucidworks.com/docs/4/fusion-server/concepts/system/monitoring/troubleshooting-performance.md",
+   "title": "Documentation Index",
+   "rank": 10,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Vendor product troubleshooting doc for Fusion; generic CPU/memory/GC guidance specific to its product."
+  },
+  {
+   "url": "https://www.digitalocean.com/community/questions/server-getting-slow-after-x-hours",
+   "title": "server getting slow after x hours",
+   "rank": 11,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2016 forum question about a Jetty API slowing with low CPU/RAM; no answer content, only the symptom."
+  },
+  {
+   "url": "https://docs.pingidentity.com/pingauthorize/10.3/troubleshooting_pingauthorize_server/paz_server_slow_respond_client_requests.md",
+   "title": "paz server slow respond client requests",
+   "rank": 13,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Vendor troubleshooting page for PingAuthorize slowness (work queue backlog, JVM); on-topic pattern but product-specific and superseded."
+  },
+  {
+   "url": "https://cloud.google.com/blog/products/serverless/troubleshooting-performance-of-a-cloud-run-go-app",
+   "title": "Jump to Content",
+   "rank": 14,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Google Cloud blog debugging a Go app slow under load via lock contention and a TOCTOU bug in connection creation; first-hand diagnosis with relevant concepts."
+  },
+  {
+   "url": "https://community.traefik.io/t/traefik-high-cpu-usage-in-high-load/18716.md",
+   "title": "Traefik - High CPU usage in high load",
+   "rank": 16,
+   "round": 1,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Forum thread about Traefik high CPU; CPU is high so off-question, and answers are thin."
+  },
+  {
+   "url": "https://doc.lucidworks.com/fusion-server/4.2/134",
+   "title": "Product Selector",
+   "rank": 17,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Lucidworks Fusion troubleshooting docs; generic high-CPU and product-specific guidance, mostly off the CPU-fine symptom."
+  },
+  {
+   "url": "https://forum.vertica.com/discussion/comment/240790",
+   "title": "forum.vertica.com",
+   "rank": 18,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Vertica forum thread on high load with low CPU; relevant symptom but answers are generic and unresolved."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://medium.com/@ivaramme/it-s-always-i-o-5002c857731d",
+   "reason": "pagetext returned a block page and WebFetch returned HTTP 403"
+  },
+  {
+   "url": "https://community.cisco.com/t5/web-security/high-proxy-response-time/td-p/4316557",
+   "reason": "pagetext returned a block page and WebFetch returned HTTP 403"
+  }
+ ]
+}

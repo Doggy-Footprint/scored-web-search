@@ -1,0 +1,362 @@
+{
+ "id": "od6",
+ "judged_at": "2026-12-01",
+ "question": "How do you make Kubernetes wait until a container can actually serve traffic before sending it any?",
+ "mode": "official-docs",
+ "field": "cs",
+ "expansion_keywords": [
+  {
+   "keyword": "successThreshold",
+   "source_url": "https://www.apptio.com/blog/kubernetes-readiness-probe/"
+  },
+  {
+   "keyword": "httpHeaders",
+   "source_url": "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/"
+  },
+  {
+   "keyword": "restartPolicy",
+   "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/probes/"
+  },
+  {
+   "keyword": "EndpointSlice",
+   "source_url": "https://kubernetes.io/docs/concepts/workloads/pods/probes/"
+  }
+ ],
+ "judged": [
+  {
+   "url": "https://kubernetes.io/docs/concepts/workloads/pods/probes/",
+   "title": "Liveness, Readiness, and Startup Probes",
+   "rank": 1,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Official Kubernetes reference on probes, including readiness and startup probes."
+  },
+  {
+   "url": "https://juniper.net/documentation/en_US/day-one-books/topics/concept/readiness-probe.html",
+   "title": "Readiness Probe",
+   "rank": 2,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Juniper book chapter on Kubernetes basics with a short readiness probe section; dated and general."
+  },
+  {
+   "url": "https://www.kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-probes/",
+   "title": "Configure Liveness, Readiness and Startup Probes",
+   "rank": 3,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Kubernetes task page with readiness and startup probe configuration examples."
+  },
+  {
+   "url": "https://v1-36.docs.kubernetes.io/docs/concepts/workloads/pods/probes/",
+   "title": "Liveness, Readiness, and Startup Probes",
+   "rank": 4,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Archived v1.36 snapshot of the official probes concept page; content is good but a static copy."
+  },
+  {
+   "url": "https://v1-34.docs.kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-probes/",
+   "title": "You are viewing documentation for Kubernetes version: v1.34",
+   "rank": 5,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Archived v1.34 snapshot of the official probe configuration task page; content is good but a static copy."
+  },
+  {
+   "url": "https://support.huaweicloud.com/en-us/basics-cce/kubernetes_0026.html",
+   "title": "Readiness Probes",
+   "rank": 6,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Huawei Cloud CCE help page giving a short readiness probe explanation; thin and vendor-specific."
+  },
+  {
+   "url": "https://www.apptio.com/blog/kubernetes-readiness-probe/",
+   "title": "Kubernetes Readiness Probe: Tutorial & Examples",
+   "rank": 7,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Apptio blog tutorial on readiness probes with examples; second-hand but on topic."
+  },
+  {
+   "url": "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/",
+   "title": "Configure Liveness, Readiness and Startup Probes",
+   "rank": 8,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Kubernetes task page with readiness and startup probe configuration examples."
+  },
+  {
+   "url": "https://ngrok.com/blog/probes",
+   "title": "ngrok.com",
+   "rank": 11,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Interactive deep-dive on startup/readiness/liveness probes, misconfigurations and rollout effects."
+  },
+  {
+   "url": "https://www.contentstack.com/blog/tech-talk/kubernetes-availability-through-health-probes-and-readiness-gates",
+   "title": "kubernetes availability through health probes and readiness gates",
+   "rank": 13,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "2021 short overview of liveness/readiness probes and readiness gates; generic and thin."
+  },
+  {
+   "url": "https://www.gremlin.com/blog/managing-slow-container-starts-kubernetes-readiness-probes",
+   "title": "managing slow container starts kubernetes readiness probes",
+   "rank": 14,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Explains readiness probe config for slow-starting containers, though it also promotes Gremlin."
+  },
+  {
+   "url": "https://spacelift.io/blog/kubernetes-readiness-probe",
+   "title": "Heading to KubeCon North America 2025?",
+   "rank": 16,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Detailed readiness probe guide with config, failure causes and best practices."
+  },
+  {
+   "url": "https://kubernetes.io/zh-cn/docs/concepts/workloads/pods/probes/",
+   "title": "kubernetes.io",
+   "rank": 17,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Kubernetes probes concept page (Chinese translation) covering startup and readiness probes."
+  },
+  {
+   "url": "https://www.kubernetes.dev/resources/keps/2599/",
+   "title": "KEP-2599: minReadySeconds for StatefulSets",
+   "rank": 19,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "KEP for minReadySeconds on StatefulSets; named config but design-proposal focus, tangential."
+  },
+  {
+   "url": "https://docs.cloud.google.com/service-mesh/docs/troubleshooting/troubleshoot-pod-startup-time",
+   "title": "Pod startup time",
+   "rank": 20,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Cloud Service Mesh doc on Envoy sidecar startup races; tangential to general readiness gating."
+  },
+  {
+   "url": "https://discuss.kubernetes.io/t/gke-ignores-readiness-probe-from-pod-during-high-load/14665",
+   "title": "GKE ignores readiness probe from pod during high load",
+   "rank": 21,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Forum thread about traffic reaching pods after readiness fails; tangential to making K8s wait before sending traffic, though a maintainer explains endpoint propagation."
+  },
+  {
+   "url": "https://access.redhat.com/node/6139072",
+   "title": "OpenShift Route is sending traffic to the pod even when the pod is not ready",
+   "rank": 22,
+   "round": 1,
+   "judgment": "junk",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "webfetch",
+   "reason": "Paywalled knowledgebase stub showing only the issue statement, no cause or resolution."
+  },
+  {
+   "url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle",
+   "title": "Pod Lifecycle",
+   "rank": 23,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official reference covering readiness, startup probes and pod readiness gates, directly relevant.",
+   "truncated": true
+  },
+  {
+   "url": "https://kubernetes.io/docs/concepts/workloads/pods/pod-condition/",
+   "title": "Pod Conditions",
+   "rank": 24,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official reference on Pod conditions including Ready; relevant background but does not itself explain configuring probes."
+  },
+  {
+   "url": "https://www.redhat.com/en/blog/kubernetes-pods-life",
+   "title": "kubernetes pods life",
+   "rank": 25,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Older blog on pod lifecycle with timing of probes and hooks; only partly on topic and dated.",
+   "truncated": true
+  },
+  {
+   "url": "https://cloud.google.com/blog/products/containers-kubernetes/kubernetes-best-practices-setting-up-health-checks-with-readiness-and-liveness-probes",
+   "title": "Jump to Content",
+   "rank": 26,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Google Cloud engineer's explainer on readiness vs liveness probes and default traffic behaviour, with examples; 2018 but on point."
+  },
+  {
+   "url": "https://www.redhat.com/en/blog/liveness-and-readiness-probes",
+   "title": "The scope of use",
+   "rank": 27,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Conceptual Red Hat blog on probes; discusses readiness as removal from endpoints but mostly liveness-focused and generic.",
+   "truncated": true
+  },
+  {
+   "url": "https://dev.to/setevoy/kubernetes-liveness-and-readiness-probes-best-practices-4b79",
+   "title": "DEV Community",
+   "rank": 28,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Short roundup of probe types, largely summarizing other articles; second-hand."
+  },
+  {
+   "url": "https://kubernetes.io/docs/concepts/scheduling-eviction/pod-scheduling-readiness",
+   "title": "Pod Scheduling Readiness",
+   "rank": 30,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official page on scheduling gates, which control scheduling not traffic readiness; tangential."
+  },
+  {
+   "url": "https://oneuptime.com/blog/post/2026-02-09-pod-readiness-gates-custom-health/view",
+   "title": "oneuptime.com",
+   "rank": 32,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Tutorial on pod readiness gates (extends readiness probes with external conditions) from an observability vendor; accurate but only covers the advanced gate mechanism, not the core probe/startupProbe/minReadySeconds answer."
+  },
+  {
+   "url": "https://kubernetes.io/blog/2022/12/30/advancements-in-kubernetes-traffic-engineering/",
+   "title": "advancements in kubernetes traffic engineering",
+   "rank": 33,
+   "round": 1,
+   "judgment": "marginal",
+   "vendor_interest": false,
+   "basis": "fetched",
+   "text_source": "raw",
+   "reason": "Official Kubernetes v1.26 blog on traffic engineering and terminating endpoints; authoritative but only tangentially related to waiting for readiness before receiving traffic."
+  },
+  {
+   "url": "https://cloud.redhat.com/blog/how-to-design-probes-for-telco-low-latency-workloads-in-openshift",
+   "title": "Red Hat blog",
+   "rank": 34,
+   "round": 1,
+   "judgment": "useful",
+   "vendor_interest": true,
+   "basis": "fetched",
+   "text_source": "raw",
+   "truncated": true,
+   "reason": "Red Hat blog explaining liveness, readiness and startup probes, their lifecycles and config fields (periodSeconds, failureThreshold, etc.), directly relevant to gating traffic on readiness."
+  }
+ ],
+ "unreachable": [
+  {
+   "url": "https://dzone.com/articles/kubernetes-readiness-probes",
+   "reason": "Blocked (Cloudflare/403) in pagetext and WebFetch"
+  },
+  {
+   "url": "https://thenewstack.io/kubernetes-health-checks-using-probes/",
+   "reason": "Blocked (Cloudflare/403) in pagetext and WebFetch"
+  },
+  {
+   "url": "https://oreilly.com/library/view/kubernetes-patterns/9781492050278/ch04.html",
+   "reason": "pagetext returned block/captcha page and WebFetch got HTTP 403"
+  },
+  {
+   "url": "https://itnext.io/kubernetes-readiness-probes-examples-common-pitfalls-136e3a9a058d",
+   "reason": "pagetext returned block/captcha page and WebFetch got HTTP 403"
+  },
+  {
+   "url": "https://www.baeldung.com/linux/kubernetes-livenessprobe-readinessprobe",
+   "reason": "pagetext returned block/captcha page and WebFetch got HTTP 403"
+  },
+  {
+   "url": "https://itnext.io/kubernetes-liveness-and-readiness-probes-best-practices-768b565ebab0",
+   "reason": "Cloudflare challenge in pagetext and HTTP 403 via WebFetch"
+  },
+  {
+   "url": "https://itnext.io/a-less-known-feature-pod-readiness-gates-in-kubernetes-bbcdc6a8cadb",
+   "reason": "pagetext returned a Cloudflare 'Just a moment' block page and WebFetch returned HTTP 403"
+  }
+ ]
+}
