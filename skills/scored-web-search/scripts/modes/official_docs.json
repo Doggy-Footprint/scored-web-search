@@ -304,41 +304,8 @@
     "ionicframework.com": "3",
     "cloud.ibm.com": "3"
   },
-  "penalties": {
-    "seo_path": {
-      "points": -28.0,
-      "flag": "off-reference-path"
-    }
-  },
-  "seo_path_patterns": [
-    "/blog/",
-    "/blogs/",
-    "/news/",
-    "/newsroom/",
-    "/press/",
-    "/customers/",
-    "/customer-stories/",
-    "/case-studies/",
-    "/case-study/",
-    "/success-stories/",
-    "/testimonials/",
-    "/pricing/",
-    "/webinars/",
-    "/podcast/",
-    "/announcements/",
-    "/releases/tag/",
-    "/best-",
-    "/top-10",
-    "/top-5",
-    "/top-7",
-    "/ultimate-guide",
-    "/everything-you-need-to-know",
-    "-in-2023",
-    "-in-2024",
-    "/what-is-",
-    "/complete-guide-to",
-    "/beginners-guide"
-  ],
+  "_seo_path_patterns": "Empty on purpose: this mode has no SEO/listicle path penalty. A vendor's blog or announcement on its own domain often states what the docs have not caught up with yet.",
+  "seo_path_patterns": [],
   "official_domain": {
     "_readme": "--official-domain names the docs host the agent believes is the product's own. It lifts only an unregistered host (policy default tier), and only to SUPPORT, so the Step 2.5 judge still reads every page: the claim is the agent's, not the policy's.",
     "tier": "2",

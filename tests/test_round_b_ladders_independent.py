@@ -207,12 +207,15 @@ class NonAcademicArchivedRepoTests(unittest.TestCase):
 
 
 # ---------------------------------------------------------------------------
-# Claim 2: official-docs -- a commentary path loses the reference claim
+# Claim 2: official-docs -- the host decides, the path's commentary shape does not
 # ---------------------------------------------------------------------------
 
 # (host, commentary URL, reference URL). Every host here is filed at tier 1 by
-# this mode; the pair asserts that the SAME host answers differently depending
-# on whether the path is the project's reference or its commentary.
+# this mode. Until 2026-12-01 the pair asserted that the SAME host answered
+# differently by path (a commentary path lost 28 points under the
+# `off-reference-path` flag). That rule was removed by decision on 2026-12-01:
+# a vendor's blog or announcement on its own domain often states what the docs
+# have not caught up with yet, so the pair now asserts both paths score alike.
 DOC_HOST_SPLITS = [
     ("cloud.google.com",
      "https://cloud.google.com/blog/products/ai-machine-learning/announcing-x",
@@ -232,7 +235,6 @@ DOC_HOST_SPLITS = [
     ("hashicorp.com",
      "https://www.hashicorp.com/blog/announcing-x",
      "https://www.hashicorp.com/products/terraform"),
-    # The hosts the per-host /blog allowlist used to miss entirely.
     ("kubernetes.io",
      "https://kubernetes.io/blog/2024/01/01/some-release/",
      "https://kubernetes.io/docs/concepts/workloads/pods/"),
@@ -263,7 +265,7 @@ DOC_HOST_SPLITS = [
     ("postgresql.org",
      "https://www.postgresql.org/about/news/some-release-2345/",
      "https://www.postgresql.org/docs/current/sql-select.html"),
-    # Sales collateral, not a blog post -- the other half of the gap.
+    # Sales collateral, not a blog post.
     ("elastic.co (customers)",
      "https://www.elastic.co/customers/some-company",
      "https://www.elastic.co/guide/en/elasticsearch/reference/current/docs-get.html"),
@@ -273,7 +275,8 @@ DOC_HOST_SPLITS = [
 ]
 
 # Hosts whose reference lives under a /docs path: the host is filed at tier 3
-# and only the /docs prefix is tier 1, so commentary lands a further band down.
+# and only the /docs prefix is tier 1, so a blog post there scores the tier-3
+# base while the docs stay tier 1.
 DOCS_PREFIX_HOSTS = [
     ("mongodb.com", "https://www.mongodb.com/blog/post/some-announcement",
      "https://www.mongodb.com/docs/manual/introduction/"),
@@ -287,19 +290,20 @@ DOCS_PREFIX_HOSTS = [
      "https://clickhouse.com/docs/en/intro"),
 ]
 
+PATH_READ_FLAGS = ("off-reference-path", "seo-path")
+
 
 class OfficialDocsPathOverHostTests(unittest.TestCase):
-    """Rule (b): when marketing or commentary lives under a host filed at
-    tier 1, the path loses the reference claim.
+    """Rule (b), as decided on 2026-12-01: official-docs has NO SEO/commentary
+    path penalty. A launch post or customer story under a host this mode files
+    at tier 1 keeps the host's tier base (signals are all off here, so score ==
+    tier base), and neither `off-reference-path` nor `seo-path` is ever flagged.
 
-    The mechanism changed after this suite first reported the gap. It used to be
-    a per-host allowlist of `<host>/blog` entries re-filed at tier 3; it is now
-    one deterministic path read -- this mode re-points `penalties.seo_path` at
-    commentary and sales segments at -28, the same one-band-out-of-citable drop
-    `version_path` uses. These tests therefore assert the PROPERTY (a commentary
-    path under a tier-1 host must not reach the citable band while the reference
-    path on the same host does) and not the tier number, which is exactly what
-    changed: a launch post now keeps tier 1 and loses 28 points.
+    What separates a host's reference from its commentary is now only the
+    domain table: a host filed at tier 3 with a tier-1 /docs prefix still
+    scores its blog at the tier-3 base. The other path reads (stale-version,
+    non-content, wrong-variant) are untouched; see
+    test_official_docs_no_path_penalty_independent.py.
     """
 
     def setUp(self):
@@ -316,92 +320,92 @@ class OfficialDocsPathOverHostTests(unittest.TestCase):
             with self.subTest(host=host):
                 r = score(self.od, ref, "cs")
                 self.assertEqual(r["verdict"], "PRIMARY")
-                self.assertNotIn("off-reference-path", r["flags"])
+                for f in PATH_READ_FLAGS:
+                    self.assertNotIn(f, r["flags"])
 
-    def test_a_commentary_or_sales_path_does_not_reach_the_citable_band(self):
-        """The property the old per-host allowlist failed to deliver: a launch
-        post or a customer story under a tier-1 host is out of the citable
-        range, whatever tier the host carries."""
+    def test_a_commentary_or_sales_path_keeps_the_hosts_tier_base(self):
+        """A launch post or a customer story under a tier-1 host is scored as
+        the host: tier 1, the tier-1 base, PRIMARY."""
         for host, off, _ in DOC_HOST_SPLITS:
             with self.subTest(host=host):
                 r = score(self.od, off, "cs")
-                self.assertNotIn(r["verdict"], ("PRIMARY", "SUPPORT"),
-                                 "%s scored %s" % (off, r["verdict"]))
+                self.assertEqual(r["tier"], "1")
+                self.assertEqual(r["score"], P.tier_base(self.od, "1"))
+                self.assertEqual(r["score"], 88.0)
+                self.assertEqual(r["verdict"], "PRIMARY")
 
-    def test_the_commentary_read_is_flagged_and_costs_one_band(self):
-        """Deterministic and reported, not a silent adjustment: the flag names
-        the reason, and the drop is one band (out of citable, still readable)
-        rather than a block."""
+    def test_the_commentary_path_is_not_flagged(self):
+        for host, off, _ in DOC_HOST_SPLITS:
+            with self.subTest(host=host):
+                flags = score(self.od, off, "cs")["flags"]
+                for f in PATH_READ_FLAGS:
+                    self.assertNotIn(f, flags)
+
+    def test_the_same_host_answers_the_same_by_path(self):
+        """Two URLs, one host: the commentary shape of the path no longer
+        moves the score or the band."""
         for host, off, ref in DOC_HOST_SPLITS:
             with self.subTest(host=host):
                 hit, clean = score(self.od, off, "cs"), score(self.od, ref, "cs")
-                self.assertIn("off-reference-path", hit["flags"])
-                self.assertAlmostEqual(
-                    hit["score"],
-                    P.tier_base(self.od, hit["tier"])
-                    + self.od["penalties"]["seo_path"]["points"], places=6)
-                self.assertGreater(band_index(self.od, hit["score"]),
-                                   band_index(self.od, clean["score"]))
+                self.assertEqual(hit["score"], clean["score"])
+                self.assertEqual(band_index(self.od, hit["score"]),
+                                 band_index(self.od, clean["score"]))
 
-    def test_the_same_host_answers_differently_by_path(self):
-        """Two URLs, one host: the path is the whole decision."""
-        for host, off, ref in DOC_HOST_SPLITS:
-            with self.subTest(host=host):
-                self.assertGreater(score(self.od, ref, "cs")["score"],
-                                   score(self.od, off, "cs")["score"])
-
-    def test_the_penalty_is_this_modes_own_and_not_the_base_seo_read(self):
-        """The base policy's seo_path is -6 at listicle slugs; this mode
-        re-points the same machinery at reference-vs-commentary at -28. Both
-        must stay in their own mode, or an academic search would start
-        penalising every /news/ URL."""
-        self.assertEqual(self.od["penalties"]["seo_path"]["points"], -28.0)
-        self.assertEqual(self.od["penalties"]["seo_path"]["flag"],
-                         "off-reference-path")
+    def test_this_mode_reads_no_seo_path_and_the_others_keep_the_base_read(self):
+        """official-docs empties `seo_path_patterns`; every other mode keeps
+        the base listicle read (-6, `seo-path`) and none of them reads /blog/
+        as SEO, or an academic search would penalise every vendor blog."""
+        self.assertEqual(self.od["seo_path_patterns"], [])
         self.assertEqual(self.base["penalties"]["seo_path"]["points"], -6.0)
+        self.assertEqual(self.base["penalties"]["seo_path"]["flag"], "seo-path")
         for mode in MODES:
             if mode == "official-docs":
                 continue
             m = merged(mode, self.base)
             with self.subTest(mode=mode):
                 self.assertEqual(m["penalties"]["seo_path"]["points"], -6.0)
+                self.assertEqual(m["penalties"]["seo_path"]["flag"], "seo-path")
+                self.assertTrue(m["seo_path_patterns"])
                 self.assertNotIn("/blog/", m["seo_path_patterns"])
 
-    def test_the_drop_matches_the_version_path_convention(self):
-        """Stated reason for -28: the same one-band-out-of-citable drop the
-        stale-docs read already uses."""
-        self.assertEqual(self.od["penalties"]["seo_path"]["points"],
-                         self.od["penalties"]["version_path"]["points"])
+    def test_the_version_path_drop_is_unchanged(self):
+        """The removed commentary read used to borrow its -28 from the
+        stale-docs read; that read itself is untouched."""
+        self.assertEqual(self.od["penalties"]["version_path"]["points"], -28.0)
+        self.assertEqual(self.od["penalties"]["version_path"]["flag"], "stale-version")
 
-    def test_no_per_host_blog_entry_survives_to_stack_with_the_path_read(self):
-        """The twelve `<host>/blog` tier-3 entries are gone on purpose: kept
-        alongside the path read they stacked (tier 3 - 28 = 32), a harsher
-        verdict than either rule claims on its own."""
+    def test_no_per_host_blog_entry_survives(self):
+        """No `<host>/blog` entry may be re-filed below its host: that would
+        bring back, host by host, the commentary demotion this mode dropped."""
         for d in overrides("official-docs"):
             with self.subTest(pattern=d):
                 self.assertNotIn("/blog", str(d).lower())
 
-    def test_a_docs_prefix_host_keeps_its_reference_and_demotes_the_rest(self):
+    def test_a_docs_prefix_host_keeps_its_reference_and_files_the_rest_at_three(self):
         """A host whose reference lives under /docs is filed at 3 host-wide, so
-        its blog posts land a band below a tier-1 host's (32/WEAK, not
-        60/SKIM) while the /docs prefix is still tier 1."""
+        its blog posts score the tier-3 base (60/SKIM, no path flag) while the
+        /docs prefix is still tier 1 PRIMARY."""
         for host, off, ref in DOCS_PREFIX_HOSTS:
             with self.subTest(host=host):
                 self.assertEqual(tier_of(self.od, ref), "1")
                 self.assertEqual(score(self.od, ref, "cs")["verdict"], "PRIMARY")
                 hit = score(self.od, off, "cs")
                 self.assertEqual(hit["tier"], "3")
-                self.assertIn("off-reference-path", hit["flags"])
-                self.assertNotIn(hit["verdict"], ("PRIMARY", "SUPPORT", "SKIM"))
+                self.assertEqual(hit["score"], P.tier_base(self.od, "3"))
+                self.assertEqual(hit["score"], 60.0)
+                self.assertEqual(hit["verdict"], "SKIM")
+                for f in PATH_READ_FLAGS:
+                    self.assertNotIn(f, hit["flags"])
 
     def test_a_docs_prefix_host_is_registered_rather_than_left_unknown(self):
         """Leaving the host unregistered would have put its blog at the
-        unregistered base minus the path penalty (32 - 28 = 4), which claims
-        far more than this mode knows."""
+        unregistered base, which claims less than this mode knows about a
+        vendor writing about its own product."""
+        unreg = P.tier_base(self.od, str(self.od["defaults"]["unregistered_tier"]))
         for host, off, _ in DOCS_PREFIX_HOSTS:
             with self.subTest(host=host):
                 self.assertIsNotNone(SC.match_tier(off, self.od)[1])
-                self.assertGreater(score(self.od, off, "cs")["score"], 4.0)
+                self.assertGreater(score(self.od, off, "cs")["score"], unreg)
 
     def test_every_non_tier_one_override_resolves_where_the_overlay_files_it(self):
         for d, tier in overrides("official-docs").items():
@@ -412,33 +416,11 @@ class OfficialDocsPathOverHostTests(unittest.TestCase):
                                  str(tier))
 
     def test_the_commentary_read_does_not_fire_on_genuine_reference_pages(self):
-        """OPEN GAP -- left failing deliberately, see the report.
-
-        The generic path read replaced a per-host allowlist that could never
-        stay complete, which is the right trade, but two of its segments name
-        things that are also ordinary API-reference subjects rather than only
-        marketing sections, and the read is a plain substring test over the
-        whole path:
-
-          /events/    an events API or an event-reference page
-          /whats-new/ a vendor's release notes, which ARE documentation
-
-        Each URL below is canonical reference material that now loses 28 points
-        and lands 60/SKIM, out of the citable band -- a false negative of the
-        same size as the false positive the rule was added to stop. Note the
-        inconsistency this produces within one product: Stripe's /api/events is
-        demoted while /api/charges is PRIMARY, and Node's /docs/latest/api/
-        events/ is demoted while /api/events.html is PRIMARY, so the verdict
-        turns on whether the reference page happens to end in a slash.
-
-        Candidate fixes, both still deterministic: anchor the commentary
-        segments at the start of the path (marketing lives at /blog/, /events/
-        directly under the host, not nine segments deep under /docs/), or
-        exempt a path that also carries a reference segment (/docs/, /api/,
-        /reference/, /guide/). "/events/" was worth keeping either way --
-        a vendor conference page is not reference -- it just needs to stop
-        matching mid-path.
-        """
+        """CLOSED GAP, kept as a regression guard. The removed commentary path
+        read was a plain substring test over the whole path, and two of its
+        segments (/events/, /whats-new/) are also ordinary reference subjects,
+        so each URL below used to lose 28 points and land 60/SKIM. With the
+        read gone (2026-12-01) they score the tier-1 base again."""
         for url in ("https://docs.stripe.com/api/events",
                     "https://docs.stripe.com/api/events/types",
                     "https://developer.mozilla.org/en-US/docs/Web/Events/",
