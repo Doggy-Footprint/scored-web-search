@@ -38,6 +38,7 @@ ln -s "$(realpath scored-web-search)/skills/scored-web-search" ~/.claude/skills/
 ```
 
 - **claude.ai / mobile**: [scored-web-search.zip](https://github.com/Doggy-Footprint/scored-web-search/releases/latest/download/scored-web-search.zip)을 Settings > Customize > Skills에 업로드합니다. cloud 환경처럼 network가 제한된 곳에서는 scorer가 조회하는 `api.openalex.org`, `api.semanticscholar.org`, `api.github.com`, `hn.algolia.com`, `doi.org`를 허용해야 합니다. 막혀 있으면 skill은 점수를 매기지 않고 멈춥니다.
+- **GitHub 조회 한도**: 비인증 `api.github.com`은 시간당 60회라 GitHub repo가 많은 검색에서는 star 신호가 빠질 수 있습니다. 환경 변수 `GITHUB_TOKEN`을 설정하면 scorer가 GitHub 조회에만 그 토큰을 붙입니다(시간당 5000회). 권한 없는 토큰으로 충분합니다.
 - **호출**: "scored web search로 ~ 조사해줘"처럼 요청하고, 필요하면 mode를 함께 적습니다. 보고서의 각 주장에는 `(Nature 2025, PRIMARY 91)` 형식의 태그가 붙습니다.
 - **커스터마이징**: `policy.json`과 `modes/*.json`을 고친 뒤 `python3 scripts/check_policy.py`로 검증합니다. 한 mode의 질문에만 의미가 있는 도메인은 그 mode의 overlay(`modes/*.json`)에 등록합니다.
 

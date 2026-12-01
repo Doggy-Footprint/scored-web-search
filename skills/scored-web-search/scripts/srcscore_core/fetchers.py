@@ -97,11 +97,11 @@ def _count(url: str, reason=None):
             FAILURES[(urllib.parse.urlsplit(url).netloc.lower(), reason)] += 1
 
 
-def http_json(url: str, timeout: float = 12.0):
+def http_json(url: str, timeout: float = 12.0, headers=None):
     """Returns parsed JSON, None when the service answered but had nothing, or
     FETCH_FAILED when we could not reach it at all. The distinction matters:
     an unreachable API must never be scored as `no-index`."""
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json", **(headers or {})})
     try:
         for attempt in (0, 1):
             try:
@@ -266,8 +266,12 @@ def github_repo(owner: str, repo: str, cache: Cache, timeout: float):
     hit = cache.get(key)
     if hit is not None:
         return hit or None
+    # Unauthenticated, api.github.com allows 60 requests an hour per IP, which one GitHub-heavy
+    # non-academic search can spend on its own; a token raises it to 5000.
+    token = os.environ.get("GITHUB_TOKEN", "").strip()
     j = http_json("https://api.github.com/repos/%s/%s"
-                  % (urllib.parse.quote(owner), urllib.parse.quote(repo)), timeout)
+                  % (urllib.parse.quote(owner), urllib.parse.quote(repo)), timeout,
+                  {"Authorization": "Bearer " + token} if token else None)
     if j is FETCH_FAILED:
         return FETCH_FAILED
     out = None
