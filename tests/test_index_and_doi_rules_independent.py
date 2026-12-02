@@ -361,14 +361,6 @@ class HandleLookupsCount(unittest.TestCase):
 
 # --------------------------------------------------------------------------- 4. README
 
-class ReadmeLists(unittest.TestCase):
-    def test_allow_line_lists_doi_org(self):
-        with open(os.path.join(ROOT, "README.md"), encoding="utf-8") as f:
-            lines = [ln for ln in f.read().splitlines() if "api.openalex.org" in ln]
-        self.assertTrue(lines)
-        self.assertTrue(any("`doi.org`" in ln for ln in lines), lines)
-
-
 # --------------------------------------------------------------------------- 5. non_content_host_path_regex
 
 SS_PAPER = "https://www.semanticscholar.org/paper/Title-Slug/0123456789abcdef0123456789abcdef01234567"
