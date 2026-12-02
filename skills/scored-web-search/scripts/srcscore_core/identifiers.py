@@ -9,7 +9,7 @@ from .util import age_years, host_path, norm_host
 
 __all__ = [
     "ARXIV_RE", "DOI_RE", "GITHUB_RE", "PUBMED_RE", "OPENREVIEW_RE", "BIORXIV_RE",
-    "GITHUB_NON_REPO", "HN_ITEM_RE", "extract_ids", "arxiv_id_age_years",
+    "GITHUB_NON_REPO", "HN_ITEM_RE", "extract_ids", "arxiv_id_month", "arxiv_id_age_years",
     "extract_hn_item_id", "extract_person_handle", "fetch_url", "paper_key",
 ]
 
@@ -95,11 +95,11 @@ _ARXIV_NEW_ID_RE = re.compile(r"^(\d{2})(\d{2})\.\d{4,5}$")
 _ARXIV_OLD_ID_RE = re.compile(r"^[a-z\-]+(?:\.[A-Z]{2})?/(\d{2})(\d{2})\d{3}$", re.I)
 
 
-def arxiv_id_age_years(arxiv_id: str):
+def arxiv_id_month(arxiv_id: str):
     """Decode the YYMM submission month baked into an arXiv id - both the
     2007+ `YYMM.NNNNN` scheme and the pre-2007 `archive.subj-class/YYMMNNN`
-    scheme embed it - and return the paper's age in years with no network
-    call. Returns None if `arxiv_id` doesn't match either scheme.
+    scheme embed it - as `YYYY-MM`, with no network call. Returns None if
+    `arxiv_id` doesn't match either scheme.
     """
     if not arxiv_id:
         return None
@@ -114,7 +114,12 @@ def arxiv_id_age_years(arxiv_id: str):
     if not 1 <= mm <= 12:
         return None
     year = 1900 + yy if old and yy >= 91 else 2000 + yy
-    return age_years("%04d-%02d-01" % (year, mm), None)
+    return "%04d-%02d" % (year, mm)
+
+
+def arxiv_id_age_years(arxiv_id: str):
+    month = arxiv_id_month(arxiv_id)
+    return None if month is None else age_years(month + "-01", None)
 
 
 _X_PROFILE_RE = re.compile(r"^/([A-Za-z0-9_]{1,15})(?:/|$)")

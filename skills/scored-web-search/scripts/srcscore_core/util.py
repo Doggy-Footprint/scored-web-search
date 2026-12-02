@@ -5,9 +5,9 @@ from __future__ import annotations
 import functools
 import re
 import urllib.parse
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 
-__all__ = ["now_year_frac", "age_years", "date_age_years", "norm_host", "host_path", "host_matches", "wildcard_regex", "human"]
+__all__ = ["now_year_frac", "age_years", "date_age_years", "date_last_day", "norm_host", "host_path", "host_matches", "wildcard_regex", "human"]
 
 
 def now_year_frac() -> float:
@@ -57,6 +57,28 @@ def date_age_years(date_str):
         return seconds / _YEAR_SECONDS if seconds >= 0 else None
     except (ValueError, OverflowError):
         return None
+
+
+def date_last_day(date_str, age):
+    """Latest UTC day a source dated `date_str` can have come out on: `YYYY` and `YYYY-MM`
+    stand for their whole period, so a time cut drops them only once all of it is past.
+    With no readable date, `age` (years) counts back from now; None when neither is known."""
+    if isinstance(date_str, str) and date_str.strip():
+        m = _DATE_ONLY_RE.match(date_str.strip())
+        try:
+            if m:
+                y, mo = int(m.group(1)), int(m.group(2) or 12)
+                day = date(y, mo, int(m.group(3) or 1))
+                if m.group(3):
+                    return day
+                return date(y + mo // 12, mo % 12 + 1, 1) - timedelta(days=1)
+            d = datetime.fromisoformat(date_str.strip().replace("Z", "+00:00"))
+            return (d if d.tzinfo is None else d.astimezone(timezone.utc)).date()
+        except (ValueError, OverflowError):
+            pass
+    if age is None:
+        return None
+    return (datetime.now(timezone.utc) - timedelta(days=age * 365.25)).date()
 
 
 def norm_host(url: str) -> str:

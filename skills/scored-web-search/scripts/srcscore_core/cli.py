@@ -3,8 +3,11 @@
 from __future__ import annotations
 
 import argparse
+import calendar
 import json
+import re
 import sys
+from datetime import date, datetime, timezone
 
 from .fetchers import CACHE_DIR, FAILURES, LOOKUP_HOSTS, STATS, Cache
 from .io_format import parse_input, render_compact, render_md, render_table
@@ -31,6 +34,31 @@ def _domain_map(specs, flag, value):
             return None
         out[host] = val.strip()
     return out
+
+
+_RELATIVE_RE = re.compile(r"^([1-9]\d*)([ym])$")
+_ABSOLUTE_RE = re.compile(r"^(\d{4})(?:-(\d{2})(?:-(\d{2}))?)?$")
+
+
+def _since_date(spec: str, today: date):
+    """First day a --since cut keeps, or None for a spec that is malformed or in the future.
+    `3y` / `18m` count calendar years or months back from `today`, clamped to the month's end."""
+    spec = spec.strip().lower()
+    m = _RELATIVE_RE.match(spec)
+    if m:
+        months = today.year * 12 + today.month - 1 - int(m.group(1)) * (12 if m.group(2) == "y" else 1)
+        y, mo = divmod(months, 12)
+        if y < 1:
+            return None
+        return date(y, mo + 1, min(today.day, calendar.monthrange(y, mo + 1)[1]))
+    m = _ABSOLUTE_RE.match(spec)
+    if not m:
+        return None
+    try:
+        d = date(int(m.group(1)), int(m.group(2) or 1), int(m.group(3) or 1))
+    except ValueError:
+        return None
+    return d if d <= today else None
 
 
 def main(argv=None):
@@ -72,6 +100,11 @@ def main(argv=None):
                          "(repeatable). An unregistered host (and its subdomains) is scored "
                          "at the mode's official_domain tier and flagged; registered hosts "
                          "keep their tier.")
+    ap.add_argument("--since", default=None, metavar="DATE|Ny|Nm",
+                    help="academic only: score sources dated before this as CUT, e.g. 2020, "
+                         "2020-06, 2020-06-15, 3y, 18m (calendar years or months back from today, "
+                         "UTC). A date known only to the year or month is cut once all of it is "
+                         "past; a source with no known date is kept.")
     ap.add_argument("--modes-dir", default=None, help="override scripts/modes/ location")
     ap.add_argument("--version", action="version", version=VERSION)
     a = ap.parse_args(argv)
@@ -98,10 +131,21 @@ def main(argv=None):
             print("srcscore: --official-domain is not available in --mode %s" % a.mode,
                   file=sys.stderr)
             return 2
+    since = None
+    if a.since is not None:
+        if a.mode != "academic":
+            print("srcscore: --since is not available in --mode %s" % a.mode, file=sys.stderr)
+            return 2
+        since = _since_date(a.since, datetime.now(timezone.utc).date())
+        if since is None:
+            print("srcscore: --since expects a past YYYY, YYYY-MM, YYYY-MM-DD or a count of "
+                  "years or months such as 3y or 18m, got %r" % a.since, file=sys.stderr)
+            return 2
     overrides = {k: v for k, v in (
         ("doc_versions", doc_versions),
         ("doc_variant", {d: v.lower() for d, v in doc_variant.items()}),
-        ("official_domains", official)) if v}
+        ("official_domains", official),
+        ("since", since and since.isoformat())) if v}
     if overrides:
         policy = dict(policy, **overrides)
         try:

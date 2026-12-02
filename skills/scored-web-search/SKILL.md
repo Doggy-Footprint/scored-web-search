@@ -41,6 +41,8 @@ Run it as is and read its whole output: no `| head`, `| tail` or `2>&1`. The out
 
 In `academic` mode pass `--field` (`ai`, `cs`, `bio`, `med`, `policy` or `general`): it sets how fast a paper is expected to gather citations.
 
+In `academic` mode, when the user names a period ("since 2020", "the last 3 years"), pass it as `--since`: `2020`, `2020-06`, `2020-06-15`, `3y` or `18m`. Sources dated before it get the verdict `CUT`: counted in the footer, never listed. A source with no known date is kept. When the user asks for recent or latest work without naming a period, ask them before scoring whether to cut by date and from when, and pass nothing if they decline.
+
 When the question names a docs version or variant, pass it: `--doc-version nextjs.org=14`, `--doc-variant nextjs.org=app` (variants are listed under `doc_variants` in `scripts/policy.json`). Pages for another version or variant then score as `stale-version` / `wrong-variant`. Without them, only paths that read as superseded on their own are penalised. A question about what changed between versions pins the version it asks about; pages of the other version need a scorer run of their own pinned to that version.
 
 In `official-docs` mode, pass the hosts you used for `site:` queries: `--official-domain biomejs.dev`. A host the policy does not know is then scored SUPPORT with `official-claimed` instead of the unregistered default, so Step 2.5 still vets each page. A registered host keeps its tier.
@@ -68,6 +70,7 @@ The URL column is the address to fetch: links WebFetch cannot follow are rewritt
 | WEAK | 30-45 | Counted, not listed. **Do not cite** |
 | DROP | <30 | Counted, not listed. Do not open |
 | BLOCKED | 0 | Retracted paper / scraper. Counted, not listed |
+| CUT | 0 | Dated before `--since`. Counted, not listed |
 
 ### Step 2.5 — Judge: vet SUPPORT sources
 
@@ -113,7 +116,7 @@ No sub agent fallback: only when no subagent can be launched, run the same claim
 
 Write the body for the user, in their language. The scorer, subagents and flags belong in the closing lines, not in the findings.
 
-Tag every figure and claim with its source and score, and link the source so the reader can open it: `... rose 32% ([Nature 2025](https://…), PRIMARY 91)`. Each bullet, table row and nested bullet that states a fact carries its own tag, not one per section; a summary sentence carries the tags of the claims it sums up. Date sources whose age matters to the question: threads, news, release notes, anything about "now" or "lately". Take the date from the page or the score table; when neither shows it, write that it is unknown, never an estimate. Right under the report's title, say in a few words what PRIMARY and SUPPORT mean (PRIMARY: the source itself or vetted original work; SUPPORT: corroboration, never the sole basis). SKIM-or-below sources are never used. Any claim resting on SUPPORT sources alone gets a hedge — "not yet confirmed", "according to a single report". A claim that something is absent, unchanged or not reported needs a source you read that says so; otherwise say it was not checked. Never describe a page you did not read.
+Tag every figure and claim with its source and score, and link the source so the reader can open it: `... rose 32% ([Nature 2025](https://…), PRIMARY 91)`. Each bullet, table row and nested bullet that states a fact carries its own tag, not one per section; a summary sentence carries the tags of the claims it sums up. Date sources whose age matters to the question: threads, news, release notes, anything about "now" or "lately". Take the date from the page or the score table; when neither shows it, write that it is unknown, never an estimate. Right under the report's title, say in a few words what PRIMARY and SUPPORT mean (PRIMARY: the source itself or vetted original work; SUPPORT: corroboration, never the sole basis). When the run used `--since`, say there too from when the sources date (sources from June 2020 on). SKIM-or-below sources are never used. Any claim resting on SUPPORT sources alone gets a hedge — "not yet confirmed", "according to a single report". A claim that something is absent, unchanged or not reported needs a source you read that says so; otherwise say it was not checked. Never describe a page you did not read.
 
 In `community-opinion` mode, keep what people report from their own use apart from advice and from measured data, give the count behind "most" or "many" (`4 of 6 threads`), and present threads older than the user's time window (their "lately" or "now"; without one, the last 12 months) as history.
 
