@@ -9,10 +9,12 @@ from concurrent.futures import ThreadPoolExecutor
 
 from .fetchers import FETCH_FAILED, arxiv_lookup, doi_target, github_repo, hn_item, hn_points, \
     openalex_by_doi, openalex_by_pmid
-from .identifiers import arxiv_id_age_years, extract_hn_item_id, extract_ids, fetch_url, \
+from .identifiers import arxiv_id_age_years, arxiv_id_month, extract_hn_item_id, extract_ids, fetch_url, \
     extract_person_handle, paper_key
+from .io_format import CUT
 from .policy import blocked_name, signal_enabled, tier_base, verdict_for
-from .util import date_age_years, now_year_frac, host_matches, host_path, human, norm_host, wildcard_regex
+from .util import date_age_years, date_last_day, now_year_frac, host_matches, host_path, human, norm_host, \
+    wildcard_regex
 
 __all__ = [
     "match_tier", "citation_points", "recency_points", "engagement_points",
@@ -338,7 +340,7 @@ def _recency_date(item, sch, gh, hn, repo_url, hn_url, arxiv_id=None):
             pass
         age = arxiv_id_age_years(arxiv_id)
         if age is not None:
-            return None, "arxiv-id", age
+            return arxiv_id_month(arxiv_id), "arxiv-id", age
     for date, source in (
             ((gh or {}).get("pushed_at") if repo_url else None, "github"),
             ((hn or {}).get("created_at") if hn_url else None, "hn"),
@@ -443,7 +445,12 @@ def score_one(item: dict, policy: dict, cache, field: str,
         meta["title"] = sch.get("title")
         if sch.get("is_retracted"):
             return _result(item, 0.0, blocked_name(policy), tier, pat, ["RETRACTED"], meta)
+    last_day = date_last_day(date, age) if policy.get("since") else None
+    if last_day is not None and last_day.isoformat() < policy["since"]:
+        meta.update({"date": date, "date_source": date_source, "age_years": age})
+        return _result(item, 0.0, CUT, tier, pat, ["before-cutoff"], meta)
 
+    if sch:
         yr = sch.get("year")
         c = int(sch.get("citations") or 0)
         cum_pts, vel_pts = citation_points(policy, c, age)

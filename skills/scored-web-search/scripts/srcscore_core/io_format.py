@@ -5,9 +5,11 @@ from __future__ import annotations
 import json
 import re
 
-__all__ = ["parse_input", "tier_label", "render_table", "render_compact", "render_md", "VERDICTS"]
+__all__ = ["parse_input", "tier_label", "render_table", "render_compact", "render_md", "VERDICTS", "CUT"]
 
 VERDICTS = ("PRIMARY", "SUPPORT", "SKIM", "WEAK", "DROP", "BLOCKED")
+# Dated before --since. Footers count it only when it occurs, so runs without a time cut read as before.
+CUT = "CUT"
 
 
 # `{`, or `[` opening an array of objects, strings or nothing. A markdown link list (`[Title](https://...)`) is
@@ -79,7 +81,7 @@ def render_table(rows: list) -> str:
     lines = ["SCORE VERDICT T  SIGNALS                     URL"]
     lines += [_row_line(r) for r in rows]
     citable = sum(1 for r in rows if r["verdict"] in ("PRIMARY", "SUPPORT"))
-    dropped = sum(1 for r in rows if r["verdict"] in ("DROP", "BLOCKED"))
+    dropped = sum(1 for r in rows if r["verdict"] in ("DROP", "BLOCKED", CUT))
     lines.append("-- %d sources | %d citable | %d dropped" % (len(rows), citable, dropped))
     return "\n".join(lines)
 
@@ -98,8 +100,10 @@ def render_compact(rows: list) -> str:
             title = " ".join((r.get("title") or "").split())[:COMPACT_TITLE_CHARS]
             lines.append(_row_line(r) + ("  " + title if title else ""))
     counts = " | ".join("%s %d" % (v, sum(1 for r in rows if r["verdict"] == v)) for v in VERDICTS)
+    cut = sum(1 for r in rows if r["verdict"] == CUT)
     merged = sum(r.get("merged", 0) for r in rows)
-    lines.append("-- %d sources | %s%s" % (len(rows), counts, " | merged %d" % merged if merged else ""))
+    lines.append("-- %d sources | %s%s%s" % (len(rows), counts, " | %s %d" % (CUT, cut) if cut else "",
+                                           " | merged %d" % merged if merged else ""))
     return "\n".join(lines)
 
 
