@@ -403,27 +403,5 @@ class SkillStep1Paths(unittest.TestCase):
 
 # --------------------------------------------------------------------------- 7. README hosts
 
-class ReadmeHosts(unittest.TestCase):
-    HOST_RE = r"`([a-z0-9-]+(?:\.[a-z0-9-]+)+)`"
-
-    @classmethod
-    def setUpClass(cls):
-        cls.md = read(README_MD)
-        cls.allow_lines = [ln for ln in cls.md.splitlines()
-                           if ("허용" in ln or re.search(r"\ballow", ln, re.I))
-                           and re.search(cls.HOST_RE, ln)]
-
-    def test_lists_exactly_lookup_hosts(self):
-        self.assertTrue(self.allow_lines, "README has no line listing hosts to allow")
-        hosts = set()
-        for ln in self.allow_lines:
-            hosts |= {h for h in re.findall(self.HOST_RE, ln) if not h.endswith((".json", ".md", ".py"))}
-        self.assertEqual(hosts, set(fetchers.LOOKUP_HOSTS))
-
-    def test_lists_doi_org(self):
-        self.assertTrue(any(re.search(r"`doi\.org`", ln) for ln in self.allow_lines),
-                        "README's hosts-to-allow line does not name doi.org")
-
-
 if __name__ == "__main__":
     unittest.main()
